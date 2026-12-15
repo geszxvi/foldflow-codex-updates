@@ -1,7 +1,7 @@
 {
-  "versionCode": 157,
-  "versionName": "12.8.7",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.7.apk",
-  "notes": "Новые обои «Резонанс» в коллекции Fold Flow 2. При раскрытии телефона кольцо из чёрного хрома погружается в зеркальную поверхность и превращается в расходящиеся волны.",
-  "sha256": "44e106fc73db85a9f94837f7eb24f8ace1e2d2641c435b8c677816ef4f6e1a6d"
+  "versionCode": 158,
+  "versionName": "12.8.8",
+  "notes": "«Резонанс» и «Магнетизм» могут следовать за углом раскрытия в обе стороны. В настройках анимации включите «По углу шарнира · эксперимент» и дождитесь подготовки кадров. Режим работает на внутреннем экране.",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.8.apk",
+  "sha256": "cf82bbf10e05f8616901d6ce122cc9939a15e36af8584ac7e0f49cec8b4badad"
 }
