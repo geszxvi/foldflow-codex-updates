@@ -24,9 +24,10 @@ jobs:
           assert hashlib.sha256(apk.read_bytes()).hexdigest() == manifest["sha256"]
           with zipfile.ZipFile(apk) as z:
               assert z.testzip() is None
-              pairs = {n.removesuffix("_3_cover.mp4") for n in z.namelist() if n.startswith("assets/foldflow_beta/") and n.endswith("_3_cover.mp4")}
-              inner = {n.removesuffix("_3_inner.mp4") for n in z.namelist() if n.startswith("assets/foldflow_beta/") and n.endswith("_3_inner.mp4")}
-              assert len(pairs) == 3 and pairs == inner
+              root="assets/foldflow_beta/"
+              ids={"alloy_3","aurora_3","origami_3","resonance_1"}
+              expected={root+i+"_"+suffix for i in ids for suffix in ("cover.mp4","inner.mp4","phone.mp4","thumb.jpg","phone.jpg")}
+              assert {p for p in z.namelist() if p.startswith(root) and not p.endswith("/")} == expected
           pathlib.Path("apk-path.txt").write_text(filename)
           PY
           apk=$(cat apk-path.txt)
