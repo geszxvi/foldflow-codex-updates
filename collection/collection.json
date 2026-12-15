@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "items": [
   {
    "id": "metal_v4",
@@ -30,6 +30,26 @@
    "inner": "orbits_v5_inner.mp4",
    "phone": "orbits_v5_phone.mp4",
    "phone_thumb": "orbits_v5_phone.jpg"
+  },
+  {
+   "id": "magnetism_v1",
+   "name": "Магнетизм",
+   "name_en": "Magnetism",
+   "thumb": "magnetism_v1_thumb.jpg",
+   "cover": "magnetism_v1_cover.mp4",
+   "inner": "magnetism_v1_inner.mp4",
+   "phone": "magnetism_v1_phone.mp4",
+   "phone_thumb": "magnetism_v1_phone.jpg"
+  },
+  {
+   "id": "resonance_1",
+   "name": "Резонанс",
+   "name_en": "Resonance",
+   "thumb": "resonance_v2_thumb.jpg",
+   "cover": "resonance_v2_cover.mp4",
+   "inner": "resonance_v2_inner.mp4",
+   "phone": "resonance_v2_phone.mp4",
+   "phone_thumb": "resonance_v2_phone.jpg"
   },
   {
    "id": "blackhole_v9",

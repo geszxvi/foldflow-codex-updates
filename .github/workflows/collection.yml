@@ -1,0 +1,52 @@
+name: Verify published collection
+on:
+  push:
+    branches: [main]
+    paths: ['collection/collection.json', '.github/workflows/collection.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Check media and the public feed used by Fold Flow 2
+        run: |
+          python - <<'PY'
+          import hashlib,json,pathlib,re,subprocess,time,urllib.request
+          root=pathlib.Path('collection')
+          url='https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/collection/'
+          roles=['cover','inner','phone','thumb','phone_thumb']
+          def data(content):
+              obj=json.loads(content)
+              return obj.get('live',[])+obj['items']
+          current=data((root/'collection.json').read_bytes())
+          prior=data(subprocess.check_output(['git','show','HEAD^:collection/collection.json']))
+          assert current and len({row['id'] for row in current})==len(current)
+          def fetch(path,remote):
+              expected=hashlib.sha256((root/path).read_bytes()).digest()
+              for i in range(7):
+                  try:
+                      suffix='?t='+str(time.time_ns()) if path=='collection.json' else ''
+                      with urllib.request.urlopen(url+remote+suffix,timeout=45) as r:
+                          if r.status==200 and hashlib.sha256(r.read()).digest()==expected:
+                              print(path,'OK',flush=True)
+                              return
+                  except OSError:
+                      pass
+                  time.sleep(3+i)
+              raise ValueError(path)
+          fetch('collection.json','collection.json')
+          for item in current:
+              if item in prior or item.get('kind')=='live': continue
+              for role in roles:
+                  name=item[role]
+                  assert re.fullmatch(r'[A-Za-z0-9_.-]+',name)
+                  assert name.endswith('.jpg' if 'thumb' in role else '.mp4')
+                  fetch(name,name)
+          PY
