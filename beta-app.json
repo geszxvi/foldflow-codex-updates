@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "12.8.5",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.5.apk",
-  "notes": "В коллекции Fold Flow 2 три новые пары обоев — «Сплав», «Аврора» и «Оригами». При раскрытии телефона сцена продолжается на внутреннем экране. Движение плавно замедляется на обоих экранах.",
-  "sha256": "c2909780738b52fc919e6425bb703de4c0d8a77baffca1789791c3e2e46494e8"
+  "versionCode": 156,
+  "versionName": "12.8.6",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.6.apk",
+  "notes": "Новые анимации «Авроры» и «Оригами» для обоих экранов. В «Сплаве» сглажены контуры и отражения. Для обновления ранее сохранённых обоев выберите их заново в коллекции Fold Flow 2.",
+  "sha256": "3f391cd680c5a8266987f20adf63f3f03a509595c61829ff7cafeaf523cf98c0"
 }
