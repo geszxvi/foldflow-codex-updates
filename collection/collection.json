@@ -1,6 +1,16 @@
 {
- "version": 6,
+ "version": 7,
  "items": [
+  {
+   "id": "morphogenesis_v1",
+   "name": "Морфогенез",
+   "name_en": "Morphogenesis",
+   "thumb": "morphogenesis_v1_thumb.jpg",
+   "cover": "morphogenesis_v1_cover.mp4",
+   "inner": "morphogenesis_v1_inner.mp4",
+   "phone": "morphogenesis_v1_phone.mp4",
+   "phone_thumb": "morphogenesis_v1_phone.jpg"
+  },
   {
    "id": "metal_v4",
    "name": "Жидкий металл",
@@ -37,7 +47,7 @@
    "name_en": "Magnetism",
    "thumb": "magnetism_v1_thumb.jpg",
    "cover": "magnetism_v1_cover.mp4",
-   "inner": "magnetism_v1_inner.mp4",
+   "inner": "magnetism_v1_fast_inner.mp4",
    "phone": "magnetism_v1_phone.mp4",
    "phone_thumb": "magnetism_v1_phone.jpg"
   },
@@ -47,9 +57,49 @@
    "name_en": "Resonance",
    "thumb": "resonance_v2_thumb.jpg",
    "cover": "resonance_v2_cover.mp4",
-   "inner": "resonance_v2_inner.mp4",
+   "inner": "resonance_v2_fast_inner.mp4",
    "phone": "resonance_v2_phone.mp4",
    "phone_thumb": "resonance_v2_phone.jpg"
+  },
+  {
+   "id": "alloy_3",
+   "name": "Сплав",
+   "name_en": "Alloy",
+   "thumb": "alloy_3_thumb.jpg",
+   "cover": "alloy_3_cover.mp4",
+   "inner": "alloy_3_inner.mp4",
+   "phone": "alloy_3_phone.mp4",
+   "phone_thumb": "alloy_3_phone.jpg"
+  },
+  {
+   "id": "aurora_3",
+   "name": "Аврора",
+   "name_en": "Aurora",
+   "thumb": "aurora_3_thumb.jpg",
+   "cover": "aurora_3_cover.mp4",
+   "inner": "aurora_3_inner.mp4",
+   "phone": "aurora_3_phone.mp4",
+   "phone_thumb": "aurora_3_phone.jpg"
+  },
+  {
+   "id": "origami_3",
+   "name": "Оригами",
+   "name_en": "Origami",
+   "thumb": "origami_3_thumb.jpg",
+   "cover": "origami_3_cover.mp4",
+   "inner": "origami_3_inner.mp4",
+   "phone": "origami_3_phone.mp4",
+   "phone_thumb": "origami_3_phone.jpg"
+  },
+  {
+   "id": "resonance_waves_v1",
+   "name": "Резонанс · Волны",
+   "name_en": "Resonance · Waves",
+   "thumb": "resonance_1_thumb.jpg",
+   "cover": "resonance_1_cover.mp4",
+   "inner": "resonance_1_inner.mp4",
+   "phone": "resonance_1_phone.mp4",
+   "phone_thumb": "resonance_1_phone.jpg"
   },
   {
    "id": "blackhole_v9",
