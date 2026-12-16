@@ -1,6 +1,26 @@
 {
- "version": 8,
+ "version": 9,
  "items": [
+  {
+   "id": "cascade_v1",
+   "name": "Каскад",
+   "name_en": "Cascade",
+   "thumb": "cascade_v1_thumb.jpg",
+   "cover": "cascade_v1_cover.mp4",
+   "inner": "cascade_v1_inner.mp4",
+   "phone": "cascade_v1_phone.mp4",
+   "phone_thumb": "cascade_v1_phone.jpg"
+  },
+  {
+   "id": "domino_v1",
+   "name": "Домино",
+   "name_en": "Domino",
+   "thumb": "domino_v1_thumb.jpg",
+   "cover": "domino_v1_cover.mp4",
+   "inner": "domino_v1_inner.mp4",
+   "phone": "domino_v1_phone.mp4",
+   "phone_thumb": "domino_v1_phone.jpg"
+  },
   {
    "id": "kinetic_v1",
    "name": "Кинетика",
