@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "items": [
   {
    "id": "cymatics_v1",
@@ -16,7 +16,9 @@
    "inner_bytes": 15391278,
    "phone_bytes": 23189780,
    "work": "cymatics",
-   "revision": "cymatics_v1"
+   "revision": "cymatics_v1",
+   "cover_preview": "demo14_cymatics_v1_cover.mp4",
+   "inner_preview": "demo14_cymatics_v1_inner.mp4"
   },
   {
    "id": "velvet_v1",
@@ -33,7 +35,9 @@
    "inner_bytes": 15515317,
    "phone_bytes": 23214517,
    "work": "velvet",
-   "revision": "velvet_v1"
+   "revision": "velvet_v1",
+   "cover_preview": "demo14_velvet_v1_cover.mp4",
+   "inner_preview": "demo14_velvet_v1_inner.mp4"
   },
   {
    "id": "moire_v1",
@@ -50,7 +54,9 @@
    "inner_bytes": 14689421,
    "phone_bytes": 16177582,
    "work": "moire",
-   "revision": "moire_v1"
+   "revision": "moire_v1",
+   "cover_preview": "demo14_moire_v1_cover.mp4",
+   "inner_preview": "demo14_moire_v1_inner.mp4"
   },
   {
    "id": "cascade_v1",
@@ -67,7 +73,9 @@
    "inner_bytes": 12659910,
    "phone_bytes": 18392874,
    "work": "cascade",
-   "revision": "cascade_v1"
+   "revision": "cascade_v1",
+   "cover_preview": "demo14_cascade_v1_cover.mp4",
+   "inner_preview": "demo14_cascade_v1_inner.mp4"
   },
   {
    "id": "domino_v1",
@@ -84,7 +92,9 @@
    "inner_bytes": 12836052,
    "phone_bytes": 16504225,
    "work": "domino",
-   "revision": "domino_v1"
+   "revision": "domino_v1",
+   "cover_preview": "demo14_domino_v1_cover.mp4",
+   "inner_preview": "demo14_domino_v1_inner.mp4"
   },
   {
    "id": "kinetic_v1",
@@ -101,7 +111,9 @@
    "inner_bytes": 13094466,
    "phone_bytes": 18928490,
    "work": "kinetic",
-   "revision": "kinetic_v1"
+   "revision": "kinetic_v1",
+   "cover_preview": "demo14_kinetic_v1_cover.mp4",
+   "inner_preview": "demo14_kinetic_v1_inner.mp4"
   },
   {
    "id": "infinity_v1",
@@ -118,7 +130,9 @@
    "inner_bytes": 12981836,
    "phone_bytes": 15830666,
    "work": "infinity",
-   "revision": "infinity_v1"
+   "revision": "infinity_v1",
+   "cover_preview": "demo14_infinity_v1_cover.mp4",
+   "inner_preview": "demo14_infinity_v1_inner.mp4"
   },
   {
    "id": "morphogenesis_v1_p2",
@@ -135,7 +149,9 @@
    "inner_bytes": 7786232,
    "phone_bytes": 4859628,
    "work": "morphogenesis",
-   "revision": "morphogenesis_v1_p2"
+   "revision": "morphogenesis_v1_p2",
+   "cover_preview": "demo14_morphogenesis_v1_p2_cover.mp4",
+   "inner_preview": "demo14_morphogenesis_v1_p2_inner.mp4"
   },
   {
    "id": "metal_v4",
@@ -152,7 +168,9 @@
    "inner_bytes": 6513620,
    "phone_bytes": 2706736,
    "work": "metal",
-   "revision": "metal_v4"
+   "revision": "metal_v4",
+   "cover_preview": "demo14_metal_v4_cover.mp4",
+   "inner_preview": "demo14_metal_v4_inner.mp4"
   },
   {
    "id": "flower_bl3",
@@ -169,7 +187,9 @@
    "inner_bytes": 8592423,
    "phone_bytes": 11550662,
    "work": "flower",
-   "revision": "flower_bl3"
+   "revision": "flower_bl3",
+   "cover_preview": "demo14_flower_bl3_cover.mp4",
+   "inner_preview": "demo14_flower_bl3_inner.mp4"
   },
   {
    "id": "orbits_v5",
@@ -186,7 +206,9 @@
    "inner_bytes": 4516518,
    "phone_bytes": 1844576,
    "work": "orbits",
-   "revision": "orbits_v5"
+   "revision": "orbits_v5",
+   "cover_preview": "demo14_orbits_v5_cover.mp4",
+   "inner_preview": "demo14_orbits_v5_inner.mp4"
   },
   {
    "id": "magnetism_v1_p2",
@@ -203,7 +225,9 @@
    "inner_bytes": 7677642,
    "phone_bytes": 5057406,
    "work": "magnetism",
-   "revision": "magnetism_v1_p2"
+   "revision": "magnetism_v1_p2",
+   "cover_preview": "demo14_magnetism_v1_p2_cover.mp4",
+   "inner_preview": "demo14_magnetism_v1_p2_inner.mp4"
   },
   {
    "id": "resonance_1_p2",
@@ -220,7 +244,9 @@
    "inner_bytes": 2593130,
    "phone_bytes": 2606015,
    "work": "resonance",
-   "revision": "resonance_1_p2"
+   "revision": "resonance_1_p2",
+   "cover_preview": "demo14_resonance_1_p2_cover.mp4",
+   "inner_preview": "demo14_resonance_1_p2_inner.mp4"
   },
   {
    "id": "alloy_3_p2",
@@ -237,7 +263,9 @@
    "inner_bytes": 8628251,
    "phone_bytes": 6200709,
    "work": "alloy",
-   "revision": "alloy_3_p2"
+   "revision": "alloy_3_p2",
+   "cover_preview": "demo14_alloy_3_p2_cover.mp4",
+   "inner_preview": "demo14_alloy_3_p2_inner.mp4"
   },
   {
    "id": "aurora_3_p2",
@@ -254,7 +282,9 @@
    "inner_bytes": 4876807,
    "phone_bytes": 7532143,
    "work": "aurora",
-   "revision": "aurora_3_p2"
+   "revision": "aurora_3_p2",
+   "cover_preview": "demo14_aurora_3_p2_cover.mp4",
+   "inner_preview": "demo14_aurora_3_p2_inner.mp4"
   },
   {
    "id": "origami_3_p2",
@@ -271,7 +301,9 @@
    "inner_bytes": 4773271,
    "phone_bytes": 6454928,
    "work": "origami",
-   "revision": "origami_3_p2"
+   "revision": "origami_3_p2",
+   "cover_preview": "demo14_origami_3_p2_cover.mp4",
+   "inner_preview": "demo14_origami_3_p2_inner.mp4"
   },
   {
    "id": "resonance_waves_v1_p2",
@@ -288,7 +320,9 @@
    "inner_bytes": 6611187,
    "phone_bytes": 4452536,
    "work": "resonance_waves",
-   "revision": "resonance_waves_v1_p2"
+   "revision": "resonance_waves_v1_p2",
+   "cover_preview": "demo14_resonance_waves_v1_p2_cover.mp4",
+   "inner_preview": "demo14_resonance_waves_v1_p2_inner.mp4"
   },
   {
    "id": "blackhole_v9",
@@ -305,7 +339,9 @@
    "inner_bytes": 2170464,
    "phone_bytes": 1416809,
    "work": "blackhole",
-   "revision": "blackhole_v9"
+   "revision": "blackhole_v9",
+   "cover_preview": "demo14_blackhole_v9_cover.mp4",
+   "inner_preview": "demo14_blackhole_v9_inner.mp4"
   },
   {
    "id": "smoke_v2",
@@ -322,7 +358,9 @@
    "inner_bytes": 5218459,
    "phone_bytes": 2898548,
    "work": "smoke",
-   "revision": "smoke_v2"
+   "revision": "smoke_v2",
+   "cover_preview": "demo14_smoke_v2_cover.mp4",
+   "inner_preview": "demo14_smoke_v2_inner.mp4"
   },
   {
    "id": "plume_red_v3",
@@ -339,7 +377,9 @@
    "inner_bytes": 7919552,
    "phone_bytes": 4252424,
    "work": "plume_red",
-   "revision": "plume_red_v3"
+   "revision": "plume_red_v3",
+   "cover_preview": "demo14_plume_red_v3_cover.mp4",
+   "inner_preview": "demo14_plume_red_v3_inner.mp4"
   },
   {
    "id": "plume_blue_v2",
@@ -356,7 +396,9 @@
    "inner_bytes": 7474554,
    "phone_bytes": 4142360,
    "work": "plume_blue",
-   "revision": "plume_blue_v2"
+   "revision": "plume_blue_v2",
+   "cover_preview": "demo14_plume_blue_v2_cover.mp4",
+   "inner_preview": "demo14_plume_blue_v2_inner.mp4"
   },
   {
    "id": "rift_v5",
@@ -373,7 +415,9 @@
    "inner_bytes": 4856291,
    "phone_bytes": 2054470,
    "work": "rift",
-   "revision": "rift_v5"
+   "revision": "rift_v5",
+   "cover_preview": "demo14_rift_v5_cover.mp4",
+   "inner_preview": "demo14_rift_v5_inner.mp4"
   },
   {
    "id": "mercury_v2",
@@ -390,7 +434,9 @@
    "inner_bytes": 3919838,
    "phone_bytes": 1439845,
    "work": "mercury",
-   "revision": "mercury_v2"
+   "revision": "mercury_v2",
+   "cover_preview": "demo14_mercury_v2_cover.mp4",
+   "inner_preview": "demo14_mercury_v2_inner.mp4"
   },
   {
    "id": "silk_v5",
@@ -407,7 +453,9 @@
    "inner_bytes": 4413262,
    "phone_bytes": 2164549,
    "work": "silk",
-   "revision": "silk_v5"
+   "revision": "silk_v5",
+   "cover_preview": "demo14_silk_v5_cover.mp4",
+   "inner_preview": "demo14_silk_v5_inner.mp4"
   },
   {
    "id": "sunrise_nasa",
@@ -424,7 +472,9 @@
    "inner_bytes": 4120079,
    "phone_bytes": 1339553,
    "work": "sunrise_nasa",
-   "revision": "sunrise_nasa"
+   "revision": "sunrise_nasa",
+   "cover_preview": "demo14_sunrise_nasa_cover.mp4",
+   "inner_preview": "demo14_sunrise_nasa_inner.mp4"
   },
   {
    "id": "wave_v5",
@@ -441,7 +491,9 @@
    "inner_bytes": 2723166,
    "phone_bytes": 2157666,
    "work": "wave",
-   "revision": "wave_v5"
+   "revision": "wave_v5",
+   "cover_preview": "demo14_wave_v5_cover.mp4",
+   "inner_preview": "demo14_wave_v5_inner.mp4"
   },
   {
    "id": "spheres_v5",
@@ -458,7 +510,9 @@
    "inner_bytes": 2261472,
    "phone_bytes": 502818,
    "work": "spheres",
-   "revision": "spheres_v5"
+   "revision": "spheres_v5",
+   "cover_preview": "demo14_spheres_v5_cover.mp4",
+   "inner_preview": "demo14_spheres_v5_inner.mp4"
   }
  ]
 }
