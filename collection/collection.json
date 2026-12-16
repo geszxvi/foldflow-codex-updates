@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "items": [
   {
    "id": "cymatics_v1",
@@ -9,7 +9,14 @@
    "cover": "cymatics_v1_cover.mp4",
    "inner": "cymatics_v1_inner.mp4",
    "phone": "cymatics_v1_phone.mp4",
-   "phone_thumb": "cymatics_v1_phone.jpg"
+   "phone_thumb": "cymatics_v1_phone.jpg",
+   "preview": "quick13_cymatics_v1_preview.mp4",
+   "phone_preview": "quick13_cymatics_v1_phone_preview.mp4",
+   "cover_bytes": 9015361,
+   "inner_bytes": 15391278,
+   "phone_bytes": 23189780,
+   "work": "cymatics",
+   "revision": "cymatics_v1"
   },
   {
    "id": "velvet_v1",
@@ -19,7 +26,14 @@
    "cover": "velvet_v1_cover.mp4",
    "inner": "velvet_v1_inner.mp4",
    "phone": "velvet_v1_phone.mp4",
-   "phone_thumb": "velvet_v1_phone.jpg"
+   "phone_thumb": "velvet_v1_phone.jpg",
+   "preview": "quick13_velvet_v1_preview.mp4",
+   "phone_preview": "quick13_velvet_v1_phone_preview.mp4",
+   "cover_bytes": 9514244,
+   "inner_bytes": 15515317,
+   "phone_bytes": 23214517,
+   "work": "velvet",
+   "revision": "velvet_v1"
   },
   {
    "id": "moire_v1",
@@ -29,7 +43,14 @@
    "cover": "moire_v1_cover.mp4",
    "inner": "moire_v1_inner.mp4",
    "phone": "moire_v1_phone.mp4",
-   "phone_thumb": "moire_v1_phone.jpg"
+   "phone_thumb": "moire_v1_phone.jpg",
+   "preview": "quick13_moire_v1_preview.mp4",
+   "phone_preview": "quick13_moire_v1_phone_preview.mp4",
+   "cover_bytes": 5598675,
+   "inner_bytes": 14689421,
+   "phone_bytes": 16177582,
+   "work": "moire",
+   "revision": "moire_v1"
   },
   {
    "id": "cascade_v1",
@@ -39,7 +60,14 @@
    "cover": "cascade_v1_cover.mp4",
    "inner": "cascade_v1_inner.mp4",
    "phone": "cascade_v1_phone.mp4",
-   "phone_thumb": "cascade_v1_phone.jpg"
+   "phone_thumb": "cascade_v1_phone.jpg",
+   "preview": "quick13_cascade_v1_preview.mp4",
+   "phone_preview": "quick13_cascade_v1_phone_preview.mp4",
+   "cover_bytes": 7656778,
+   "inner_bytes": 12659910,
+   "phone_bytes": 18392874,
+   "work": "cascade",
+   "revision": "cascade_v1"
   },
   {
    "id": "domino_v1",
@@ -49,7 +77,14 @@
    "cover": "domino_v1_cover.mp4",
    "inner": "domino_v1_inner.mp4",
    "phone": "domino_v1_phone.mp4",
-   "phone_thumb": "domino_v1_phone.jpg"
+   "phone_thumb": "domino_v1_phone.jpg",
+   "preview": "quick13_domino_v1_preview.mp4",
+   "phone_preview": "quick13_domino_v1_phone_preview.mp4",
+   "cover_bytes": 6051843,
+   "inner_bytes": 12836052,
+   "phone_bytes": 16504225,
+   "work": "domino",
+   "revision": "domino_v1"
   },
   {
    "id": "kinetic_v1",
@@ -59,7 +94,14 @@
    "cover": "kinetic_v1_cover.mp4",
    "inner": "kinetic_v1_inner.mp4",
    "phone": "kinetic_v1_phone.mp4",
-   "phone_thumb": "kinetic_v1_phone.jpg"
+   "phone_thumb": "kinetic_v1_phone.jpg",
+   "preview": "quick13_kinetic_v1_preview.mp4",
+   "phone_preview": "quick13_kinetic_v1_phone_preview.mp4",
+   "cover_bytes": 5965601,
+   "inner_bytes": 13094466,
+   "phone_bytes": 18928490,
+   "work": "kinetic",
+   "revision": "kinetic_v1"
   },
   {
    "id": "infinity_v1",
@@ -69,7 +111,14 @@
    "cover": "infinity_v1_cover.mp4",
    "inner": "infinity_v1_inner.mp4",
    "phone": "infinity_v1_phone.mp4",
-   "phone_thumb": "infinity_v1_phone.jpg"
+   "phone_thumb": "infinity_v1_phone.jpg",
+   "preview": "quick13_infinity_v1_preview.mp4",
+   "phone_preview": "quick13_infinity_v1_phone_preview.mp4",
+   "cover_bytes": 3037981,
+   "inner_bytes": 12981836,
+   "phone_bytes": 15830666,
+   "work": "infinity",
+   "revision": "infinity_v1"
   },
   {
    "id": "morphogenesis_v1_p2",
@@ -79,7 +128,14 @@
    "cover": "morphogenesis_v1_cover.mp4",
    "inner": "morphogenesis_v1_inner.mp4",
    "phone": "morphogenesis_v1_continuous.mp4",
-   "phone_thumb": "morphogenesis_v1_phone.jpg"
+   "phone_thumb": "morphogenesis_v1_phone.jpg",
+   "preview": "quick13_morphogenesis_v1_p2_preview.mp4",
+   "phone_preview": "quick13_morphogenesis_v1_p2_phone_preview.mp4",
+   "cover_bytes": 598932,
+   "inner_bytes": 7786232,
+   "phone_bytes": 4859628,
+   "work": "morphogenesis",
+   "revision": "morphogenesis_v1_p2"
   },
   {
    "id": "metal_v4",
@@ -89,7 +145,14 @@
    "cover": "metal_v4_cover.mp4",
    "inner": "metal_v4_inner.mp4",
    "phone": "metal_v4_phone.mp4",
-   "phone_thumb": "metal_v4_phone.jpg"
+   "phone_thumb": "metal_v4_phone.jpg",
+   "preview": "quick13_metal_v4_preview.mp4",
+   "phone_preview": "quick13_metal_v4_phone_preview.mp4",
+   "cover_bytes": 1574391,
+   "inner_bytes": 6513620,
+   "phone_bytes": 2706736,
+   "work": "metal",
+   "revision": "metal_v4"
   },
   {
    "id": "flower_bl3",
@@ -99,7 +162,14 @@
    "cover": "flower_bl3_cover.mp4",
    "inner": "flower_bl3_inner.mp4",
    "phone": "flower_bl3_phone.mp4",
-   "phone_thumb": "flower_bl3_phone.jpg"
+   "phone_thumb": "flower_bl3_phone.jpg",
+   "preview": "quick13_flower_bl3_preview.mp4",
+   "phone_preview": "quick13_flower_bl3_phone_preview.mp4",
+   "cover_bytes": 4300047,
+   "inner_bytes": 8592423,
+   "phone_bytes": 11550662,
+   "work": "flower",
+   "revision": "flower_bl3"
   },
   {
    "id": "orbits_v5",
@@ -109,7 +179,14 @@
    "cover": "orbits_v5_cover.mp4",
    "inner": "orbits_v5_inner.mp4",
    "phone": "orbits_v5_phone.mp4",
-   "phone_thumb": "orbits_v5_phone.jpg"
+   "phone_thumb": "orbits_v5_phone.jpg",
+   "preview": "quick13_orbits_v5_preview.mp4",
+   "phone_preview": "quick13_orbits_v5_phone_preview.mp4",
+   "cover_bytes": 1629369,
+   "inner_bytes": 4516518,
+   "phone_bytes": 1844576,
+   "work": "orbits",
+   "revision": "orbits_v5"
   },
   {
    "id": "magnetism_v1_p2",
@@ -119,7 +196,14 @@
    "cover": "magnetism_v1_cover.mp4",
    "inner": "magnetism_v1_fast_inner.mp4",
    "phone": "magnetism_v1_continuous.mp4",
-   "phone_thumb": "magnetism_v1_phone.jpg"
+   "phone_thumb": "magnetism_v1_phone.jpg",
+   "preview": "quick13_magnetism_v1_p2_preview.mp4",
+   "phone_preview": "quick13_magnetism_v1_p2_phone_preview.mp4",
+   "cover_bytes": 666442,
+   "inner_bytes": 7677642,
+   "phone_bytes": 5057406,
+   "work": "magnetism",
+   "revision": "magnetism_v1_p2"
   },
   {
    "id": "resonance_1_p2",
@@ -129,7 +213,14 @@
    "cover": "resonance_v2_cover.mp4",
    "inner": "resonance_v2_fast_inner.mp4",
    "phone": "resonance_v2_continuous.mp4",
-   "phone_thumb": "resonance_v2_phone.jpg"
+   "phone_thumb": "resonance_v2_phone.jpg",
+   "preview": "quick13_resonance_1_p2_preview.mp4",
+   "phone_preview": "quick13_resonance_1_p2_phone_preview.mp4",
+   "cover_bytes": 534812,
+   "inner_bytes": 2593130,
+   "phone_bytes": 2606015,
+   "work": "resonance",
+   "revision": "resonance_1_p2"
   },
   {
    "id": "alloy_3_p2",
@@ -139,7 +230,14 @@
    "cover": "alloy_3_cover.mp4",
    "inner": "alloy_3_inner.mp4",
    "phone": "alloy_3_continuous.mp4",
-   "phone_thumb": "alloy_3_phone.jpg"
+   "phone_thumb": "alloy_3_phone.jpg",
+   "preview": "quick13_alloy_3_p2_preview.mp4",
+   "phone_preview": "quick13_alloy_3_p2_phone_preview.mp4",
+   "cover_bytes": 819026,
+   "inner_bytes": 8628251,
+   "phone_bytes": 6200709,
+   "work": "alloy",
+   "revision": "alloy_3_p2"
   },
   {
    "id": "aurora_3_p2",
@@ -149,7 +247,14 @@
    "cover": "aurora_3_cover.mp4",
    "inner": "aurora_3_inner.mp4",
    "phone": "aurora_3_continuous.mp4",
-   "phone_thumb": "aurora_3_phone.jpg"
+   "phone_thumb": "aurora_3_phone.jpg",
+   "preview": "quick13_aurora_3_p2_preview.mp4",
+   "phone_preview": "quick13_aurora_3_p2_phone_preview.mp4",
+   "cover_bytes": 2337479,
+   "inner_bytes": 4876807,
+   "phone_bytes": 7532143,
+   "work": "aurora",
+   "revision": "aurora_3_p2"
   },
   {
    "id": "origami_3_p2",
@@ -159,7 +264,14 @@
    "cover": "origami_3_cover.mp4",
    "inner": "origami_3_inner.mp4",
    "phone": "origami_3_continuous.mp4",
-   "phone_thumb": "origami_3_phone.jpg"
+   "phone_thumb": "origami_3_phone.jpg",
+   "preview": "quick13_origami_3_p2_preview.mp4",
+   "phone_preview": "quick13_origami_3_p2_phone_preview.mp4",
+   "cover_bytes": 2117530,
+   "inner_bytes": 4773271,
+   "phone_bytes": 6454928,
+   "work": "origami",
+   "revision": "origami_3_p2"
   },
   {
    "id": "resonance_waves_v1_p2",
@@ -169,7 +281,14 @@
    "cover": "resonance_1_cover.mp4",
    "inner": "resonance_1_inner.mp4",
    "phone": "resonance_1_continuous.mp4",
-   "phone_thumb": "resonance_1_phone.jpg"
+   "phone_thumb": "resonance_1_phone.jpg",
+   "preview": "quick13_resonance_waves_v1_p2_preview.mp4",
+   "phone_preview": "quick13_resonance_waves_v1_p2_phone_preview.mp4",
+   "cover_bytes": 534812,
+   "inner_bytes": 6611187,
+   "phone_bytes": 4452536,
+   "work": "resonance_waves",
+   "revision": "resonance_waves_v1_p2"
   },
   {
    "id": "blackhole_v9",
@@ -179,7 +298,14 @@
    "cover": "blackhole_v9_cover.mp4",
    "inner": "blackhole_v9_inner.mp4",
    "phone": "blackhole_v9_phone.mp4",
-   "phone_thumb": "blackhole_v9_phone.jpg"
+   "phone_thumb": "blackhole_v9_phone.jpg",
+   "preview": "quick13_blackhole_v9_preview.mp4",
+   "phone_preview": "quick13_blackhole_v9_phone_preview.mp4",
+   "cover_bytes": 907347,
+   "inner_bytes": 2170464,
+   "phone_bytes": 1416809,
+   "work": "blackhole",
+   "revision": "blackhole_v9"
   },
   {
    "id": "smoke_v2",
@@ -189,7 +315,14 @@
    "cover": "smoke_v2_cover.mp4",
    "inner": "smoke_v2_inner.mp4",
    "phone": "smoke_v2_phone.mp4",
-   "phone_thumb": "smoke_v2_phone.jpg"
+   "phone_thumb": "smoke_v2_phone.jpg",
+   "preview": "quick13_smoke_v2_preview.mp4",
+   "phone_preview": "quick13_smoke_v2_phone_preview.mp4",
+   "cover_bytes": 1062213,
+   "inner_bytes": 5218459,
+   "phone_bytes": 2898548,
+   "work": "smoke",
+   "revision": "smoke_v2"
   },
   {
    "id": "plume_red_v3",
@@ -199,7 +332,14 @@
    "cover": "plume_red_v3_cover.mp4",
    "inner": "plume_red_v3_inner.mp4",
    "phone": "plume_red_v3_phone.mp4",
-   "phone_thumb": "plume_red_v3_phone.jpg"
+   "phone_thumb": "plume_red_v3_phone.jpg",
+   "preview": "quick13_plume_red_v3_preview.mp4",
+   "phone_preview": "quick13_plume_red_v3_phone_preview.mp4",
+   "cover_bytes": 1827899,
+   "inner_bytes": 7919552,
+   "phone_bytes": 4252424,
+   "work": "plume_red",
+   "revision": "plume_red_v3"
   },
   {
    "id": "plume_blue_v2",
@@ -209,7 +349,14 @@
    "cover": "plume_blue_v2_cover.mp4",
    "inner": "plume_blue_v2_inner.mp4",
    "phone": "plume_blue_v2_phone.mp4",
-   "phone_thumb": "plume_blue_v2_phone.jpg"
+   "phone_thumb": "plume_blue_v2_phone.jpg",
+   "preview": "quick13_plume_blue_v2_preview.mp4",
+   "phone_preview": "quick13_plume_blue_v2_phone_preview.mp4",
+   "cover_bytes": 1767970,
+   "inner_bytes": 7474554,
+   "phone_bytes": 4142360,
+   "work": "plume_blue",
+   "revision": "plume_blue_v2"
   },
   {
    "id": "rift_v5",
@@ -219,7 +366,14 @@
    "cover": "rift_v5_cover.mp4",
    "inner": "rift_v5_inner.mp4",
    "phone": "rift_v5_phone.mp4",
-   "phone_thumb": "rift_v5_phone.jpg"
+   "phone_thumb": "rift_v5_phone.jpg",
+   "preview": "quick13_rift_v5_preview.mp4",
+   "phone_preview": "quick13_rift_v5_phone_preview.mp4",
+   "cover_bytes": 2597706,
+   "inner_bytes": 4856291,
+   "phone_bytes": 2054470,
+   "work": "rift",
+   "revision": "rift_v5"
   },
   {
    "id": "mercury_v2",
@@ -229,7 +383,14 @@
    "cover": "mercury_v2_cover.mp4",
    "inner": "mercury_v2_inner.mp4",
    "phone": "mercury_v2_phone.mp4",
-   "phone_thumb": "mercury_v2_phone.jpg"
+   "phone_thumb": "mercury_v2_phone.jpg",
+   "preview": "quick13_mercury_v2_preview.mp4",
+   "phone_preview": "quick13_mercury_v2_phone_preview.mp4",
+   "cover_bytes": 792653,
+   "inner_bytes": 3919838,
+   "phone_bytes": 1439845,
+   "work": "mercury",
+   "revision": "mercury_v2"
   },
   {
    "id": "silk_v5",
@@ -239,7 +400,14 @@
    "cover": "silk_v5_cover.mp4",
    "inner": "silk_v5_inner.mp4",
    "phone": "silk_v5_phone.mp4",
-   "phone_thumb": "silk_v5_phone.jpg"
+   "phone_thumb": "silk_v5_phone.jpg",
+   "preview": "quick13_silk_v5_preview.mp4",
+   "phone_preview": "quick13_silk_v5_phone_preview.mp4",
+   "cover_bytes": 1218426,
+   "inner_bytes": 4413262,
+   "phone_bytes": 2164549,
+   "work": "silk",
+   "revision": "silk_v5"
   },
   {
    "id": "sunrise_nasa",
@@ -249,7 +417,14 @@
    "cover": "sunrise_nasa_cover.mp4",
    "inner": "sunrise_nasa_inner.mp4",
    "phone": "sunrise_nasa_phone.mp4",
-   "phone_thumb": "sunrise_nasa_phone.jpg"
+   "phone_thumb": "sunrise_nasa_phone.jpg",
+   "preview": "quick13_sunrise_nasa_preview.mp4",
+   "phone_preview": "quick13_sunrise_nasa_phone_preview.mp4",
+   "cover_bytes": 2513466,
+   "inner_bytes": 4120079,
+   "phone_bytes": 1339553,
+   "work": "sunrise_nasa",
+   "revision": "sunrise_nasa"
   },
   {
    "id": "wave_v5",
@@ -259,7 +434,14 @@
    "cover": "wave_v5_cover.mp4",
    "inner": "wave_v5_inner.mp4",
    "phone": "wave_v5_phone.mp4",
-   "phone_thumb": "wave_v5_phone.jpg"
+   "phone_thumb": "wave_v5_phone.jpg",
+   "preview": "quick13_wave_v5_preview.mp4",
+   "phone_preview": "quick13_wave_v5_phone_preview.mp4",
+   "cover_bytes": 1187431,
+   "inner_bytes": 2723166,
+   "phone_bytes": 2157666,
+   "work": "wave",
+   "revision": "wave_v5"
   },
   {
    "id": "spheres_v5",
@@ -269,7 +451,14 @@
    "cover": "spheres_v5_cover.mp4",
    "inner": "spheres_v5_inner.mp4",
    "phone": "spheres_v5_phone.mp4",
-   "phone_thumb": "spheres_v5_phone.jpg"
+   "phone_thumb": "spheres_v5_phone.jpg",
+   "preview": "quick13_spheres_v5_preview.mp4",
+   "phone_preview": "quick13_spheres_v5_phone_preview.mp4",
+   "cover_bytes": 819114,
+   "inner_bytes": 2261472,
+   "phone_bytes": 502818,
+   "work": "spheres",
+   "revision": "spheres_v5"
   }
  ]
 }
