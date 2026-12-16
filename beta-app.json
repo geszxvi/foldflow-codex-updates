@@ -1,7 +1,7 @@
 {
-  "versionCode": 162,
-  "versionName": "12.8.12",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.12.apk",
-  "notes": "При загрузке обоев из коллекции Fold Flow 2 прогресс показывает только кольцо на карточке. Можно сразу продолжать просмотр коллекции. Когда обои загрузятся, откроется экран «Применить».",
-  "sha256": "1036c2d665fd4a19365022ff85fd64fdaa3dbdcfcea4b81209de2012bb2db414"
+  "versionCode": 163,
+  "versionName": "13.0",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.0.apk",
+  "notes": "Каталог открывается на Fold Flow. Посмотрите короткий ролик до загрузки и весь переход перед применением. В «Моих обоях» появились папки и быстрые фильтры. В «Экранах» можно примерить обои и цвет без сохранения. Для обычных смартфонов загружается один ролик. Обновлены расписание, эффекты и резервные копии.",
+  "sha256": "f0119d775fe76b7b40351ae36b73e9f289c4b0ebce5e411ea67d86dfc65c57e5"
 }
