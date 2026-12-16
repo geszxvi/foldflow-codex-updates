@@ -1,26 +1,6 @@
 {
- "version": 10,
+ "version": 11,
  "items": [
-  {
-   "id": "beyond_v1",
-   "name": "По ту сторону",
-   "name_en": "Beyond",
-   "thumb": "beyond_v1_thumb.jpg",
-   "cover": "beyond_v1_cover.mp4",
-   "inner": "beyond_v1_inner.mp4",
-   "phone": "beyond_v1_phone.mp4",
-   "phone_thumb": "beyond_v1_phone.jpg"
-  },
-  {
-   "id": "leviathan_v1",
-   "name": "Левиафан",
-   "name_en": "Leviathan",
-   "thumb": "leviathan_v1_thumb.jpg",
-   "cover": "leviathan_v1_cover.mp4",
-   "inner": "leviathan_v1_inner.mp4",
-   "phone": "leviathan_v1_phone.mp4",
-   "phone_thumb": "leviathan_v1_phone.jpg"
-  },
   {
    "id": "cascade_v1",
    "name": "Каскад",
