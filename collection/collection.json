@@ -1,6 +1,36 @@
 {
- "version": 11,
+ "version": 12,
  "items": [
+  {
+   "id": "cymatics_v1",
+   "name": "Киматика",
+   "name_en": "Cymatics",
+   "thumb": "cymatics_v1_thumb.jpg",
+   "cover": "cymatics_v1_cover.mp4",
+   "inner": "cymatics_v1_inner.mp4",
+   "phone": "cymatics_v1_phone.mp4",
+   "phone_thumb": "cymatics_v1_phone.jpg"
+  },
+  {
+   "id": "velvet_v1",
+   "name": "Бархат",
+   "name_en": "Velvet",
+   "thumb": "velvet_v1_thumb.jpg",
+   "cover": "velvet_v1_cover.mp4",
+   "inner": "velvet_v1_inner.mp4",
+   "phone": "velvet_v1_phone.mp4",
+   "phone_thumb": "velvet_v1_phone.jpg"
+  },
+  {
+   "id": "moire_v1",
+   "name": "Муар",
+   "name_en": "Moiré",
+   "thumb": "moire_v1_thumb.jpg",
+   "cover": "moire_v1_cover.mp4",
+   "inner": "moire_v1_inner.mp4",
+   "phone": "moire_v1_phone.mp4",
+   "phone_thumb": "moire_v1_phone.jpg"
+  },
   {
    "id": "cascade_v1",
    "name": "Каскад",
