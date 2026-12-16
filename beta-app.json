@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "12.8.11",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.11.apk",
-  "notes": "На карточке обоев появилось кольцо загрузки. Оно показывает прогресс, даже если закрыть нижнюю плашку. В коллекции две новые пары — «По ту сторону» и «Левиафан». Для обычных смартфонов у каждой есть непрерывная анимация.",
-  "sha256": "d0a124d4d349f24b33df7026b929e33bc16cd008a8859021dd2266df4927aed3"
+  "versionCode": 162,
+  "versionName": "12.8.12",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-12.8.12.apk",
+  "notes": "При загрузке обоев из коллекции Fold Flow 2 прогресс показывает только кольцо на карточке. Можно сразу продолжать просмотр коллекции. Когда обои загрузятся, откроется экран «Применить».",
+  "sha256": "1036c2d665fd4a19365022ff85fd64fdaa3dbdcfcea4b81209de2012bb2db414"
 }
