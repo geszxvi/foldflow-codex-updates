@@ -1,7 +1,7 @@
 {
-  "versionCode": 172,
-  "versionName": "13.2.1",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.2.1.apk",
-  "notes": "На Galaxy Z Fold8 Ultra в предпросмотре по умолчанию включена 3D-модель. Раскрытие синхронизировано с обновлением дисплея, движение в середине поворота смягчено. Для других складных телефонов сохранена обычная анимация.",
-  "sha256": "af7432b93803cffe03392b372d46332eb7cc7517de460d081562d3c5f7b3f114"
+  "versionCode": 173,
+  "versionName": "13.2.2",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.2.2.apk",
+  "notes": "На Galaxy Z Fold8 Ultra изменён вывод 3D-анимации раскрытия в предпросмотре. Уменьшено резкое ускорение створки в середине поворота. Длительность и масштаб сохранены.",
+  "sha256": "9cd47a4ab32629d8355fc4d2004993cb8322d5889dfe79e6c68caa17c93f521d"
 }
