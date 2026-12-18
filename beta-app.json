@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "13.2.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.2.3.apk",
-  "notes": "На раскрытом телефоне в настройках эффектов убраны точки под значками. Значки снова выровнены по центру названий. На внешнем экране точки сохранены.",
-  "sha256": "1677229fff4cb26635d86cf3b4d0ff71481378f14df3c1e15ce223f91465bd10"
+  "versionCode": 175,
+  "versionName": "13.2.4",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.2.4.apk",
+  "notes": "Фоновые паузы больше не вызывают сообщение о падении. На обоих экранах обои проверяют поступление видеокадров и при сбое пробуют воспроизвести только видеодорожку, в том числе во время музыки.",
+  "sha256": "c0722809f37617e3cc8cf430bfe8400dc2e35a26f047443c663bd6170620965b"
 }
