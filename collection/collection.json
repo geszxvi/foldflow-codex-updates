@@ -1,6 +1,25 @@
 {
- "version": 21,
+ "version": 22,
  "items": [
+  {
+   "id": "calibre_v1",
+   "name": "Механизм времени",
+   "name_en": "The Mechanics of Time",
+   "thumb": "calibre_v1_thumb.jpg",
+   "phone_thumb": "calibre_v1_phone.jpg",
+   "cover": "calibre_v1_cover.mp4",
+   "inner": "calibre_v1_inner.mp4",
+   "phone": "calibre_v1_phone.mp4",
+   "preview": "quick13_calibre_v1_preview.mp4",
+   "phone_preview": "quick13_calibre_v1_phone_preview.mp4",
+   "cover_preview": "demo14_calibre_v1_cover.mp4",
+   "inner_preview": "demo14_calibre_v1_inner.mp4",
+   "work": "calibre",
+   "revision": "calibre_v1",
+   "cover_bytes": 11810503,
+   "inner_bytes": 24903238,
+   "phone_bytes": 28255686
+  },
   {
    "id": "abyss_v1",
    "name": "Подо льдом",
