@@ -1,6 +1,25 @@
 {
- "version": 23,
+ "version": 24,
  "items": [
+  {
+   "id": "snowdrift_v1",
+   "name": "Porsche 911 · Snow Drift",
+   "name_en": "Porsche 911 · Snow Drift",
+   "thumb": "snowdrift_v1_thumb.jpg",
+   "phone_thumb": "snowdrift_v1_phone.jpg",
+   "inner": "snowdrift_v1_inner.mp4",
+   "cover": "snowdrift_v1_cover.mp4",
+   "phone": "snowdrift_v1_phone.mp4",
+   "preview": "quick13_snowdrift_v1_preview.mp4",
+   "phone_preview": "quick13_snowdrift_v1_phone_preview.mp4",
+   "cover_preview": "demo14_snowdrift_v1_cover.mp4",
+   "inner_preview": "demo14_snowdrift_v1_inner.mp4",
+   "work": "snowdrift",
+   "revision": "snowdrift_v1",
+   "cover_bytes": 9881953,
+   "inner_bytes": 25111970,
+   "phone_bytes": 27378837
+  },
   {
    "id": "calibre_v2",
    "name": "Механизм времени",
