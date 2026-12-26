@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "13.2.4",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.2.4.apk",
-  "notes": "Фоновые паузы больше не вызывают сообщение о падении. На обоих экранах обои проверяют поступление видеокадров и при сбое пробуют воспроизвести только видеодорожку, в том числе во время музыки.",
-  "sha256": "c0722809f37617e3cc8cf430bfe8400dc2e35a26f047443c663bd6170620965b"
+  "versionCode": 176,
+  "versionName": "13.3",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.3.apk",
+  "notes": "Обновлены импорт, сохранение библиотеки, проверка загрузок, хранилище и восстановление резервных копий. Улучшены выбор экрана Fold и запуск обоев. Для файлов со звуком проигрывается только видео. Доработаны энергосбережение, освобождение памяти и отчёты о сбоях.",
+  "sha256": "d6a3aa503a2beb34bb84fd166cb8f8cc61e27bb1923e5ea0de0af29e2ec2eb2b"
 }
