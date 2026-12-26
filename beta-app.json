@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "13.3",
-  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.3.apk",
-  "notes": "Обновлены импорт, сохранение библиотеки, проверка загрузок, хранилище и восстановление резервных копий. Улучшены выбор экрана Fold и запуск обоев. Для файлов со звуком проигрывается только видео. Доработаны энергосбережение, освобождение памяти и отчёты о сбоях.",
-  "sha256": "d6a3aa503a2beb34bb84fd166cb8f8cc61e27bb1923e5ea0de0af29e2ec2eb2b"
+  "versionCode": 177,
+  "versionName": "13.4",
+  "apk": "https://raw.githubusercontent.com/geszxvi/foldflow-codex-updates/main/FoldFlow-2-13.4.apk",
+  "notes": "В коллекции можно выбрать цвет обоев перед загрузкой. Красный и синий дым объединены в карточку «Дым». Приложение запоминает выбранный цвет. Ранее сохранённые варианты остаются в «Моих обоях».",
+  "sha256": "034bf02e4e5dcd2315a03aaa985ed17c6ecb7e6eddc53918358a82df5ec522b2"
 }
