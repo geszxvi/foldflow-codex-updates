@@ -1,879 +1,2209 @@
 {
- "version": 31,
- "items": [
-  {
-   "id": "bloom_emerald_v1",
-   "name": "Хрустальный бутон · Изумруд",
-   "name_en": "Crystal Bloom · Emerald",
-   "work": "bloom_emerald",
-   "inner": "bloom_emerald_v1_inner.mp4",
-   "phone": "bloom_emerald_v1_phone.mp4",
-   "cover": "bloom_emerald_v1_cover.mp4",
-   "thumb": "bloom_emerald_v1_thumb.jpg",
-   "phone_thumb": "bloom_emerald_v1_phone_thumb.jpg",
-   "preview": "quick13_bloom_emerald_v1_preview.mp4",
-   "phone_preview": "quick13_bloom_emerald_v1_phone_preview.mp4",
-   "cover_preview": "demo14_bloom_emerald_v1_cover.mp4",
-   "inner_preview": "demo14_bloom_emerald_v1_inner.mp4",
-   "revision": "bloom_emerald_v1",
-   "cover_bytes": 931825,
-   "inner_bytes": 4933191,
-   "phone_bytes": 4495372
-  },
-  {
-   "id": "lattice_silver_v5",
-   "name": "Серебряная паутина",
-   "name_en": "Lattice Silver",
-   "work": "lattice_silver",
-   "inner": "lattice_silver_v5_inner.mp4",
-   "phone": "lattice_silver_v5_phone.mp4",
-   "cover": "lattice_silver_v5_cover.mp4",
-   "thumb": "lattice_silver_v5_thumb.jpg",
-   "phone_thumb": "lattice_silver_v5_phone_thumb.jpg",
-   "preview": "quick13_lattice_silver_v5_preview.mp4",
-   "phone_preview": "quick13_lattice_silver_v5_phone_preview.mp4",
-   "cover_preview": "demo14_lattice_silver_v5_cover.mp4",
-   "inner_preview": "demo14_lattice_silver_v5_inner.mp4",
-   "revision": "lattice_silver_v5",
-   "cover_bytes": 2407767,
-   "inner_bytes": 8477144,
-   "phone_bytes": 7905799
-  },
-  {
-   "id": "silk_prismatic_v5",
-   "name": "Шёлк · Призма",
-   "name_en": "Silk Prismatic",
-   "work": "silk_prismatic",
-   "inner": "silk_prismatic_v5_inner.mp4",
-   "phone": "silk_prismatic_v5_phone.mp4",
-   "cover": "silk_prismatic_v5_cover.mp4",
-   "thumb": "silk_prismatic_v5_thumb.jpg",
-   "phone_thumb": "silk_prismatic_v5_phone_thumb.jpg",
-   "preview": "quick13_silk_prismatic_v5_preview.mp4",
-   "phone_preview": "quick13_silk_prismatic_v5_phone_preview.mp4",
-   "cover_preview": "demo14_silk_prismatic_v5_cover.mp4",
-   "inner_preview": "demo14_silk_prismatic_v5_inner.mp4",
-   "revision": "silk_prismatic_v5",
-   "cover_bytes": 1200379,
-   "inner_bytes": 3689405,
-   "phone_bytes": 3107580
-  },
-  {
-   "id": "snowdrift_v7",
-   "name": "Porsche 911 · Snow Drift",
-   "name_en": "Porsche 911 · Snow Drift",
-   "thumb": "snowdrift_v7_thumb.jpg",
-   "phone_thumb": "snowdrift_v7_phone.jpg",
-   "inner": "snowdrift_v7_inner.mp4",
-   "cover": "snowdrift_v7_cover.mp4",
-   "phone": "snowdrift_v7_phone.mp4",
-   "preview": "quick13_snowdrift_v7_preview.mp4",
-   "phone_preview": "quick13_snowdrift_v7_phone_preview.mp4",
-   "cover_preview": "demo14_snowdrift_v7_cover.mp4",
-   "inner_preview": "demo14_snowdrift_v7_inner.mp4",
-   "work": "snowdrift",
-   "revision": "snowdrift_v7",
-   "cover_bytes": 5625244,
-   "inner_bytes": 19749569,
-   "phone_bytes": 18248397
-  },
-  {
-   "id": "calibre_v2",
-   "name": "Механизм времени",
-   "name_en": "The Mechanics of Time",
-   "thumb": "calibre_v1_thumb.jpg",
-   "phone_thumb": "calibre_v1_phone.jpg",
-   "cover": "calibre_v2_cover.mp4",
-   "inner": "calibre_v1_inner.mp4",
-   "phone": "calibre_v1_phone.mp4",
-   "preview": "quick13_calibre_v2_preview.mp4",
-   "phone_preview": "quick13_calibre_v1_phone_preview.mp4",
-   "cover_preview": "demo14_calibre_v2_cover.mp4",
-   "inner_preview": "demo14_calibre_v1_inner.mp4",
-   "work": "calibre",
-   "revision": "calibre_v2",
-   "cover_bytes": 11745943,
-   "inner_bytes": 24903238,
-   "phone_bytes": 28255686
-  },
-  {
-   "id": "abyss_v1",
-   "name": "Подо льдом",
-   "name_en": "Beneath the Ice",
-   "thumb": "abyss_v1_thumb.jpg",
-   "cover": "abyss_v1_cover.mp4",
-   "inner": "abyss_v1_inner.mp4",
-   "phone": "abyss_v1_phone.mp4",
-   "phone_thumb": "abyss_v1_phone.jpg",
-   "preview": "quick13_abyss_v1_preview.mp4",
-   "phone_preview": "quick13_abyss_v1_phone_preview.mp4",
-   "cover_preview": "demo14_abyss_v1_cover.mp4",
-   "inner_preview": "demo14_abyss_v1_inner.mp4",
-   "work": "abyss",
-   "revision": "abyss_v1",
-   "cover_bytes": 6344069,
-   "inner_bytes": 20770090,
-   "phone_bytes": 16620157
-  },
-  {
-   "id": "alpine_v1",
-   "name": "Porsche 911 · Рождество в Альпах",
-   "name_en": "Porsche 911 · Alpine Christmas",
-   "thumb": "alpine_v1_thumb.jpg",
-   "cover": "alpine_v1_cover.mp4",
-   "inner": "alpine_v1_inner.mp4",
-   "phone": "alpine_v1_phone.mp4",
-   "phone_thumb": "alpine_v1_phone.jpg",
-   "preview": "quick13_alpine_v1_preview.mp4",
-   "phone_preview": "quick13_alpine_v1_phone_preview.mp4",
-   "cover_preview": "demo14_alpine_v1_cover.mp4",
-   "inner_preview": "demo14_alpine_v1_inner.mp4",
-   "work": "alpine",
-   "revision": "alpine_v1",
-   "cover_bytes": 7219901,
-   "inner_bytes": 24430719,
-   "phone_bytes": 20300519
-  },
-  {
-   "id": "arctic_v1",
-   "name": "Сердце Арктики",
-   "name_en": "Arctic Heart",
-   "thumb": "arctic_v1_thumb.jpg",
-   "cover": "arctic_v1_cover.mp4",
-   "inner": "arctic_v1_inner.mp4",
-   "phone": "arctic_v1_phone.mp4",
-   "phone_thumb": "arctic_v1_phone.jpg",
-   "preview": "quick13_arctic_v1_preview.mp4",
-   "phone_preview": "quick13_arctic_v1_phone_preview.mp4",
-   "cover_preview": "demo14_arctic_v1_cover.mp4",
-   "inner_preview": "demo14_arctic_v1_inner.mp4",
-   "work": "arctic",
-   "revision": "arctic_v1",
-   "cover_bytes": 4204820,
-   "inner_bytes": 19103461,
-   "phone_bytes": 13506577
-  },
-  {
-   "id": "eclipse_v1",
-   "name": "Затмение",
-   "name_en": "Eclipse",
-   "thumb": "eclipse_v1_thumb.jpg",
-   "cover": "eclipse_v1_cover.mp4",
-   "inner": "eclipse_v1_inner.mp4",
-   "phone": "eclipse_v1_phone.mp4",
-   "phone_thumb": "eclipse_v1_phone.jpg",
-   "preview": "quick13_eclipse_v1_preview.mp4",
-   "phone_preview": "quick13_eclipse_v1_phone_preview.mp4",
-   "cover_preview": "demo14_eclipse_v1_cover.mp4",
-   "inner_preview": "demo14_eclipse_v1_inner.mp4",
-   "work": "eclipse",
-   "revision": "eclipse_v1",
-   "cover_bytes": 5677276,
-   "inner_bytes": 21584029,
-   "phone_bytes": 15777509
-  },
-  {
-   "id": "star_v1",
-   "name": "Вифлеемская звезда",
-   "name_en": "Star of Bethlehem",
-   "thumb": "star_v1_thumb.jpg",
-   "cover": "star_v1_cover.mp4",
-   "inner": "star_v1_inner.mp4",
-   "phone": "star_v1_phone.mp4",
-   "phone_thumb": "star_v1_phone.jpg",
-   "preview": "quick13_star_v1_preview.mp4",
-   "phone_preview": "quick13_star_v1_phone_preview.mp4",
-   "cover_preview": "demo14_star_v1_cover.mp4",
-   "inner_preview": "demo14_star_v1_inner.mp4",
-   "work": "star",
-   "revision": "star_v1",
-   "cover_bytes": 13922550,
-   "inner_bytes": 25045779,
-   "phone_bytes": 35360152
-  },
-  {
-   "id": "parade_v1",
-   "name": "Парад планет",
-   "name_en": "Planet Parade",
-   "thumb": "parade_v1_thumb.jpg",
-   "cover": "parade_v1_cover.mp4",
-   "inner": "parade_v1_inner.mp4",
-   "phone": "parade_v1_phone.mp4",
-   "phone_thumb": "parade_v1_phone.jpg",
-   "work": "parade",
-   "revision": "parade_v1",
-   "preview": "quick13_parade_v1_preview.mp4",
-   "phone_preview": "quick13_parade_v1_phone_preview.mp4",
-   "cover_preview": "demo14_parade_v1_cover.mp4",
-   "inner_preview": "demo14_parade_v1_inner.mp4",
-   "cover_bytes": 5415578,
-   "inner_bytes": 17811680,
-   "phone_bytes": 14206711
-  },
-  {
-   "id": "jupiter_v1",
-   "name": "Великий Юпитер",
-   "name_en": "Mighty Jupiter",
-   "thumb": "jupiter_v1_thumb.jpg",
-   "cover": "jupiter_v1_cover.mp4",
-   "inner": "jupiter_v1_inner.mp4",
-   "phone": "jupiter_v1_phone.mp4",
-   "phone_thumb": "jupiter_v1_phone.jpg",
-   "work": "jupiter",
-   "revision": "jupiter_v1",
-   "preview": "quick13_jupiter_v1_preview.mp4",
-   "phone_preview": "quick13_jupiter_v1_phone_preview.mp4",
-   "cover_preview": "demo14_jupiter_v1_cover.mp4",
-   "inner_preview": "demo14_jupiter_v1_inner.mp4",
-   "cover_bytes": 7020272,
-   "inner_bytes": 21068782,
-   "phone_bytes": 23970460
-  },
-  {
-   "id": "polar_v1",
-   "name": "Полярное Рождество",
-   "name_en": "Polar Christmas",
-   "thumb": "polar_v1_thumb.jpg",
-   "cover": "polar_v1_cover.mp4",
-   "inner": "polar_v1_inner.mp4",
-   "phone": "polar_v1_phone.mp4",
-   "phone_thumb": "polar_v1_phone.jpg",
-   "work": "polar",
-   "revision": "polar_v1",
-   "preview": "quick13_polar_v1_preview.mp4",
-   "phone_preview": "quick13_polar_v1_phone_preview.mp4",
-   "cover_preview": "demo14_polar_v1_cover.mp4",
-   "inner_preview": "demo14_polar_v1_inner.mp4",
-   "cover_bytes": 13795649,
-   "inner_bytes": 21461749,
-   "phone_bytes": 32309879
-  },
-  {
-   "id": "express_v1",
-   "name": "Рождественский экспресс",
-   "name_en": "Christmas Express",
-   "thumb": "express_v1_thumb.jpg",
-   "cover": "express_v1_cover.mp4",
-   "inner": "express_v1_inner.mp4",
-   "phone": "express_v1_phone.mp4",
-   "phone_thumb": "express_v1_phone.jpg",
-   "work": "express",
-   "revision": "express_v1",
-   "preview": "quick13_express_v1_preview.mp4",
-   "phone_preview": "quick13_express_v1_phone_preview.mp4",
-   "cover_preview": "demo14_express_v1_cover.mp4",
-   "inner_preview": "demo14_express_v1_inner.mp4",
-   "cover_bytes": 10490395,
-   "inner_bytes": 21794530,
-   "phone_bytes": 31704610
-  },
-  {
-   "id": "hoarfrost_v2",
-   "name": "Морозное дыхание II",
-   "name_en": "Frost Breath II",
-   "thumb": "hoarfrost_v2_thumb.jpg",
-   "cover": "hoarfrost_v2_cover.mp4",
-   "inner": "hoarfrost_v2_inner.mp4",
-   "phone": "hoarfrost_v2_phone.mp4",
-   "phone_thumb": "hoarfrost_v2_phone.jpg",
-   "work": "hoarfrost_ii",
-   "revision": "hoarfrost_v2",
-   "preview": "quick13_hoarfrost_v2_preview.mp4",
-   "phone_preview": "quick13_hoarfrost_v2_phone_preview.mp4",
-   "cover_preview": "demo14_hoarfrost_v2_cover.mp4",
-   "inner_preview": "demo14_hoarfrost_v2_inner.mp4",
-   "cover_bytes": 8276182,
-   "inner_bytes": 28463395,
-   "phone_bytes": 35553137
-  },
-  {
-   "id": "horizon_v2",
-   "name": "Горизонт событий II",
-   "name_en": "Event Horizon II",
-   "thumb": "horizon_v2_thumb.jpg",
-   "cover": "horizon_v2_cover.mp4",
-   "inner": "horizon_v2_inner.mp4",
-   "phone": "horizon_v2_phone.mp4",
-   "phone_thumb": "horizon_v2_phone.jpg",
-   "work": "horizon_ii",
-   "revision": "horizon_v2",
-   "preview": "quick13_horizon_v2_preview.mp4",
-   "phone_preview": "quick13_horizon_v2_phone_preview.mp4",
-   "cover_preview": "demo14_horizon_v2_cover.mp4",
-   "inner_preview": "demo14_horizon_v2_inner.mp4",
-   "cover_bytes": 9085967,
-   "inner_bytes": 27895891,
-   "phone_bytes": 25147850
-  },
-  {
-   "id": "earth_v1",
-   "name": "Земля · Ночная сторона",
-   "name_en": "Earth · Night Side",
-   "thumb": "earth_v1_thumb.jpg",
-   "cover": "earth_v1_cover.mp4",
-   "inner": "earth_v1_inner.mp4",
-   "phone": "earth_v1_phone.mp4",
-   "phone_thumb": "earth_v1_phone.jpg",
-   "work": "earth",
-   "revision": "earth_v1",
-   "preview": "quick13_earth_v1_preview.mp4",
-   "phone_preview": "quick13_earth_v1_phone_preview.mp4",
-   "cover_preview": "demo14_earth_v1_cover.mp4",
-   "inner_preview": "demo14_earth_v1_inner.mp4",
-   "cover_bytes": 3430224,
-   "inner_bytes": 20629298,
-   "phone_bytes": 15298625
-  },
-  {
-   "id": "saturn_v2",
-   "name": "Кольца Сатурна",
-   "name_en": "Saturn’s Rings",
-   "thumb": "saturn_v2_thumb.jpg",
-   "cover": "saturn_v2_cover.mp4",
-   "inner": "saturn_v2_inner.mp4",
-   "phone": "saturn_v2_phone.mp4",
-   "phone_thumb": "saturn_v2_phone.jpg",
-   "work": "saturn",
-   "revision": "saturn_v2",
-   "preview": "quick13_saturn_v2_preview.mp4",
-   "phone_preview": "quick13_saturn_v2_phone_preview.mp4",
-   "cover_preview": "demo14_saturn_v2_cover.mp4",
-   "inner_preview": "demo14_saturn_v2_inner.mp4",
-   "cover_bytes": 2618083,
-   "inner_bytes": 10015707,
-   "phone_bytes": 6753656
-  },
-  {
-   "id": "noel_v2",
-   "name": "Хрустальное Рождество",
-   "name_en": "Crystal Christmas",
-   "thumb": "noel_v2_thumb.jpg",
-   "cover": "noel_v2_cover.mp4",
-   "inner": "noel_v2_inner.mp4",
-   "phone": "noel_v2_phone.mp4",
-   "phone_thumb": "noel_v2_phone.jpg",
-   "work": "noel",
-   "revision": "noel_v2",
-   "preview": "quick13_noel_v2_preview.mp4",
-   "phone_preview": "quick13_noel_v2_phone_preview.mp4",
-   "cover_preview": "demo14_noel_v2_cover.mp4",
-   "inner_preview": "demo14_noel_v2_inner.mp4",
-   "cover_bytes": 6878178,
-   "inner_bytes": 20974845,
-   "phone_bytes": 28568014
-  },
-  {
-   "id": "cymatics_v1",
-   "name": "Киматика",
-   "name_en": "Cymatics",
-   "thumb": "cymatics_v1_thumb.jpg",
-   "cover": "cymatics_v1_cover.mp4",
-   "inner": "cymatics_v1_inner.mp4",
-   "phone": "cymatics_v1_phone.mp4",
-   "phone_thumb": "cymatics_v1_phone.jpg",
-   "preview": "quick13_cymatics_v1_preview.mp4",
-   "phone_preview": "quick13_cymatics_v1_phone_preview.mp4",
-   "cover_bytes": 9015361,
-   "inner_bytes": 15391278,
-   "phone_bytes": 23189780,
-   "work": "cymatics",
-   "revision": "cymatics_v1",
-   "cover_preview": "demo14_cymatics_v1_cover.mp4",
-   "inner_preview": "demo14_cymatics_v1_inner.mp4"
-  },
-  {
-   "id": "velvet_v1",
-   "name": "Бархат",
-   "name_en": "Velvet",
-   "thumb": "velvet_v1_thumb.jpg",
-   "cover": "velvet_v1_cover.mp4",
-   "inner": "velvet_v1_inner.mp4",
-   "phone": "velvet_v1_phone.mp4",
-   "phone_thumb": "velvet_v1_phone.jpg",
-   "preview": "quick13_velvet_v1_preview.mp4",
-   "phone_preview": "quick13_velvet_v1_phone_preview.mp4",
-   "cover_bytes": 9514244,
-   "inner_bytes": 15515317,
-   "phone_bytes": 23214517,
-   "work": "velvet",
-   "revision": "velvet_v1",
-   "cover_preview": "demo14_velvet_v1_cover.mp4",
-   "inner_preview": "demo14_velvet_v1_inner.mp4"
-  },
-  {
-   "id": "moire_v1",
-   "name": "Муар",
-   "name_en": "Moiré",
-   "thumb": "moire_v1_thumb.jpg",
-   "cover": "moire_v1_cover.mp4",
-   "inner": "moire_v1_inner.mp4",
-   "phone": "moire_v1_phone.mp4",
-   "phone_thumb": "moire_v1_phone.jpg",
-   "preview": "quick13_moire_v1_preview.mp4",
-   "phone_preview": "quick13_moire_v1_phone_preview.mp4",
-   "cover_bytes": 5598675,
-   "inner_bytes": 14689421,
-   "phone_bytes": 16177582,
-   "work": "moire",
-   "revision": "moire_v1",
-   "cover_preview": "demo14_moire_v1_cover.mp4",
-   "inner_preview": "demo14_moire_v1_inner.mp4"
-  },
-  {
-   "id": "cascade_v1",
-   "name": "Каскад",
-   "name_en": "Cascade",
-   "thumb": "cascade_v1_thumb.jpg",
-   "cover": "cascade_v1_cover.mp4",
-   "inner": "cascade_v1_inner.mp4",
-   "phone": "cascade_v1_phone.mp4",
-   "phone_thumb": "cascade_v1_phone.jpg",
-   "preview": "quick13_cascade_v1_preview.mp4",
-   "phone_preview": "quick13_cascade_v1_phone_preview.mp4",
-   "cover_bytes": 7656778,
-   "inner_bytes": 12659910,
-   "phone_bytes": 18392874,
-   "work": "cascade",
-   "revision": "cascade_v1",
-   "cover_preview": "demo14_cascade_v1_cover.mp4",
-   "inner_preview": "demo14_cascade_v1_inner.mp4"
-  },
-  {
-   "id": "domino_v1",
-   "name": "Домино",
-   "name_en": "Domino",
-   "thumb": "domino_v1_thumb.jpg",
-   "cover": "domino_v1_cover.mp4",
-   "inner": "domino_v1_inner.mp4",
-   "phone": "domino_v1_phone.mp4",
-   "phone_thumb": "domino_v1_phone.jpg",
-   "preview": "quick13_domino_v1_preview.mp4",
-   "phone_preview": "quick13_domino_v1_phone_preview.mp4",
-   "cover_bytes": 6051843,
-   "inner_bytes": 12836052,
-   "phone_bytes": 16504225,
-   "work": "domino",
-   "revision": "domino_v1",
-   "cover_preview": "demo14_domino_v1_cover.mp4",
-   "inner_preview": "demo14_domino_v1_inner.mp4"
-  },
-  {
-   "id": "kinetic_v1",
-   "name": "Кинетика",
-   "name_en": "Kinetic",
-   "thumb": "kinetic_v1_thumb.jpg",
-   "cover": "kinetic_v1_cover.mp4",
-   "inner": "kinetic_v1_inner.mp4",
-   "phone": "kinetic_v1_phone.mp4",
-   "phone_thumb": "kinetic_v1_phone.jpg",
-   "preview": "quick13_kinetic_v1_preview.mp4",
-   "phone_preview": "quick13_kinetic_v1_phone_preview.mp4",
-   "cover_bytes": 5965601,
-   "inner_bytes": 13094466,
-   "phone_bytes": 18928490,
-   "work": "kinetic",
-   "revision": "kinetic_v1",
-   "cover_preview": "demo14_kinetic_v1_cover.mp4",
-   "inner_preview": "demo14_kinetic_v1_inner.mp4"
-  },
-  {
-   "id": "infinity_v1",
-   "name": "Бесконечность",
-   "name_en": "Infinity",
-   "thumb": "infinity_v1_thumb.jpg",
-   "cover": "infinity_v1_cover.mp4",
-   "inner": "infinity_v1_inner.mp4",
-   "phone": "infinity_v1_phone.mp4",
-   "phone_thumb": "infinity_v1_phone.jpg",
-   "preview": "quick13_infinity_v1_preview.mp4",
-   "phone_preview": "quick13_infinity_v1_phone_preview.mp4",
-   "cover_bytes": 3037981,
-   "inner_bytes": 12981836,
-   "phone_bytes": 15830666,
-   "work": "infinity",
-   "revision": "infinity_v1",
-   "cover_preview": "demo14_infinity_v1_cover.mp4",
-   "inner_preview": "demo14_infinity_v1_inner.mp4"
-  },
-  {
-   "id": "morphogenesis_v1_p2",
-   "name": "Морфогенез",
-   "name_en": "Morphogenesis",
-   "thumb": "morphogenesis_v1_thumb.jpg",
-   "cover": "morphogenesis_v1_cover.mp4",
-   "inner": "morphogenesis_v1_inner.mp4",
-   "phone": "morphogenesis_v1_continuous.mp4",
-   "phone_thumb": "morphogenesis_v1_phone.jpg",
-   "preview": "quick13_morphogenesis_v1_p2_preview.mp4",
-   "phone_preview": "quick13_morphogenesis_v1_p2_phone_preview.mp4",
-   "cover_bytes": 598932,
-   "inner_bytes": 7786232,
-   "phone_bytes": 4859628,
-   "work": "morphogenesis",
-   "revision": "morphogenesis_v1_p2",
-   "cover_preview": "demo14_morphogenesis_v1_p2_cover.mp4",
-   "inner_preview": "demo14_morphogenesis_v1_p2_inner.mp4"
-  },
-  {
-   "id": "metal_v4",
-   "name": "Жидкий металл",
-   "name_en": "Liquid metal",
-   "thumb": "metal_v4.jpg",
-   "cover": "metal_v4_cover.mp4",
-   "inner": "metal_v4_inner.mp4",
-   "phone": "metal_v4_phone.mp4",
-   "phone_thumb": "metal_v4_phone.jpg",
-   "preview": "quick13_metal_v4_preview.mp4",
-   "phone_preview": "quick13_metal_v4_phone_preview.mp4",
-   "cover_bytes": 1574391,
-   "inner_bytes": 6513620,
-   "phone_bytes": 2706736,
-   "work": "metal",
-   "revision": "metal_v4",
-   "cover_preview": "demo14_metal_v4_cover.mp4",
-   "inner_preview": "demo14_metal_v4_inner.mp4"
-  },
-  {
-   "id": "flower_bl3",
-   "name": "Цветок из металла",
-   "name_en": "Metal flower",
-   "thumb": "flower_bl3.jpg",
-   "cover": "flower_bl3_cover.mp4",
-   "inner": "flower_bl3_inner.mp4",
-   "phone": "flower_bl3_phone.mp4",
-   "phone_thumb": "flower_bl3_phone.jpg",
-   "preview": "quick13_flower_bl3_preview.mp4",
-   "phone_preview": "quick13_flower_bl3_phone_preview.mp4",
-   "cover_bytes": 4300047,
-   "inner_bytes": 8592423,
-   "phone_bytes": 11550662,
-   "work": "flower",
-   "revision": "flower_bl3",
-   "cover_preview": "demo14_flower_bl3_cover.mp4",
-   "inner_preview": "demo14_flower_bl3_inner.mp4"
-  },
-  {
-   "id": "orbits_v5",
-   "name": "Орбиты света",
-   "name_en": "Orbits of light",
-   "thumb": "orbits_v5.jpg",
-   "cover": "orbits_v5_cover.mp4",
-   "inner": "orbits_v5_inner.mp4",
-   "phone": "orbits_v5_phone.mp4",
-   "phone_thumb": "orbits_v5_phone.jpg",
-   "preview": "quick13_orbits_v5_preview.mp4",
-   "phone_preview": "quick13_orbits_v5_phone_preview.mp4",
-   "cover_bytes": 1629369,
-   "inner_bytes": 4516518,
-   "phone_bytes": 1844576,
-   "work": "orbits",
-   "revision": "orbits_v5",
-   "cover_preview": "demo14_orbits_v5_cover.mp4",
-   "inner_preview": "demo14_orbits_v5_inner.mp4"
-  },
-  {
-   "id": "magnetism_v1_p2",
-   "name": "Магнетизм",
-   "name_en": "Magnetism",
-   "thumb": "magnetism_v1_thumb.jpg",
-   "cover": "magnetism_v1_cover.mp4",
-   "inner": "magnetism_v1_fast_inner.mp4",
-   "phone": "magnetism_v1_continuous.mp4",
-   "phone_thumb": "magnetism_v1_phone.jpg",
-   "preview": "quick13_magnetism_v1_p2_preview.mp4",
-   "phone_preview": "quick13_magnetism_v1_p2_phone_preview.mp4",
-   "cover_bytes": 666442,
-   "inner_bytes": 7677642,
-   "phone_bytes": 5057406,
-   "work": "magnetism",
-   "revision": "magnetism_v1_p2",
-   "cover_preview": "demo14_magnetism_v1_p2_cover.mp4",
-   "inner_preview": "demo14_magnetism_v1_p2_inner.mp4"
-  },
-  {
-   "id": "resonance_1_p2",
-   "name": "Резонанс",
-   "name_en": "Resonance",
-   "thumb": "resonance_v2_thumb.jpg",
-   "cover": "resonance_v2_cover.mp4",
-   "inner": "resonance_v2_fast_inner.mp4",
-   "phone": "resonance_v2_continuous.mp4",
-   "phone_thumb": "resonance_v2_phone.jpg",
-   "preview": "quick13_resonance_1_p2_preview.mp4",
-   "phone_preview": "quick13_resonance_1_p2_phone_preview.mp4",
-   "cover_bytes": 534812,
-   "inner_bytes": 2593130,
-   "phone_bytes": 2606015,
-   "work": "resonance",
-   "revision": "resonance_1_p2",
-   "cover_preview": "demo14_resonance_1_p2_cover.mp4",
-   "inner_preview": "demo14_resonance_1_p2_inner.mp4"
-  },
-  {
-   "id": "alloy_3_p2",
-   "name": "Сплав",
-   "name_en": "Alloy",
-   "thumb": "alloy_3_thumb.jpg",
-   "cover": "alloy_3_cover.mp4",
-   "inner": "alloy_3_inner.mp4",
-   "phone": "alloy_3_continuous.mp4",
-   "phone_thumb": "alloy_3_phone.jpg",
-   "preview": "quick13_alloy_3_p2_preview.mp4",
-   "phone_preview": "quick13_alloy_3_p2_phone_preview.mp4",
-   "cover_bytes": 819026,
-   "inner_bytes": 8628251,
-   "phone_bytes": 6200709,
-   "work": "alloy",
-   "revision": "alloy_3_p2",
-   "cover_preview": "demo14_alloy_3_p2_cover.mp4",
-   "inner_preview": "demo14_alloy_3_p2_inner.mp4"
-  },
-  {
-   "id": "aurora_3_p2",
-   "name": "Аврора",
-   "name_en": "Aurora",
-   "thumb": "aurora_3_thumb.jpg",
-   "cover": "aurora_3_cover.mp4",
-   "inner": "aurora_3_inner.mp4",
-   "phone": "aurora_3_continuous.mp4",
-   "phone_thumb": "aurora_3_phone.jpg",
-   "preview": "quick13_aurora_3_p2_preview.mp4",
-   "phone_preview": "quick13_aurora_3_p2_phone_preview.mp4",
-   "cover_bytes": 2337479,
-   "inner_bytes": 4876807,
-   "phone_bytes": 7532143,
-   "work": "aurora",
-   "revision": "aurora_3_p2",
-   "cover_preview": "demo14_aurora_3_p2_cover.mp4",
-   "inner_preview": "demo14_aurora_3_p2_inner.mp4"
-  },
-  {
-   "id": "origami_3_p2",
-   "name": "Оригами",
-   "name_en": "Origami",
-   "thumb": "origami_3_thumb.jpg",
-   "cover": "origami_3_cover.mp4",
-   "inner": "origami_3_inner.mp4",
-   "phone": "origami_3_continuous.mp4",
-   "phone_thumb": "origami_3_phone.jpg",
-   "preview": "quick13_origami_3_p2_preview.mp4",
-   "phone_preview": "quick13_origami_3_p2_phone_preview.mp4",
-   "cover_bytes": 2117530,
-   "inner_bytes": 4773271,
-   "phone_bytes": 6454928,
-   "work": "origami",
-   "revision": "origami_3_p2",
-   "cover_preview": "demo14_origami_3_p2_cover.mp4",
-   "inner_preview": "demo14_origami_3_p2_inner.mp4"
-  },
-  {
-   "id": "resonance_waves_v1_p2",
-   "name": "Резонанс · Волны",
-   "name_en": "Resonance · Waves",
-   "thumb": "resonance_1_thumb.jpg",
-   "cover": "resonance_1_cover.mp4",
-   "inner": "resonance_1_inner.mp4",
-   "phone": "resonance_1_continuous.mp4",
-   "phone_thumb": "resonance_1_phone.jpg",
-   "preview": "quick13_resonance_waves_v1_p2_preview.mp4",
-   "phone_preview": "quick13_resonance_waves_v1_p2_phone_preview.mp4",
-   "cover_bytes": 534812,
-   "inner_bytes": 6611187,
-   "phone_bytes": 4452536,
-   "work": "resonance_waves",
-   "revision": "resonance_waves_v1_p2",
-   "cover_preview": "demo14_resonance_waves_v1_p2_cover.mp4",
-   "inner_preview": "demo14_resonance_waves_v1_p2_inner.mp4"
-  },
-  {
-   "id": "blackhole_v9",
-   "name": "Чёрная дыра",
-   "name_en": "Black Hole",
-   "thumb": "blackhole_v9.jpg",
-   "cover": "blackhole_v9_cover.mp4",
-   "inner": "blackhole_v9_inner.mp4",
-   "phone": "blackhole_v9_phone.mp4",
-   "phone_thumb": "blackhole_v9_phone.jpg",
-   "preview": "quick13_blackhole_v9_preview.mp4",
-   "phone_preview": "quick13_blackhole_v9_phone_preview.mp4",
-   "cover_bytes": 907347,
-   "inner_bytes": 2170464,
-   "phone_bytes": 1416809,
-   "work": "blackhole",
-   "revision": "blackhole_v9",
-   "cover_preview": "demo14_blackhole_v9_cover.mp4",
-   "inner_preview": "demo14_blackhole_v9_inner.mp4"
-  },
-  {
-   "id": "smoke_v2",
-   "name": "Дым",
-   "name_en": "Smoke",
-   "thumb": "smoke_v2.jpg",
-   "cover": "smoke_v2_cover.mp4",
-   "inner": "smoke_v2_inner.mp4",
-   "phone": "smoke_v2_phone.mp4",
-   "phone_thumb": "smoke_v2_phone.jpg",
-   "preview": "quick13_smoke_v2_preview.mp4",
-   "phone_preview": "quick13_smoke_v2_phone_preview.mp4",
-   "cover_bytes": 1062213,
-   "inner_bytes": 5218459,
-   "phone_bytes": 2898548,
-   "work": "smoke",
-   "revision": "smoke_v2",
-   "cover_preview": "demo14_smoke_v2_cover.mp4",
-   "inner_preview": "demo14_smoke_v2_inner.mp4"
-  },
-  {
-   "id": "plume_red_v3",
-   "name": "Красный дым",
-   "name_en": "Red Smoke",
-   "thumb": "plume_red_v3.jpg",
-   "cover": "plume_red_v3_cover.mp4",
-   "inner": "plume_red_v3_inner.mp4",
-   "phone": "plume_red_v3_phone.mp4",
-   "phone_thumb": "plume_red_v3_phone.jpg",
-   "preview": "quick13_plume_red_v3_preview.mp4",
-   "phone_preview": "quick13_plume_red_v3_phone_preview.mp4",
-   "cover_bytes": 1827899,
-   "inner_bytes": 7919552,
-   "phone_bytes": 4252424,
-   "work": "plume_red",
-   "revision": "plume_red_v3",
-   "cover_preview": "demo14_plume_red_v3_cover.mp4",
-   "inner_preview": "demo14_plume_red_v3_inner.mp4"
-  },
-  {
-   "id": "plume_blue_v2",
-   "name": "Синий дым",
-   "name_en": "Blue Smoke",
-   "thumb": "plume_blue_v2.jpg",
-   "cover": "plume_blue_v2_cover.mp4",
-   "inner": "plume_blue_v2_inner.mp4",
-   "phone": "plume_blue_v2_phone.mp4",
-   "phone_thumb": "plume_blue_v2_phone.jpg",
-   "preview": "quick13_plume_blue_v2_preview.mp4",
-   "phone_preview": "quick13_plume_blue_v2_phone_preview.mp4",
-   "cover_bytes": 1767970,
-   "inner_bytes": 7474554,
-   "phone_bytes": 4142360,
-   "work": "plume_blue",
-   "revision": "plume_blue_v2",
-   "cover_preview": "demo14_plume_blue_v2_cover.mp4",
-   "inner_preview": "demo14_plume_blue_v2_inner.mp4"
-  },
-  {
-   "id": "rift_v5",
-   "name": "Разлом",
-   "name_en": "Rift",
-   "thumb": "rift_v5.jpg",
-   "cover": "rift_v5_cover.mp4",
-   "inner": "rift_v5_inner.mp4",
-   "phone": "rift_v5_phone.mp4",
-   "phone_thumb": "rift_v5_phone.jpg",
-   "preview": "quick13_rift_v5_preview.mp4",
-   "phone_preview": "quick13_rift_v5_phone_preview.mp4",
-   "cover_bytes": 2597706,
-   "inner_bytes": 4856291,
-   "phone_bytes": 2054470,
-   "work": "rift",
-   "revision": "rift_v5",
-   "cover_preview": "demo14_rift_v5_cover.mp4",
-   "inner_preview": "demo14_rift_v5_inner.mp4"
-  },
-  {
-   "id": "mercury_v2",
-   "name": "Ртуть",
-   "name_en": "Mercury",
-   "thumb": "mercury_v2.jpg",
-   "cover": "mercury_v2_cover.mp4",
-   "inner": "mercury_v2_inner.mp4",
-   "phone": "mercury_v2_phone.mp4",
-   "phone_thumb": "mercury_v2_phone.jpg",
-   "preview": "quick13_mercury_v2_preview.mp4",
-   "phone_preview": "quick13_mercury_v2_phone_preview.mp4",
-   "cover_bytes": 792653,
-   "inner_bytes": 3919838,
-   "phone_bytes": 1439845,
-   "work": "mercury",
-   "revision": "mercury_v2",
-   "cover_preview": "demo14_mercury_v2_cover.mp4",
-   "inner_preview": "demo14_mercury_v2_inner.mp4"
-  },
-  {
-   "id": "silk_v5",
-   "name": "Шёлк света",
-   "name_en": "Silk of light",
-   "thumb": "silk_v5.jpg",
-   "cover": "silk_v5_cover.mp4",
-   "inner": "silk_v5_inner.mp4",
-   "phone": "silk_v5_phone.mp4",
-   "phone_thumb": "silk_v5_phone.jpg",
-   "preview": "quick13_silk_v5_preview.mp4",
-   "phone_preview": "quick13_silk_v5_phone_preview.mp4",
-   "cover_bytes": 1218426,
-   "inner_bytes": 4413262,
-   "phone_bytes": 2164549,
-   "work": "silk",
-   "revision": "silk_v5",
-   "cover_preview": "demo14_silk_v5_cover.mp4",
-   "inner_preview": "demo14_silk_v5_inner.mp4"
-  },
-  {
-   "id": "sunrise_nasa",
-   "name": "Восход над Землёй",
-   "name_en": "Sunrise over Earth",
-   "thumb": "sunrise_nasa.jpg",
-   "cover": "sunrise_nasa_cover.mp4",
-   "inner": "sunrise_nasa_inner.mp4",
-   "phone": "sunrise_nasa_phone.mp4",
-   "phone_thumb": "sunrise_nasa_phone.jpg",
-   "preview": "quick13_sunrise_nasa_preview.mp4",
-   "phone_preview": "quick13_sunrise_nasa_phone_preview.mp4",
-   "cover_bytes": 2513466,
-   "inner_bytes": 4120079,
-   "phone_bytes": 1339553,
-   "work": "sunrise_nasa",
-   "revision": "sunrise_nasa",
-   "cover_preview": "demo14_sunrise_nasa_cover.mp4",
-   "inner_preview": "demo14_sunrise_nasa_inner.mp4"
-  },
-  {
-   "id": "wave_v5",
-   "name": "Волна",
-   "name_en": "Wave",
-   "thumb": "wave_v5.jpg",
-   "cover": "wave_v5_cover.mp4",
-   "inner": "wave_v5_inner.mp4",
-   "phone": "wave_v5_phone.mp4",
-   "phone_thumb": "wave_v5_phone.jpg",
-   "preview": "quick13_wave_v5_preview.mp4",
-   "phone_preview": "quick13_wave_v5_phone_preview.mp4",
-   "cover_bytes": 1187431,
-   "inner_bytes": 2723166,
-   "phone_bytes": 2157666,
-   "work": "wave",
-   "revision": "wave_v5",
-   "cover_preview": "demo14_wave_v5_cover.mp4",
-   "inner_preview": "demo14_wave_v5_inner.mp4"
-  },
-  {
-   "id": "spheres_v5",
-   "name": "Сферы",
-   "name_en": "Spheres",
-   "thumb": "spheres_v5.jpg",
-   "cover": "spheres_v5_cover.mp4",
-   "inner": "spheres_v5_inner.mp4",
-   "phone": "spheres_v5_phone.mp4",
-   "phone_thumb": "spheres_v5_phone.jpg",
-   "preview": "quick13_spheres_v5_preview.mp4",
-   "phone_preview": "quick13_spheres_v5_phone_preview.mp4",
-   "cover_bytes": 819114,
-   "inner_bytes": 2261472,
-   "phone_bytes": 502818,
-   "work": "spheres",
-   "revision": "spheres_v5",
-   "cover_preview": "demo14_spheres_v5_cover.mp4",
-   "inner_preview": "demo14_spheres_v5_inner.mp4"
+  "version": 32,
+  "items": [
+    {
+      "id": "snowdrift_v7",
+      "name": "Снежный дрифт",
+      "name_en": "Snow Drift",
+      "thumb": "snowdrift_v7_thumb.jpg",
+      "phone_thumb": "snowdrift_v7_phone.jpg",
+      "inner": "snowdrift_v7_inner.mp4",
+      "cover": "snowdrift_v7_cover.mp4",
+      "phone": "snowdrift_v7_phone.mp4",
+      "preview": "quick13_snowdrift_v7_preview.mp4",
+      "phone_preview": "quick13_snowdrift_v7_phone_preview.mp4",
+      "cover_preview": "demo14_snowdrift_v7_cover.mp4",
+      "inner_preview": "demo14_snowdrift_v7_inner.mp4",
+      "work": "snowdrift",
+      "revision": "snowdrift_v7",
+      "cover_bytes": 5625244,
+      "inner_bytes": 19749569,
+      "phone_bytes": 18248397
+    },
+    {
+      "id": "calibre_v2",
+      "name": "Механизм времени",
+      "name_en": "The Mechanics of Time",
+      "thumb": "calibre_v1_thumb.jpg",
+      "phone_thumb": "calibre_v1_phone.jpg",
+      "cover": "calibre_v2_cover.mp4",
+      "inner": "calibre_v1_inner.mp4",
+      "phone": "calibre_v1_phone.mp4",
+      "preview": "quick13_calibre_v2_preview.mp4",
+      "phone_preview": "quick13_calibre_v1_phone_preview.mp4",
+      "cover_preview": "demo14_calibre_v2_cover.mp4",
+      "inner_preview": "demo14_calibre_v1_inner.mp4",
+      "work": "calibre",
+      "revision": "calibre_v2",
+      "cover_bytes": 11745943,
+      "inner_bytes": 24903238,
+      "phone_bytes": 28255686
+    },
+    {
+      "id": "eclipse_v1",
+      "name": "Затмение",
+      "name_en": "Eclipse",
+      "thumb": "eclipse_v1_thumb.jpg",
+      "cover": "eclipse_v1_cover.mp4",
+      "inner": "eclipse_v1_inner.mp4",
+      "phone": "eclipse_v1_phone.mp4",
+      "phone_thumb": "eclipse_v1_phone.jpg",
+      "preview": "quick13_eclipse_v1_preview.mp4",
+      "phone_preview": "quick13_eclipse_v1_phone_preview.mp4",
+      "cover_preview": "demo14_eclipse_v1_cover.mp4",
+      "inner_preview": "demo14_eclipse_v1_inner.mp4",
+      "work": "eclipse",
+      "revision": "eclipse_v1",
+      "cover_bytes": 5677276,
+      "inner_bytes": 21584029,
+      "phone_bytes": 15777509
+    },
+    {
+      "id": "star_v1",
+      "name": "Вифлеемская звезда",
+      "name_en": "Star of Bethlehem",
+      "thumb": "star_v1_thumb.jpg",
+      "cover": "star_v1_cover.mp4",
+      "inner": "star_v1_inner.mp4",
+      "phone": "star_v1_phone.mp4",
+      "phone_thumb": "star_v1_phone.jpg",
+      "preview": "quick13_star_v1_preview.mp4",
+      "phone_preview": "quick13_star_v1_phone_preview.mp4",
+      "cover_preview": "demo14_star_v1_cover.mp4",
+      "inner_preview": "demo14_star_v1_inner.mp4",
+      "work": "star",
+      "revision": "star_v1",
+      "cover_bytes": 13922550,
+      "inner_bytes": 25045779,
+      "phone_bytes": 35360152
+    },
+    {
+      "id": "parade_v1",
+      "name": "Парад планет",
+      "name_en": "Planet Parade",
+      "thumb": "parade_v1_thumb.jpg",
+      "cover": "parade_v1_cover.mp4",
+      "inner": "parade_v1_inner.mp4",
+      "phone": "parade_v1_phone.mp4",
+      "phone_thumb": "parade_v1_phone.jpg",
+      "work": "parade",
+      "revision": "parade_v1",
+      "preview": "quick13_parade_v1_preview.mp4",
+      "phone_preview": "quick13_parade_v1_phone_preview.mp4",
+      "cover_preview": "demo14_parade_v1_cover.mp4",
+      "inner_preview": "demo14_parade_v1_inner.mp4",
+      "cover_bytes": 5415578,
+      "inner_bytes": 17811680,
+      "phone_bytes": 14206711
+    },
+    {
+      "id": "jupiter_v1",
+      "name": "Великий Юпитер",
+      "name_en": "Mighty Jupiter",
+      "thumb": "jupiter_v1_thumb.jpg",
+      "cover": "jupiter_v1_cover.mp4",
+      "inner": "jupiter_v1_inner.mp4",
+      "phone": "jupiter_v1_phone.mp4",
+      "phone_thumb": "jupiter_v1_phone.jpg",
+      "work": "jupiter",
+      "revision": "jupiter_v1",
+      "preview": "quick13_jupiter_v1_preview.mp4",
+      "phone_preview": "quick13_jupiter_v1_phone_preview.mp4",
+      "cover_preview": "demo14_jupiter_v1_cover.mp4",
+      "inner_preview": "demo14_jupiter_v1_inner.mp4",
+      "cover_bytes": 7020272,
+      "inner_bytes": 21068782,
+      "phone_bytes": 23970460
+    },
+    {
+      "id": "polar_v1",
+      "name": "Полярное Рождество",
+      "name_en": "Polar Christmas",
+      "thumb": "polar_v1_thumb.jpg",
+      "cover": "polar_v1_cover.mp4",
+      "inner": "polar_v1_inner.mp4",
+      "phone": "polar_v1_phone.mp4",
+      "phone_thumb": "polar_v1_phone.jpg",
+      "work": "polar",
+      "revision": "polar_v1",
+      "preview": "quick13_polar_v1_preview.mp4",
+      "phone_preview": "quick13_polar_v1_phone_preview.mp4",
+      "cover_preview": "demo14_polar_v1_cover.mp4",
+      "inner_preview": "demo14_polar_v1_inner.mp4",
+      "cover_bytes": 13795649,
+      "inner_bytes": 21461749,
+      "phone_bytes": 32309879
+    },
+    {
+      "id": "express_v1",
+      "name": "Рождественский экспресс",
+      "name_en": "Christmas Express",
+      "thumb": "express_v1_thumb.jpg",
+      "cover": "express_v1_cover.mp4",
+      "inner": "express_v1_inner.mp4",
+      "phone": "express_v1_phone.mp4",
+      "phone_thumb": "express_v1_phone.jpg",
+      "work": "express",
+      "revision": "express_v1",
+      "preview": "quick13_express_v1_preview.mp4",
+      "phone_preview": "quick13_express_v1_phone_preview.mp4",
+      "cover_preview": "demo14_express_v1_cover.mp4",
+      "inner_preview": "demo14_express_v1_inner.mp4",
+      "cover_bytes": 10490395,
+      "inner_bytes": 21794530,
+      "phone_bytes": 31704610
+    },
+    {
+      "id": "hoarfrost_v2",
+      "name": "Морозное дыхание II",
+      "name_en": "Frost Breath II",
+      "thumb": "hoarfrost_v2_thumb.jpg",
+      "cover": "hoarfrost_v2_cover.mp4",
+      "inner": "hoarfrost_v2_inner.mp4",
+      "phone": "hoarfrost_v2_phone.mp4",
+      "phone_thumb": "hoarfrost_v2_phone.jpg",
+      "work": "hoarfrost_ii",
+      "revision": "hoarfrost_v2",
+      "preview": "quick13_hoarfrost_v2_preview.mp4",
+      "phone_preview": "quick13_hoarfrost_v2_phone_preview.mp4",
+      "cover_preview": "demo14_hoarfrost_v2_cover.mp4",
+      "inner_preview": "demo14_hoarfrost_v2_inner.mp4",
+      "cover_bytes": 8276182,
+      "inner_bytes": 28463395,
+      "phone_bytes": 35553137
+    },
+    {
+      "id": "horizon_v2",
+      "name": "Горизонт событий II",
+      "name_en": "Event Horizon II",
+      "thumb": "horizon_v2_thumb.jpg",
+      "cover": "horizon_v2_cover.mp4",
+      "inner": "horizon_v2_inner.mp4",
+      "phone": "horizon_v2_phone.mp4",
+      "phone_thumb": "horizon_v2_phone.jpg",
+      "work": "horizon_ii",
+      "revision": "horizon_v2",
+      "preview": "quick13_horizon_v2_preview.mp4",
+      "phone_preview": "quick13_horizon_v2_phone_preview.mp4",
+      "cover_preview": "demo14_horizon_v2_cover.mp4",
+      "inner_preview": "demo14_horizon_v2_inner.mp4",
+      "cover_bytes": 9085967,
+      "inner_bytes": 27895891,
+      "phone_bytes": 25147850
+    },
+    {
+      "id": "earth_v1",
+      "name": "Земля · Ночная сторона",
+      "name_en": "Earth · Night Side",
+      "thumb": "earth_v1_thumb.jpg",
+      "cover": "earth_v1_cover.mp4",
+      "inner": "earth_v1_inner.mp4",
+      "phone": "earth_v1_phone.mp4",
+      "phone_thumb": "earth_v1_phone.jpg",
+      "work": "earth",
+      "revision": "earth_v1",
+      "preview": "quick13_earth_v1_preview.mp4",
+      "phone_preview": "quick13_earth_v1_phone_preview.mp4",
+      "cover_preview": "demo14_earth_v1_cover.mp4",
+      "inner_preview": "demo14_earth_v1_inner.mp4",
+      "cover_bytes": 3430224,
+      "inner_bytes": 20629298,
+      "phone_bytes": 15298625
+    },
+    {
+      "id": "saturn_v2",
+      "name": "Кольца Сатурна",
+      "name_en": "Saturn’s Rings",
+      "thumb": "saturn_v2_thumb.jpg",
+      "cover": "saturn_v2_cover.mp4",
+      "inner": "saturn_v2_inner.mp4",
+      "phone": "saturn_v2_phone.mp4",
+      "phone_thumb": "saturn_v2_phone.jpg",
+      "work": "saturn",
+      "revision": "saturn_v2",
+      "preview": "quick13_saturn_v2_preview.mp4",
+      "phone_preview": "quick13_saturn_v2_phone_preview.mp4",
+      "cover_preview": "demo14_saturn_v2_cover.mp4",
+      "inner_preview": "demo14_saturn_v2_inner.mp4",
+      "cover_bytes": 2618083,
+      "inner_bytes": 10015707,
+      "phone_bytes": 6753656
+    },
+    {
+      "id": "noel_v2",
+      "name": "Хрустальное Рождество",
+      "name_en": "Crystal Christmas",
+      "thumb": "noel_v2_thumb.jpg",
+      "cover": "noel_v2_cover.mp4",
+      "inner": "noel_v2_inner.mp4",
+      "phone": "noel_v2_phone.mp4",
+      "phone_thumb": "noel_v2_phone.jpg",
+      "work": "noel",
+      "revision": "noel_v2",
+      "preview": "quick13_noel_v2_preview.mp4",
+      "phone_preview": "quick13_noel_v2_phone_preview.mp4",
+      "cover_preview": "demo14_noel_v2_cover.mp4",
+      "inner_preview": "demo14_noel_v2_inner.mp4",
+      "cover_bytes": 6878178,
+      "inner_bytes": 20974845,
+      "phone_bytes": 28568014
+    },
+    {
+      "id": "cymatics_v1",
+      "name": "Киматика",
+      "name_en": "Cymatics",
+      "thumb": "cymatics_v1_thumb.jpg",
+      "cover": "cymatics_v1_cover.mp4",
+      "inner": "cymatics_v1_inner.mp4",
+      "phone": "cymatics_v1_phone.mp4",
+      "phone_thumb": "cymatics_v1_phone.jpg",
+      "preview": "quick13_cymatics_v1_preview.mp4",
+      "phone_preview": "quick13_cymatics_v1_phone_preview.mp4",
+      "cover_bytes": 9015361,
+      "inner_bytes": 15391278,
+      "phone_bytes": 23189780,
+      "work": "cymatics",
+      "revision": "cymatics_v1",
+      "cover_preview": "demo14_cymatics_v1_cover.mp4",
+      "inner_preview": "demo14_cymatics_v1_inner.mp4"
+    },
+    {
+      "id": "velvet_v1",
+      "name": "Бархат",
+      "name_en": "Velvet",
+      "thumb": "velvet_v1_thumb.jpg",
+      "cover": "velvet_v1_cover.mp4",
+      "inner": "velvet_v1_inner.mp4",
+      "phone": "velvet_v1_phone.mp4",
+      "phone_thumb": "velvet_v1_phone.jpg",
+      "preview": "quick13_velvet_v1_preview.mp4",
+      "phone_preview": "quick13_velvet_v1_phone_preview.mp4",
+      "cover_bytes": 9514244,
+      "inner_bytes": 15515317,
+      "phone_bytes": 23214517,
+      "work": "velvet",
+      "revision": "velvet_v1",
+      "cover_preview": "demo14_velvet_v1_cover.mp4",
+      "inner_preview": "demo14_velvet_v1_inner.mp4"
+    },
+    {
+      "id": "moire_v1",
+      "name": "Муар",
+      "name_en": "Moiré",
+      "thumb": "moire_v1_thumb.jpg",
+      "cover": "moire_v1_cover.mp4",
+      "inner": "moire_v1_inner.mp4",
+      "phone": "moire_v1_phone.mp4",
+      "phone_thumb": "moire_v1_phone.jpg",
+      "preview": "quick13_moire_v1_preview.mp4",
+      "phone_preview": "quick13_moire_v1_phone_preview.mp4",
+      "cover_bytes": 5598675,
+      "inner_bytes": 14689421,
+      "phone_bytes": 16177582,
+      "work": "moire",
+      "revision": "moire_v1",
+      "cover_preview": "demo14_moire_v1_cover.mp4",
+      "inner_preview": "demo14_moire_v1_inner.mp4"
+    },
+    {
+      "id": "cascade_v1",
+      "name": "Каскад",
+      "name_en": "Cascade",
+      "thumb": "cascade_v1_thumb.jpg",
+      "cover": "cascade_v1_cover.mp4",
+      "inner": "cascade_v1_inner.mp4",
+      "phone": "cascade_v1_phone.mp4",
+      "phone_thumb": "cascade_v1_phone.jpg",
+      "preview": "quick13_cascade_v1_preview.mp4",
+      "phone_preview": "quick13_cascade_v1_phone_preview.mp4",
+      "cover_bytes": 7656778,
+      "inner_bytes": 12659910,
+      "phone_bytes": 18392874,
+      "work": "cascade",
+      "revision": "cascade_v1",
+      "cover_preview": "demo14_cascade_v1_cover.mp4",
+      "inner_preview": "demo14_cascade_v1_inner.mp4"
+    },
+    {
+      "id": "domino_v1",
+      "name": "Домино",
+      "name_en": "Domino",
+      "thumb": "domino_v1_thumb.jpg",
+      "cover": "domino_v1_cover.mp4",
+      "inner": "domino_v1_inner.mp4",
+      "phone": "domino_v1_phone.mp4",
+      "phone_thumb": "domino_v1_phone.jpg",
+      "preview": "quick13_domino_v1_preview.mp4",
+      "phone_preview": "quick13_domino_v1_phone_preview.mp4",
+      "cover_bytes": 6051843,
+      "inner_bytes": 12836052,
+      "phone_bytes": 16504225,
+      "work": "domino",
+      "revision": "domino_v1",
+      "cover_preview": "demo14_domino_v1_cover.mp4",
+      "inner_preview": "demo14_domino_v1_inner.mp4"
+    },
+    {
+      "id": "kinetic_v1",
+      "name": "Кинетика",
+      "name_en": "Kinetic",
+      "thumb": "kinetic_v1_thumb.jpg",
+      "cover": "kinetic_v1_cover.mp4",
+      "inner": "kinetic_v1_inner.mp4",
+      "phone": "kinetic_v1_phone.mp4",
+      "phone_thumb": "kinetic_v1_phone.jpg",
+      "preview": "quick13_kinetic_v1_preview.mp4",
+      "phone_preview": "quick13_kinetic_v1_phone_preview.mp4",
+      "cover_bytes": 5965601,
+      "inner_bytes": 13094466,
+      "phone_bytes": 18928490,
+      "work": "kinetic",
+      "revision": "kinetic_v1",
+      "cover_preview": "demo14_kinetic_v1_cover.mp4",
+      "inner_preview": "demo14_kinetic_v1_inner.mp4"
+    },
+    {
+      "id": "infinity_v1",
+      "name": "Бесконечность",
+      "name_en": "Infinity",
+      "thumb": "infinity_v1_thumb.jpg",
+      "cover": "infinity_v1_cover.mp4",
+      "inner": "infinity_v1_inner.mp4",
+      "phone": "infinity_v1_phone.mp4",
+      "phone_thumb": "infinity_v1_phone.jpg",
+      "preview": "quick13_infinity_v1_preview.mp4",
+      "phone_preview": "quick13_infinity_v1_phone_preview.mp4",
+      "cover_bytes": 3037981,
+      "inner_bytes": 12981836,
+      "phone_bytes": 15830666,
+      "work": "infinity",
+      "revision": "infinity_v1",
+      "cover_preview": "demo14_infinity_v1_cover.mp4",
+      "inner_preview": "demo14_infinity_v1_inner.mp4"
+    },
+    {
+      "id": "morphogenesis_v1_p2",
+      "name": "Морфогенез",
+      "name_en": "Morphogenesis",
+      "thumb": "morphogenesis_v1_thumb.jpg",
+      "cover": "morphogenesis_v1_cover.mp4",
+      "inner": "morphogenesis_v1_inner.mp4",
+      "phone": "morphogenesis_v1_continuous.mp4",
+      "phone_thumb": "morphogenesis_v1_phone.jpg",
+      "preview": "quick13_morphogenesis_v1_p2_preview.mp4",
+      "phone_preview": "quick13_morphogenesis_v1_p2_phone_preview.mp4",
+      "cover_bytes": 598932,
+      "inner_bytes": 7786232,
+      "phone_bytes": 4859628,
+      "work": "morphogenesis",
+      "revision": "morphogenesis_v1_p2",
+      "cover_preview": "demo14_morphogenesis_v1_p2_cover.mp4",
+      "inner_preview": "demo14_morphogenesis_v1_p2_inner.mp4"
+    },
+    {
+      "id": "metal_v4",
+      "name": "Жидкий металл",
+      "name_en": "Liquid metal",
+      "thumb": "metal_v4.jpg",
+      "cover": "metal_v4_cover.mp4",
+      "inner": "metal_v4_inner.mp4",
+      "phone": "metal_v4_phone.mp4",
+      "phone_thumb": "metal_v4_phone.jpg",
+      "preview": "quick13_metal_v4_preview.mp4",
+      "phone_preview": "quick13_metal_v4_phone_preview.mp4",
+      "cover_bytes": 1574391,
+      "inner_bytes": 6513620,
+      "phone_bytes": 2706736,
+      "work": "metal",
+      "revision": "metal_v4",
+      "cover_preview": "demo14_metal_v4_cover.mp4",
+      "inner_preview": "demo14_metal_v4_inner.mp4"
+    },
+    {
+      "id": "flower_bl3",
+      "name": "Цветок из металла",
+      "name_en": "Metal flower",
+      "thumb": "flower_bl3.jpg",
+      "cover": "flower_bl3_cover.mp4",
+      "inner": "flower_bl3_inner.mp4",
+      "phone": "flower_bl3_phone.mp4",
+      "phone_thumb": "flower_bl3_phone.jpg",
+      "preview": "quick13_flower_bl3_preview.mp4",
+      "phone_preview": "quick13_flower_bl3_phone_preview.mp4",
+      "cover_bytes": 4300047,
+      "inner_bytes": 8592423,
+      "phone_bytes": 11550662,
+      "work": "flower",
+      "revision": "flower_bl3",
+      "cover_preview": "demo14_flower_bl3_cover.mp4",
+      "inner_preview": "demo14_flower_bl3_inner.mp4"
+    },
+    {
+      "id": "orbits_v5",
+      "name": "Орбиты света",
+      "name_en": "Orbits of light",
+      "thumb": "orbits_v5.jpg",
+      "cover": "orbits_v5_cover.mp4",
+      "inner": "orbits_v5_inner.mp4",
+      "phone": "orbits_v5_phone.mp4",
+      "phone_thumb": "orbits_v5_phone.jpg",
+      "preview": "quick13_orbits_v5_preview.mp4",
+      "phone_preview": "quick13_orbits_v5_phone_preview.mp4",
+      "cover_bytes": 1629369,
+      "inner_bytes": 4516518,
+      "phone_bytes": 1844576,
+      "work": "orbits",
+      "revision": "orbits_v5",
+      "cover_preview": "demo14_orbits_v5_cover.mp4",
+      "inner_preview": "demo14_orbits_v5_inner.mp4"
+    },
+    {
+      "id": "magnetism_v1_p2",
+      "name": "Магнетизм",
+      "name_en": "Magnetism",
+      "thumb": "magnetism_v1_thumb.jpg",
+      "cover": "magnetism_v1_cover.mp4",
+      "inner": "magnetism_v1_fast_inner.mp4",
+      "phone": "magnetism_v1_continuous.mp4",
+      "phone_thumb": "magnetism_v1_phone.jpg",
+      "preview": "quick13_magnetism_v1_p2_preview.mp4",
+      "phone_preview": "quick13_magnetism_v1_p2_phone_preview.mp4",
+      "cover_bytes": 666442,
+      "inner_bytes": 7677642,
+      "phone_bytes": 5057406,
+      "work": "magnetism",
+      "revision": "magnetism_v1_p2",
+      "cover_preview": "demo14_magnetism_v1_p2_cover.mp4",
+      "inner_preview": "demo14_magnetism_v1_p2_inner.mp4"
+    },
+    {
+      "id": "resonance_1_p2",
+      "name": "Резонанс",
+      "name_en": "Resonance",
+      "thumb": "resonance_v2_thumb.jpg",
+      "cover": "resonance_v2_cover.mp4",
+      "inner": "resonance_v2_fast_inner.mp4",
+      "phone": "resonance_v2_continuous.mp4",
+      "phone_thumb": "resonance_v2_phone.jpg",
+      "preview": "quick13_resonance_1_p2_preview.mp4",
+      "phone_preview": "quick13_resonance_1_p2_phone_preview.mp4",
+      "cover_bytes": 534812,
+      "inner_bytes": 2593130,
+      "phone_bytes": 2606015,
+      "work": "resonance",
+      "revision": "resonance_1_p2",
+      "cover_preview": "demo14_resonance_1_p2_cover.mp4",
+      "inner_preview": "demo14_resonance_1_p2_inner.mp4"
+    },
+    {
+      "id": "alloy_3_p2",
+      "name": "Сплав",
+      "name_en": "Alloy",
+      "thumb": "alloy_3_thumb.jpg",
+      "cover": "alloy_3_cover.mp4",
+      "inner": "alloy_3_inner.mp4",
+      "phone": "alloy_3_continuous.mp4",
+      "phone_thumb": "alloy_3_phone.jpg",
+      "preview": "quick13_alloy_3_p2_preview.mp4",
+      "phone_preview": "quick13_alloy_3_p2_phone_preview.mp4",
+      "cover_bytes": 819026,
+      "inner_bytes": 8628251,
+      "phone_bytes": 6200709,
+      "work": "alloy",
+      "revision": "alloy_3_p2",
+      "cover_preview": "demo14_alloy_3_p2_cover.mp4",
+      "inner_preview": "demo14_alloy_3_p2_inner.mp4"
+    },
+    {
+      "id": "aurora_3_p2",
+      "name": "Аврора",
+      "name_en": "Aurora",
+      "thumb": "aurora_3_thumb.jpg",
+      "cover": "aurora_3_cover.mp4",
+      "inner": "aurora_3_inner.mp4",
+      "phone": "aurora_3_continuous.mp4",
+      "phone_thumb": "aurora_3_phone.jpg",
+      "preview": "quick13_aurora_3_p2_preview.mp4",
+      "phone_preview": "quick13_aurora_3_p2_phone_preview.mp4",
+      "cover_bytes": 2337479,
+      "inner_bytes": 4876807,
+      "phone_bytes": 7532143,
+      "work": "aurora",
+      "revision": "aurora_3_p2",
+      "cover_preview": "demo14_aurora_3_p2_cover.mp4",
+      "inner_preview": "demo14_aurora_3_p2_inner.mp4"
+    },
+    {
+      "id": "origami_3_p2",
+      "name": "Оригами",
+      "name_en": "Origami",
+      "thumb": "origami_3_thumb.jpg",
+      "cover": "origami_3_cover.mp4",
+      "inner": "origami_3_inner.mp4",
+      "phone": "origami_3_continuous.mp4",
+      "phone_thumb": "origami_3_phone.jpg",
+      "preview": "quick13_origami_3_p2_preview.mp4",
+      "phone_preview": "quick13_origami_3_p2_phone_preview.mp4",
+      "cover_bytes": 2117530,
+      "inner_bytes": 4773271,
+      "phone_bytes": 6454928,
+      "work": "origami",
+      "revision": "origami_3_p2",
+      "cover_preview": "demo14_origami_3_p2_cover.mp4",
+      "inner_preview": "demo14_origami_3_p2_inner.mp4"
+    },
+    {
+      "id": "resonance_waves_v1_p2",
+      "name": "Резонанс · Волны",
+      "name_en": "Resonance · Waves",
+      "thumb": "resonance_1_thumb.jpg",
+      "cover": "resonance_1_cover.mp4",
+      "inner": "resonance_1_inner.mp4",
+      "phone": "resonance_1_continuous.mp4",
+      "phone_thumb": "resonance_1_phone.jpg",
+      "preview": "quick13_resonance_waves_v1_p2_preview.mp4",
+      "phone_preview": "quick13_resonance_waves_v1_p2_phone_preview.mp4",
+      "cover_bytes": 534812,
+      "inner_bytes": 6611187,
+      "phone_bytes": 4452536,
+      "work": "resonance_waves",
+      "revision": "resonance_waves_v1_p2",
+      "cover_preview": "demo14_resonance_waves_v1_p2_cover.mp4",
+      "inner_preview": "demo14_resonance_waves_v1_p2_inner.mp4"
+    },
+    {
+      "id": "blackhole_v9",
+      "name": "Чёрная дыра",
+      "name_en": "Black Hole",
+      "thumb": "blackhole_v9.jpg",
+      "cover": "blackhole_v9_cover.mp4",
+      "inner": "blackhole_v9_inner.mp4",
+      "phone": "blackhole_v9_phone.mp4",
+      "phone_thumb": "blackhole_v9_phone.jpg",
+      "preview": "quick13_blackhole_v9_preview.mp4",
+      "phone_preview": "quick13_blackhole_v9_phone_preview.mp4",
+      "cover_bytes": 907347,
+      "inner_bytes": 2170464,
+      "phone_bytes": 1416809,
+      "work": "blackhole",
+      "revision": "blackhole_v9",
+      "cover_preview": "demo14_blackhole_v9_cover.mp4",
+      "inner_preview": "demo14_blackhole_v9_inner.mp4"
+    },
+    {
+      "id": "smoke_v2",
+      "name": "Дым",
+      "name_en": "Smoke",
+      "thumb": "smoke_v2.jpg",
+      "cover": "smoke_v2_cover.mp4",
+      "inner": "smoke_v2_inner.mp4",
+      "phone": "smoke_v2_phone.mp4",
+      "phone_thumb": "smoke_v2_phone.jpg",
+      "preview": "quick13_smoke_v2_preview.mp4",
+      "phone_preview": "quick13_smoke_v2_phone_preview.mp4",
+      "cover_bytes": 1062213,
+      "inner_bytes": 5218459,
+      "phone_bytes": 2898548,
+      "work": "smoke",
+      "revision": "smoke_v2",
+      "cover_preview": "demo14_smoke_v2_cover.mp4",
+      "inner_preview": "demo14_smoke_v2_inner.mp4"
+    },
+    {
+      "id": "plume_red_v3",
+      "name": "Красный дым",
+      "name_en": "Red Smoke",
+      "thumb": "plume_red_v3.jpg",
+      "cover": "plume_red_v3_cover.mp4",
+      "inner": "plume_red_v3_inner.mp4",
+      "phone": "plume_red_v3_phone.mp4",
+      "phone_thumb": "plume_red_v3_phone.jpg",
+      "preview": "quick13_plume_red_v3_preview.mp4",
+      "phone_preview": "quick13_plume_red_v3_phone_preview.mp4",
+      "cover_bytes": 1827899,
+      "inner_bytes": 7919552,
+      "phone_bytes": 4252424,
+      "work": "plume_red",
+      "revision": "plume_red_v3",
+      "cover_preview": "demo14_plume_red_v3_cover.mp4",
+      "inner_preview": "demo14_plume_red_v3_inner.mp4"
+    },
+    {
+      "id": "plume_blue_v2",
+      "name": "Синий дым",
+      "name_en": "Blue Smoke",
+      "thumb": "plume_blue_v2.jpg",
+      "cover": "plume_blue_v2_cover.mp4",
+      "inner": "plume_blue_v2_inner.mp4",
+      "phone": "plume_blue_v2_phone.mp4",
+      "phone_thumb": "plume_blue_v2_phone.jpg",
+      "preview": "quick13_plume_blue_v2_preview.mp4",
+      "phone_preview": "quick13_plume_blue_v2_phone_preview.mp4",
+      "cover_bytes": 1767970,
+      "inner_bytes": 7474554,
+      "phone_bytes": 4142360,
+      "work": "plume_blue",
+      "revision": "plume_blue_v2",
+      "cover_preview": "demo14_plume_blue_v2_cover.mp4",
+      "inner_preview": "demo14_plume_blue_v2_inner.mp4"
+    },
+    {
+      "id": "rift_v5",
+      "name": "Разлом",
+      "name_en": "Rift",
+      "thumb": "rift_v5.jpg",
+      "cover": "rift_v5_cover.mp4",
+      "inner": "rift_v5_inner.mp4",
+      "phone": "rift_v5_phone.mp4",
+      "phone_thumb": "rift_v5_phone.jpg",
+      "preview": "quick13_rift_v5_preview.mp4",
+      "phone_preview": "quick13_rift_v5_phone_preview.mp4",
+      "cover_bytes": 2597706,
+      "inner_bytes": 4856291,
+      "phone_bytes": 2054470,
+      "work": "rift",
+      "revision": "rift_v5",
+      "cover_preview": "demo14_rift_v5_cover.mp4",
+      "inner_preview": "demo14_rift_v5_inner.mp4"
+    },
+    {
+      "id": "mercury_v2",
+      "name": "Ртуть",
+      "name_en": "Mercury",
+      "thumb": "mercury_v2.jpg",
+      "cover": "mercury_v2_cover.mp4",
+      "inner": "mercury_v2_inner.mp4",
+      "phone": "mercury_v2_phone.mp4",
+      "phone_thumb": "mercury_v2_phone.jpg",
+      "preview": "quick13_mercury_v2_preview.mp4",
+      "phone_preview": "quick13_mercury_v2_phone_preview.mp4",
+      "cover_bytes": 792653,
+      "inner_bytes": 3919838,
+      "phone_bytes": 1439845,
+      "work": "mercury",
+      "revision": "mercury_v2",
+      "cover_preview": "demo14_mercury_v2_cover.mp4",
+      "inner_preview": "demo14_mercury_v2_inner.mp4"
+    },
+    {
+      "id": "silk_v5",
+      "name": "Шёлк света",
+      "name_en": "Silk of light",
+      "thumb": "silk_v5.jpg",
+      "cover": "silk_v5_cover.mp4",
+      "inner": "silk_v5_inner.mp4",
+      "phone": "silk_v5_phone.mp4",
+      "phone_thumb": "silk_v5_phone.jpg",
+      "preview": "quick13_silk_v5_preview.mp4",
+      "phone_preview": "quick13_silk_v5_phone_preview.mp4",
+      "cover_bytes": 1218426,
+      "inner_bytes": 4413262,
+      "phone_bytes": 2164549,
+      "work": "silk",
+      "revision": "silk_v5",
+      "cover_preview": "demo14_silk_v5_cover.mp4",
+      "inner_preview": "demo14_silk_v5_inner.mp4"
+    },
+    {
+      "id": "sunrise_nasa",
+      "name": "Восход над Землёй",
+      "name_en": "Sunrise over Earth",
+      "thumb": "sunrise_nasa.jpg",
+      "cover": "sunrise_nasa_cover.mp4",
+      "inner": "sunrise_nasa_inner.mp4",
+      "phone": "sunrise_nasa_phone.mp4",
+      "phone_thumb": "sunrise_nasa_phone.jpg",
+      "preview": "quick13_sunrise_nasa_preview.mp4",
+      "phone_preview": "quick13_sunrise_nasa_phone_preview.mp4",
+      "cover_bytes": 2513466,
+      "inner_bytes": 4120079,
+      "phone_bytes": 1339553,
+      "work": "sunrise_nasa",
+      "revision": "sunrise_nasa",
+      "cover_preview": "demo14_sunrise_nasa_cover.mp4",
+      "inner_preview": "demo14_sunrise_nasa_inner.mp4"
+    },
+    {
+      "id": "wave_v5",
+      "name": "Волна",
+      "name_en": "Wave",
+      "thumb": "wave_v5.jpg",
+      "cover": "wave_v5_cover.mp4",
+      "inner": "wave_v5_inner.mp4",
+      "phone": "wave_v5_phone.mp4",
+      "phone_thumb": "wave_v5_phone.jpg",
+      "preview": "quick13_wave_v5_preview.mp4",
+      "phone_preview": "quick13_wave_v5_phone_preview.mp4",
+      "cover_bytes": 1187431,
+      "inner_bytes": 2723166,
+      "phone_bytes": 2157666,
+      "work": "wave",
+      "revision": "wave_v5",
+      "cover_preview": "demo14_wave_v5_cover.mp4",
+      "inner_preview": "demo14_wave_v5_inner.mp4"
+    },
+    {
+      "id": "spheres_v5",
+      "name": "Сферы",
+      "name_en": "Spheres",
+      "thumb": "spheres_v5.jpg",
+      "cover": "spheres_v5_cover.mp4",
+      "inner": "spheres_v5_inner.mp4",
+      "phone": "spheres_v5_phone.mp4",
+      "phone_thumb": "spheres_v5_phone.jpg",
+      "preview": "quick13_spheres_v5_preview.mp4",
+      "phone_preview": "quick13_spheres_v5_phone_preview.mp4",
+      "cover_bytes": 819114,
+      "inner_bytes": 2261472,
+      "phone_bytes": 502818,
+      "work": "spheres",
+      "revision": "spheres_v5",
+      "cover_preview": "demo14_spheres_v5_cover.mp4",
+      "inner_preview": "demo14_spheres_v5_inner.mp4"
+    }
+  ],
+  "schema": 2,
+  "media_commit": "7c3a0d32cec8e6841efda37fd4080ec4d58638e4",
+  "files": {
+    "alloy_3_continuous.mp4": {
+      "bytes": 6200709,
+      "sha256": "f5786467b1e1a8e280fc4ab2f8759b644cc182bebea2bff4e9053a1144c16430"
+    },
+    "alloy_3_cover.mp4": {
+      "bytes": 819026,
+      "sha256": "6bc32e3bd5785bd2bf079d99188c7e777bc4750a95a1909539ddb6e62366b5d0"
+    },
+    "alloy_3_inner.mp4": {
+      "bytes": 8628251,
+      "sha256": "0c38e9a25ca1c74dec4a171d08f8a7ee30b48031746dacf6921646572b28fd61"
+    },
+    "alloy_3_phone.jpg": {
+      "bytes": 104236,
+      "sha256": "a7711d4a7edc74917f8ed3786da45d0242f6372df4c732c29b877bbd379ef09e"
+    },
+    "alloy_3_thumb.jpg": {
+      "bytes": 114287,
+      "sha256": "13fc45782eec828882ab0280a8720430c2d189152b67887c445dc0651f009b7a"
+    },
+    "aurora_3_continuous.mp4": {
+      "bytes": 7532143,
+      "sha256": "57a37cdec312dea535c6fe6ac39e91c100cb81e003fd4baa7cc5ac6993ed7f56"
+    },
+    "aurora_3_cover.mp4": {
+      "bytes": 2337479,
+      "sha256": "e2cb66e34529849e2e82f12cb098d265a9657e0134d74599084a8dced54e309e"
+    },
+    "aurora_3_inner.mp4": {
+      "bytes": 4876807,
+      "sha256": "17c3132ae08a0711410dda26acef087395d9d961e0860020b82e57ca236db5a8"
+    },
+    "aurora_3_phone.jpg": {
+      "bytes": 105893,
+      "sha256": "1c3c9bad1ba8e8f5024615c9f8135c5d951594c1d10082038fc77922cd2642cc"
+    },
+    "aurora_3_thumb.jpg": {
+      "bytes": 161768,
+      "sha256": "93a5be706e8d22ae9b5f8bea5b9e1eb954eba17dc2f22003df0748d111288518"
+    },
+    "blackhole_v9.jpg": {
+      "bytes": 57601,
+      "sha256": "7b8e12eb1e69fc1594742d7df7f94becccae143e35eed8bd0dea344e0a145876"
+    },
+    "blackhole_v9_cover.mp4": {
+      "bytes": 907347,
+      "sha256": "50e1eeb9c7f629dd2c7200c42d0abf20fb2e4902f3cba8d4e707a90917292843"
+    },
+    "blackhole_v9_inner.mp4": {
+      "bytes": 2170464,
+      "sha256": "ad9aa6c444eccd4dcc22897b3f6a1c4b8ab10b55535bbbe5effcdbc5ee46bad3"
+    },
+    "blackhole_v9_phone.jpg": {
+      "bytes": 21413,
+      "sha256": "ffa5eb1f40baef6b3fafec82c77a7ee6144bd91c3273d1b5536b494c5d3464d5"
+    },
+    "blackhole_v9_phone.mp4": {
+      "bytes": 1416809,
+      "sha256": "b85ce37b09c2c78a6a676f7b55139a3f8a353a9dc5a8a6503553d4808d4ff55b"
+    },
+    "calibre_v1_inner.mp4": {
+      "bytes": 24903238,
+      "sha256": "67e619e4337e7b8d0544a1aae75c514393b67aa014374980dc1b57ed9dfc264f"
+    },
+    "calibre_v1_phone.jpg": {
+      "bytes": 364171,
+      "sha256": "10161d255ce90984d3c8fcb12b672399d5d617299b490857ca500f8b9ee3c0c2"
+    },
+    "calibre_v1_phone.mp4": {
+      "bytes": 28255686,
+      "sha256": "65b0b61ed4694dc56d310933728d50512138b9e658a911cbeb766f2a0f686c6f"
+    },
+    "calibre_v1_thumb.jpg": {
+      "bytes": 444789,
+      "sha256": "2d78e5c65dea6c9df3c6e89b4928f34e82222453f05ae46455ef7d1e38cebb25"
+    },
+    "calibre_v2_cover.mp4": {
+      "bytes": 11745943,
+      "sha256": "a7232c45ef172175964b9e72da1d7c060bce57ef1e49138ab78006aff89a350c"
+    },
+    "cascade_v1_cover.mp4": {
+      "bytes": 7656778,
+      "sha256": "103be8cb5c4cd17c8d949f7a9b4bf69e7b020d4ed8a350daabe261b59416be60"
+    },
+    "cascade_v1_inner.mp4": {
+      "bytes": 12659910,
+      "sha256": "19beb4da33eb9aed0d314867fab491ab5974ec870a6ad36432c60ea611565e7a"
+    },
+    "cascade_v1_phone.jpg": {
+      "bytes": 181754,
+      "sha256": "836a601d70df613e66dca2c3dd87d047e270ca86857e2446673a9898cda18895"
+    },
+    "cascade_v1_phone.mp4": {
+      "bytes": 18392874,
+      "sha256": "e25ac36d9ad4bd3056d2f5c48b5795755ff519dd2c828aee9bff2b44d3a783f3"
+    },
+    "cascade_v1_thumb.jpg": {
+      "bytes": 319140,
+      "sha256": "23f60bc9f287796867952356ee3b6fbade712f76b1585332f4f1585381319bdd"
+    },
+    "cymatics_v1_cover.mp4": {
+      "bytes": 9015361,
+      "sha256": "a237a1643cc5bb8e5011c9a031c12a5eaafd8026b1a9ff34e78127ceeb2c51d0"
+    },
+    "cymatics_v1_inner.mp4": {
+      "bytes": 15391278,
+      "sha256": "321ac6a94eb2be6551e2b6445b6389d5a472079450facaa3ee283f9a8dd91fb8"
+    },
+    "cymatics_v1_phone.jpg": {
+      "bytes": 250637,
+      "sha256": "8c3bbca40261b73e67d6b78b509faa817fa9f006cdf290c2c1a7714f6f5e8201"
+    },
+    "cymatics_v1_phone.mp4": {
+      "bytes": 23189780,
+      "sha256": "a0ca745045efd51a30fd16713b2b0518e4e91ce802d2ff5af04cd1dc3f607e91"
+    },
+    "cymatics_v1_thumb.jpg": {
+      "bytes": 227341,
+      "sha256": "1084e13824834af9ba5b5163ff0bc083871309fad81161d3ba32dfa0296856b7"
+    },
+    "demo14_alloy_3_p2_cover.mp4": {
+      "bytes": 53503,
+      "sha256": "66d6ca7e58471b2eea8a929b85966ceb28df0a841a0048deccec197880821462"
+    },
+    "demo14_alloy_3_p2_inner.mp4": {
+      "bytes": 336287,
+      "sha256": "539632e1be14de664f74f1ba56921ae06879851b146db16183463f6f88fae6e8"
+    },
+    "demo14_aurora_3_p2_cover.mp4": {
+      "bytes": 183972,
+      "sha256": "f04a9fe0594abc1b0976195c4747bb0ae2c59d5aac1579f820bd1091e00aea1c"
+    },
+    "demo14_aurora_3_p2_inner.mp4": {
+      "bytes": 328240,
+      "sha256": "e57840149bf6a4b1eb21f8cd4d01e8dc686e90fb2b17023c54d818d6de67057f"
+    },
+    "demo14_blackhole_v9_cover.mp4": {
+      "bytes": 48128,
+      "sha256": "18fb400c4474767d65b6fa63970f4643f47e2a86f1f226f7241f460956e6d49f"
+    },
+    "demo14_blackhole_v9_inner.mp4": {
+      "bytes": 110200,
+      "sha256": "59d60928b343ed7984beb503ca6a3a13a7796b93be45a1f1a53237f5fd758983"
+    },
+    "demo14_calibre_v1_inner.mp4": {
+      "bytes": 331907,
+      "sha256": "f0001b3d0d42db5d64b0993197a383d2952ad30f45651d7e73a08762e04d31c2"
+    },
+    "demo14_calibre_v2_cover.mp4": {
+      "bytes": 202383,
+      "sha256": "bd524a6429c0f90e12b01a3d26980fc5c59c17abd362d1ec7f426374a3f2bee3"
+    },
+    "demo14_cascade_v1_cover.mp4": {
+      "bytes": 244725,
+      "sha256": "d4af50c7959b03db6d3a023cc3334b0a2a2a2cb5f4ea3a0f9a2a4b29348c7097"
+    },
+    "demo14_cascade_v1_inner.mp4": {
+      "bytes": 413640,
+      "sha256": "9329e645982f99ecb29b8a143081f63084b675b99a8b99ffc05d656dedbce413"
+    },
+    "demo14_cymatics_v1_cover.mp4": {
+      "bytes": 237629,
+      "sha256": "49cac5f0086f9c008b194f213ef3a3519619538df98cbe78cf7701e08387c914"
+    },
+    "demo14_cymatics_v1_inner.mp4": {
+      "bytes": 419322,
+      "sha256": "749f1c15edc7f1c05e7b0950ea79879b6afb05534cc40b6bfa36bc58dd9f56b6"
+    },
+    "demo14_domino_v1_cover.mp4": {
+      "bytes": 233536,
+      "sha256": "9fe4cadab6719fb38f4efacc7d48f5694272d7671ccd91507f1c7da5de201b3a"
+    },
+    "demo14_domino_v1_inner.mp4": {
+      "bytes": 417181,
+      "sha256": "fdeca595d407481931a008e14b8498d47d978ba9b0231def6bd0bf7027792875"
+    },
+    "demo14_earth_v1_cover.mp4": {
+      "bytes": 130479,
+      "sha256": "a859728f16afa56fc76e4e59b2728d228695d75638996ed1d90a3e9d919044ab"
+    },
+    "demo14_earth_v1_inner.mp4": {
+      "bytes": 305330,
+      "sha256": "a7784da81602e685c88bb6d3db2781ef8d22af98aea20e80dfc82664a70c9477"
+    },
+    "demo14_eclipse_v1_cover.mp4": {
+      "bytes": 122493,
+      "sha256": "6dd125ddf2b5b1c7850b3f7a9a8b32b1e1536160b27ca6e3b18c363a6cafd507"
+    },
+    "demo14_eclipse_v1_inner.mp4": {
+      "bytes": 293627,
+      "sha256": "5ae20165f6ab7a19d836e3778c4167eebde50e2dce065bf067921e0717be537c"
+    },
+    "demo14_express_v1_cover.mp4": {
+      "bytes": 194337,
+      "sha256": "ae1a4a18825aa72bc86aa0eb9bf571dde4d1ba3bd5c53e0775d8e54c72f0db3c"
+    },
+    "demo14_express_v1_inner.mp4": {
+      "bytes": 312665,
+      "sha256": "595b2b21bf95ef004b7ed9c5fcf356fba09a91017e40c929e9563e15e824de47"
+    },
+    "demo14_flower_bl3_cover.mp4": {
+      "bytes": 190845,
+      "sha256": "7d4636ef7b4ab97f7d1abd44b61f6aac039daca20bb78bedbd690ab67ccfdbbe"
+    },
+    "demo14_flower_bl3_inner.mp4": {
+      "bytes": 358666,
+      "sha256": "9edd9c449cdc04e79fa0de9ea3e69cfa7798ec06213ec3be3223f6c3689be575"
+    },
+    "demo14_hoarfrost_v2_cover.mp4": {
+      "bytes": 148241,
+      "sha256": "bd609677fd1c9e7da128decb6472427d84ca024dee73df18611fec662d9ba346"
+    },
+    "demo14_hoarfrost_v2_inner.mp4": {
+      "bytes": 323987,
+      "sha256": "9e0b2ce836b805b93dd5f216af5c5c7976cebb1188b14a2a3006d73f9b0ee80f"
+    },
+    "demo14_horizon_v2_cover.mp4": {
+      "bytes": 121687,
+      "sha256": "b5d42701189bebb20050ac67dd9469c90bd466fa205b4602653e90c87af0f6f2"
+    },
+    "demo14_horizon_v2_inner.mp4": {
+      "bytes": 280163,
+      "sha256": "1b4bb63371f2cd1094ebe3d7b69eafba469fd26d7281fad77d45807d6334030b"
+    },
+    "demo14_infinity_v1_cover.mp4": {
+      "bytes": 95333,
+      "sha256": "28072325175e8c03db931d437abdcc5b0a5e15a6fde1b1b13f7e4f9794d7e50f"
+    },
+    "demo14_infinity_v1_inner.mp4": {
+      "bytes": 414749,
+      "sha256": "19909950c6d9f6d8249b237a41f3ea2f83870ac7819365463c8f1cb113b4dfac"
+    },
+    "demo14_jupiter_v1_cover.mp4": {
+      "bytes": 172654,
+      "sha256": "c756a4d17be3b67edf1365f9df8465e192f5ab723fecb6946b5c27fa8d636016"
+    },
+    "demo14_jupiter_v1_inner.mp4": {
+      "bytes": 248662,
+      "sha256": "39d84376ce56354107754f07fcb6b91dad88f2693d278cbf2db491e9dd3a13ec"
+    },
+    "demo14_kinetic_v1_cover.mp4": {
+      "bytes": 223901,
+      "sha256": "e90f422f7cb007ee69790ea8071fb9c5138b5fce39160da4aba87aad532194d3"
+    },
+    "demo14_kinetic_v1_inner.mp4": {
+      "bytes": 401690,
+      "sha256": "2fba0c3e88b70083f57bd7d1e84511b7a240ebc5258027f1a468051778953d82"
+    },
+    "demo14_magnetism_v1_p2_cover.mp4": {
+      "bytes": 71869,
+      "sha256": "3c4ec10a4ff83dbf7651cddc2c9ed5e0c2983e696e5b2155c8d8cbc1ff56d20a"
+    },
+    "demo14_magnetism_v1_p2_inner.mp4": {
+      "bytes": 370696,
+      "sha256": "e9a34bab72b0c9c91de11e091367c74a221eea00213f3acafcc7f9d3a21b20a8"
+    },
+    "demo14_mercury_v2_cover.mp4": {
+      "bytes": 32093,
+      "sha256": "abb1188054e931a63635a431b9727799aaf8889165d9897707b3a2bf288d8f06"
+    },
+    "demo14_mercury_v2_inner.mp4": {
+      "bytes": 142486,
+      "sha256": "e8789fbbd6288f7609d682ba543731e432c0e5cb53c67561b5366d0c172a1d52"
+    },
+    "demo14_metal_v4_cover.mp4": {
+      "bytes": 52793,
+      "sha256": "b225413c767fd47dc4a4159024b1b557a6c9233e2cc26da8e367358747154026"
+    },
+    "demo14_metal_v4_inner.mp4": {
+      "bytes": 370835,
+      "sha256": "91f1ba98783ba42b18e5d78513e41cebf31bce25df030734f9c11351601b57ac"
+    },
+    "demo14_moire_v1_cover.mp4": {
+      "bytes": 232091,
+      "sha256": "1520f8e65a807bc0225f12f18ece799b9b4c5c46c08504fd41f29ab456e10876"
+    },
+    "demo14_moire_v1_inner.mp4": {
+      "bytes": 410270,
+      "sha256": "38e50ce2832d24b4148058ec64af282484a72a62afbe6db09f39b45fc0216a32"
+    },
+    "demo14_morphogenesis_v1_p2_cover.mp4": {
+      "bytes": 50858,
+      "sha256": "ef2eb1b230493ec61b10aa5334e96fbe5ccf3510e2285d97b2d26f18ca077628"
+    },
+    "demo14_morphogenesis_v1_p2_inner.mp4": {
+      "bytes": 385154,
+      "sha256": "93e2834791a9570ac71e903e3e22484b0e0f9470467ce7d55877bcd3be22097f"
+    },
+    "demo14_noel_v2_cover.mp4": {
+      "bytes": 180613,
+      "sha256": "05eedffc25357757f3b54a897cbdb34d9bed081e21716a32fd3f4969ef45df19"
+    },
+    "demo14_noel_v2_inner.mp4": {
+      "bytes": 320523,
+      "sha256": "af73886bc6a2929220b869cc664da91eb02c44890a8c208b0a35c98ce51aab5c"
+    },
+    "demo14_orbits_v5_cover.mp4": {
+      "bytes": 60773,
+      "sha256": "e3b6f3ac491a696ff0aaa65a3f2d9087d0c09c2b8853193f4709769dba3b3ac4"
+    },
+    "demo14_orbits_v5_inner.mp4": {
+      "bytes": 192670,
+      "sha256": "a564011d5371cd5c74537f0ab778f8b239531a548ea9fd4de061595545a5a07f"
+    },
+    "demo14_origami_3_p2_cover.mp4": {
+      "bytes": 142134,
+      "sha256": "282aa73cfe07763fb7dc776bf085aca57eb04acdb684f224204c2d0015e9fb37"
+    },
+    "demo14_origami_3_p2_inner.mp4": {
+      "bytes": 281476,
+      "sha256": "38e9628c86be9f6dc7bd318b46b12bf1797dbdfced2c4d470bdc0a035ad060c9"
+    },
+    "demo14_parade_v1_cover.mp4": {
+      "bytes": 124403,
+      "sha256": "37bb4af44cba6dc18f338939e457f07bdbed1e23b6e77bbf96604cdca452ee31"
+    },
+    "demo14_parade_v1_inner.mp4": {
+      "bytes": 223063,
+      "sha256": "a23f9b0b6c0d37c45e8327087ecd4f7cc4d3dc9c16c28426b8e31222ed4ed880"
+    },
+    "demo14_plume_blue_v2_cover.mp4": {
+      "bytes": 97322,
+      "sha256": "5f715013f3c5cc94a82db334018753fe110b2e4ba4d2284bad4cc317babaa80f"
+    },
+    "demo14_plume_blue_v2_inner.mp4": {
+      "bytes": 331643,
+      "sha256": "3bb04a960c3630b299b01bab4def4981ef4c7e27802f4c55bc7310c564199cab"
+    },
+    "demo14_plume_red_v3_cover.mp4": {
+      "bytes": 99628,
+      "sha256": "ab1363a8fea054387289a9463d17f448e57ebf73ada6fe2cad7151dec9f3fceb"
+    },
+    "demo14_plume_red_v3_inner.mp4": {
+      "bytes": 338290,
+      "sha256": "0d6d1dc7c55bd58de9e7821497b762336f7c0d0728434d56a8d04e0b6fee1873"
+    },
+    "demo14_polar_v1_cover.mp4": {
+      "bytes": 196220,
+      "sha256": "a3fe3b1bdce93cd6fa3ef9afb24255f1be1c8d442c65a83788f7cb936d43c241"
+    },
+    "demo14_polar_v1_inner.mp4": {
+      "bytes": 322371,
+      "sha256": "3d54ac5867f70b16d6c472128c3eb786ab21cbe80d624c4ad3863a1bd2749cc1"
+    },
+    "demo14_resonance_1_p2_cover.mp4": {
+      "bytes": 52000,
+      "sha256": "79f9f8af5b59a97edff0eeb65afb1e6d51370eb9e07ebbf0e634e0aaa274fcc1"
+    },
+    "demo14_resonance_1_p2_inner.mp4": {
+      "bytes": 214353,
+      "sha256": "94e505cb83e9bb6f21cc75975ef5533fbcf5028e39df41e00a739a72277c8b81"
+    },
+    "demo14_resonance_waves_v1_p2_cover.mp4": {
+      "bytes": 52000,
+      "sha256": "79f9f8af5b59a97edff0eeb65afb1e6d51370eb9e07ebbf0e634e0aaa274fcc1"
+    },
+    "demo14_resonance_waves_v1_p2_inner.mp4": {
+      "bytes": 354041,
+      "sha256": "8071e92f726e3a5b3bcadee1497a84bc53a712b2cd93e6a178cd0befe995f713"
+    },
+    "demo14_rift_v5_cover.mp4": {
+      "bytes": 50929,
+      "sha256": "35425abc6d6001ab839888252e98d91a2f9adadb1cc77d6a132876477301a74e"
+    },
+    "demo14_rift_v5_inner.mp4": {
+      "bytes": 134449,
+      "sha256": "1a5b853263e59011267999cbd2ece1683eef04780b3516c5aac644e7bf881c7a"
+    },
+    "demo14_saturn_v2_cover.mp4": {
+      "bytes": 74122,
+      "sha256": "0d4c4e3a5dea4fbaa4d950ac732c9e4936fd92fa97a95261191eec2734422931"
+    },
+    "demo14_saturn_v2_inner.mp4": {
+      "bytes": 194132,
+      "sha256": "bf137c114ef0fed39a8981e1898060b1c1d20661da50671ee8f30990071e57db"
+    },
+    "demo14_silk_v5_cover.mp4": {
+      "bytes": 65420,
+      "sha256": "6f1657bd6b6564f3b5a62c757f27947f2110294531a6a27a9acf6305866057f8"
+    },
+    "demo14_silk_v5_inner.mp4": {
+      "bytes": 186689,
+      "sha256": "6a5de53f3850efa0a04cc3a82447c2c8ebb36c596a4dc178242badd3f5fc0e16"
+    },
+    "demo14_smoke_v2_cover.mp4": {
+      "bytes": 48831,
+      "sha256": "6f6991fff6ee77a259a9d4cba3b643925ab845bea849687e5f9a1a747eed15d0"
+    },
+    "demo14_smoke_v2_inner.mp4": {
+      "bytes": 227332,
+      "sha256": "2df6d0561bf7d218d8ec94275d4a2babe13a43b1d12d9f4723f17a1fe83b8033"
+    },
+    "demo14_snowdrift_v7_cover.mp4": {
+      "bytes": 698105,
+      "sha256": "0dd4ec309b0724b2d88ca2094d2d6842b0d275686cd4f6f565e6c56d72602066"
+    },
+    "demo14_snowdrift_v7_inner.mp4": {
+      "bytes": 1170245,
+      "sha256": "311cbfe0e5801f1c6c24e8d8bd1aac98340d1557559004d5bc69d7c7c5a25155"
+    },
+    "demo14_spheres_v5_cover.mp4": {
+      "bytes": 20140,
+      "sha256": "af25cf1d386e041e2825bcb0567c58c4993251c431e1ad7c0d2d8686003f5447"
+    },
+    "demo14_spheres_v5_inner.mp4": {
+      "bytes": 60250,
+      "sha256": "9287671e7e9a7b81d14ed2f7fffa8fdb842563986c841e3756daba9deabb2fa9"
+    },
+    "demo14_star_v1_cover.mp4": {
+      "bytes": 193468,
+      "sha256": "73900e97be3c62a135ee38d9d4dbf86084aa15dc34c98e9cbcf07899fb4178aa"
+    },
+    "demo14_star_v1_inner.mp4": {
+      "bytes": 329546,
+      "sha256": "9be5d5ae03a5cb0507ade13aa4e5fd35d8e25fd1b6ad35f65674f34f1051883b"
+    },
+    "demo14_sunrise_nasa_cover.mp4": {
+      "bytes": 15679,
+      "sha256": "c52bd4d9996133a15983818a6dd49b0787ff3f8442ee54a35f602b30e7b03d0e"
+    },
+    "demo14_sunrise_nasa_inner.mp4": {
+      "bytes": 46743,
+      "sha256": "64fdab668979668ab905ff55870d0bcd97e9b33be47a0d9a63ee928056ab2ffe"
+    },
+    "demo14_velvet_v1_cover.mp4": {
+      "bytes": 228230,
+      "sha256": "bd04484fe95df0ebc8624131db9c03ffda548ae13e04351aaa3f8cdf81c99551"
+    },
+    "demo14_velvet_v1_inner.mp4": {
+      "bytes": 392295,
+      "sha256": "566423cef7f9ee2dfd95ef1f3a342c52304772aa5b0ed7c9229c47290a224d2b"
+    },
+    "demo14_wave_v5_cover.mp4": {
+      "bytes": 103402,
+      "sha256": "a5eb71232425bc7a07b372afb3ed05824de90a1b092c8520c427584f09c8233b"
+    },
+    "demo14_wave_v5_inner.mp4": {
+      "bytes": 276337,
+      "sha256": "45a2624f25ede390ee9ecca3f54d3a2e6f2eab1972ae233a873b92ac5e6866ef"
+    },
+    "domino_v1_cover.mp4": {
+      "bytes": 6051843,
+      "sha256": "8c4f70c4d87ebb4ca27bc5ee12e7e53d52a89888239a9d6b373d271f30c85509"
+    },
+    "domino_v1_inner.mp4": {
+      "bytes": 12836052,
+      "sha256": "a9b7c7f84d08dc7b135c2f2c0a0f147547e21de0fb2bbfd91fc4aec71ddd8973"
+    },
+    "domino_v1_phone.jpg": {
+      "bytes": 188896,
+      "sha256": "bd097ecde336d75625c9fc694f72ca0605d124e3ae408db8eec3bda40e70ad32"
+    },
+    "domino_v1_phone.mp4": {
+      "bytes": 16504225,
+      "sha256": "b418a28d13fe62f9c3f5d2980294b4ce654201185037aa50c816abf7a0405ac3"
+    },
+    "domino_v1_thumb.jpg": {
+      "bytes": 329953,
+      "sha256": "b1267fe5baccdec0724c84026c5d16081a271def879b034034a5f767807dc51c"
+    },
+    "earth_v1_cover.mp4": {
+      "bytes": 3430224,
+      "sha256": "3e6ce00ae0f8ef667b268464c948fff6b7daf621a464c761e25c676d11a058bd"
+    },
+    "earth_v1_inner.mp4": {
+      "bytes": 20629298,
+      "sha256": "486b0e663ce75b4a69a8230e1679642e8691dbc6a1bdc85bd725a08ccb2c66f0"
+    },
+    "earth_v1_phone.jpg": {
+      "bytes": 143585,
+      "sha256": "85d4e3da4f126bc6bc5a7f646ca0397183ead01b1778be51754d30709c88a318"
+    },
+    "earth_v1_phone.mp4": {
+      "bytes": 15298625,
+      "sha256": "acec59d99081797dde86bb7a2e12c2919fae600cf410f034aae961708f295499"
+    },
+    "earth_v1_thumb.jpg": {
+      "bytes": 212832,
+      "sha256": "9daf8c67b901167f7a355261153b2489d808c777919b73cc863ebfbf7d7da1e2"
+    },
+    "eclipse_v1_cover.mp4": {
+      "bytes": 5677276,
+      "sha256": "3f2640926e85cd45def7f2c26e1fda783cb1b39536688b186f79797ec54a7000"
+    },
+    "eclipse_v1_inner.mp4": {
+      "bytes": 21584029,
+      "sha256": "9de2964e10476430649d2702f85fd01bb7e92bb03203dc182b21a84fda1575b1"
+    },
+    "eclipse_v1_phone.jpg": {
+      "bytes": 138672,
+      "sha256": "5e5a46b116d92748640121979dfc6b4caf99f058d85ae9a7c603243cb5b1eab6"
+    },
+    "eclipse_v1_phone.mp4": {
+      "bytes": 15777509,
+      "sha256": "0064d0b60bb4c0edbe2e5d0e82b3330e53bb2926f734714a2fbb203e467bb618"
+    },
+    "eclipse_v1_thumb.jpg": {
+      "bytes": 183505,
+      "sha256": "0641f7d0d765b74ed3101478209b6dfeb8a9a788ef0959f7c24008c2e321760f"
+    },
+    "express_v1_cover.mp4": {
+      "bytes": 10490395,
+      "sha256": "570d31453b176822be540768451bcf59e43d1162ecc52eb04a5ff0d39793796b"
+    },
+    "express_v1_inner.mp4": {
+      "bytes": 21794530,
+      "sha256": "9d3d907c11075aab592f48efbc5b7c28c2f17cec2434f4521a69e2481a8439a2"
+    },
+    "express_v1_phone.jpg": {
+      "bytes": 139769,
+      "sha256": "ea29d610cda03dd14764b39f1586dc7c4e704cafe771b363820e7f649a160537"
+    },
+    "express_v1_phone.mp4": {
+      "bytes": 31704610,
+      "sha256": "a0682be2c0e32cc9d15b2bf9e8c1875d7c35150d6dbe594f07179839186d3318"
+    },
+    "express_v1_thumb.jpg": {
+      "bytes": 223199,
+      "sha256": "0685676f030e9be7b18bcaa92e01c0f27e7d156bb3fa3ca050458d597b2596f5"
+    },
+    "flower_bl3.jpg": {
+      "bytes": 126501,
+      "sha256": "a2dc2a9a6df78f3ba8e690ffb7ab8572d7b05a3fd7cbfd207209b784ec60fd59"
+    },
+    "flower_bl3_cover.mp4": {
+      "bytes": 4300047,
+      "sha256": "773d2758d0f7db059c12e785922f6df7e2cf404f7d83b663a87fc8c2eeb7de6e"
+    },
+    "flower_bl3_inner.mp4": {
+      "bytes": 8592423,
+      "sha256": "a6b4fac73bfa01de623916a7838cb22cc28956f0a32cc174d20ddae0f540d6ba"
+    },
+    "flower_bl3_phone.jpg": {
+      "bytes": 99072,
+      "sha256": "8d0493b1ee899861b03b615fe949ab79a5bf30a06518696566c05f66cf793180"
+    },
+    "flower_bl3_phone.mp4": {
+      "bytes": 11550662,
+      "sha256": "27008cf1020f47b6592f02fc593598b04c715aed9e4b0f27bd942726e0a2be98"
+    },
+    "hoarfrost_v2_cover.mp4": {
+      "bytes": 8276182,
+      "sha256": "b37613b00e98d4ec6fc93e350eb333eac3cc5efb9706f5424276a5cbc8457807"
+    },
+    "hoarfrost_v2_inner.mp4": {
+      "bytes": 28463395,
+      "sha256": "6e48402fde3b8fb7b7dd8692cd9c878f88e22e02af459b60dc8e2f5326271020"
+    },
+    "hoarfrost_v2_phone.jpg": {
+      "bytes": 192279,
+      "sha256": "bb6e07c3ebfebea9a65f2d5cf56db14aefd73abef2250aed17908b4494c9f4b1"
+    },
+    "hoarfrost_v2_phone.mp4": {
+      "bytes": 35553137,
+      "sha256": "37dc169905203c4337130dc5741dd04f5ac114acee6854305513e5c70a245c8f"
+    },
+    "hoarfrost_v2_thumb.jpg": {
+      "bytes": 274343,
+      "sha256": "8bfddff7e7ef4860d7fc670c7cb99184f9efb6a1c491797d28b4f5a03055aec4"
+    },
+    "horizon_v2_cover.mp4": {
+      "bytes": 9085967,
+      "sha256": "644da4dddca856894f97f6c7cc1f6229a90846bd819928f4df93d328c717a628"
+    },
+    "horizon_v2_inner.mp4": {
+      "bytes": 27895891,
+      "sha256": "a13201984d6836f71a840639092c5ed5ace12ede4b8510ce78d2bcd642945a19"
+    },
+    "horizon_v2_phone.jpg": {
+      "bytes": 127405,
+      "sha256": "fe8cd82e319106e119d2906e6395a2af3021d2791c815569bae9eaea42fa9b43"
+    },
+    "horizon_v2_phone.mp4": {
+      "bytes": 25147850,
+      "sha256": "cbf32b75dfd8752489a06909d3de4abbfbc2430f5fa72cee62b81e0596e3f2b7"
+    },
+    "horizon_v2_thumb.jpg": {
+      "bytes": 191913,
+      "sha256": "7c02d3f37c6dcfe3dcfe4c64a48fd2934df461d8198a71733ab1b382dd98ecf2"
+    },
+    "infinity_v1_cover.mp4": {
+      "bytes": 3037981,
+      "sha256": "b63b828739f4913928a3e8877d899256b9d236aa26c6229bd2d2944ffd877a6c"
+    },
+    "infinity_v1_inner.mp4": {
+      "bytes": 12981836,
+      "sha256": "ef2e8c59ae87ab78c9d86374aaffe36ed1af77e6212c6eb93e688590d924f7de"
+    },
+    "infinity_v1_phone.jpg": {
+      "bytes": 211433,
+      "sha256": "6c01fca08b73d6cccf296c86794936066c81e91cc3406d48c807e03c5ce99b77"
+    },
+    "infinity_v1_phone.mp4": {
+      "bytes": 15830666,
+      "sha256": "264c2ac37267202dd4618a17294a36208addc5acad4e053e508cf7f752480a09"
+    },
+    "infinity_v1_thumb.jpg": {
+      "bytes": 266334,
+      "sha256": "b12ce74f54e6a62eb7b8eae7a1b9c21981f16eaedfc3c4c316b0c1ba6814aa51"
+    },
+    "jupiter_v1_cover.mp4": {
+      "bytes": 7020272,
+      "sha256": "7887cc4212838308f12f12eac28e4555e9b09a54f501f1fd6b2f6bcd4005b43d"
+    },
+    "jupiter_v1_inner.mp4": {
+      "bytes": 21068782,
+      "sha256": "bffcdd014f2fddb2eb8d0d5a6a284fbbf3225d6d0ca304b7434382eca69c04f2"
+    },
+    "jupiter_v1_phone.jpg": {
+      "bytes": 143118,
+      "sha256": "f1992497897d3130b020c4129b6ecfcb6bf25b94ad1334f84180adff3200907b"
+    },
+    "jupiter_v1_phone.mp4": {
+      "bytes": 23970460,
+      "sha256": "f23efacf975a9b99534475cfc2e09f47dfabe65f2bd133a9807c0bcddd528c0b"
+    },
+    "jupiter_v1_thumb.jpg": {
+      "bytes": 185236,
+      "sha256": "2c7bc7c316e799aa67e8853512470256a74093b9c14471d8bd21e7baaa90394d"
+    },
+    "kinetic_v1_cover.mp4": {
+      "bytes": 5965601,
+      "sha256": "a0a2ce741ff666419a32a149f6060ee13272c4c19aa66623b6833b40cf55813f"
+    },
+    "kinetic_v1_inner.mp4": {
+      "bytes": 13094466,
+      "sha256": "1817be18065c48d492fe658c8fabbeb9881ede515cb4741df6b44bf3b46d5574"
+    },
+    "kinetic_v1_phone.jpg": {
+      "bytes": 171691,
+      "sha256": "ff011939975e6346019c43205f1cb0d36f3a6b2114065adb5dabe4017da72455"
+    },
+    "kinetic_v1_phone.mp4": {
+      "bytes": 18928490,
+      "sha256": "b52a08a88b1b4cd41246122f724b90fc05a9fbbb174d1feead248b4a9d1b194d"
+    },
+    "kinetic_v1_thumb.jpg": {
+      "bytes": 225647,
+      "sha256": "acd3859f0ca734814728f16c9f7b49b7b88c98265720c46e9ddddd7bafd4095b"
+    },
+    "magnetism_v1_continuous.mp4": {
+      "bytes": 5057406,
+      "sha256": "0c4b26852e0ebca83be7f6ade7b08af216d3d36bef0076fe276ea5d774a2e650"
+    },
+    "magnetism_v1_cover.mp4": {
+      "bytes": 666442,
+      "sha256": "1c0e69ccf2764149cf0166385b2161b3750c51176d20cb4f8bb305bdf4390b5d"
+    },
+    "magnetism_v1_fast_inner.mp4": {
+      "bytes": 7677642,
+      "sha256": "1faae3fb15938dd0be6b717cb00360bcd845c03ddb7582092beb272f521114e5"
+    },
+    "magnetism_v1_phone.jpg": {
+      "bytes": 125263,
+      "sha256": "cca42ac2d7dca30b74a6b9b38fa16ad784694f8c0688c8d1b4dda58b2476a06b"
+    },
+    "magnetism_v1_thumb.jpg": {
+      "bytes": 155613,
+      "sha256": "3192eb239cbcda5ee2c157efa302b1540ac0d149cf9232edb77dffdeb420b916"
+    },
+    "mercury_v2.jpg": {
+      "bytes": 47304,
+      "sha256": "e6449d8bb5a533cd92e2fda146c6a880f529b78cce7329c052baa4c4c8042f04"
+    },
+    "mercury_v2_cover.mp4": {
+      "bytes": 792653,
+      "sha256": "043d6b8254753429aed7009205d4ff55f293f858b6e934ee100eaccae3b3413b"
+    },
+    "mercury_v2_inner.mp4": {
+      "bytes": 3919838,
+      "sha256": "02afd631f318333e79674ae21b86be6bab9db8bb3404dfdb5f86ff2155d7373f"
+    },
+    "mercury_v2_phone.jpg": {
+      "bytes": 25518,
+      "sha256": "c62e3d75955cfed1d9692f3abf256c31f9ef20c1e2567b4313df6a2e13f70896"
+    },
+    "mercury_v2_phone.mp4": {
+      "bytes": 1439845,
+      "sha256": "ce96959fbe1b0d9117ca1db770d305dc9b1bc8ce59e496dc289b0e9c1b3a2531"
+    },
+    "metal_v4.jpg": {
+      "bytes": 121599,
+      "sha256": "0cecfa83f081d83d6e93f55e8b4f4133d5ccab18ce5ffef5ea320eb2440922ed"
+    },
+    "metal_v4_cover.mp4": {
+      "bytes": 1574391,
+      "sha256": "7d4cd25908208a4aa963214dd92865e23460409764e46bf209c3c3c272781af0"
+    },
+    "metal_v4_inner.mp4": {
+      "bytes": 6513620,
+      "sha256": "0c48e4f4b30cc5f4d97323048e63ba70980ba86dd6b11c9da864051899d1294e"
+    },
+    "metal_v4_phone.jpg": {
+      "bytes": 56115,
+      "sha256": "0fc0cb762a2569390407064a554425c9260cdd21d4f422683b131c4462dba8a7"
+    },
+    "metal_v4_phone.mp4": {
+      "bytes": 2706736,
+      "sha256": "161a48dec96fa6915663f46bb1f010c89416377b8df9e7c1bee2728ab8c8c882"
+    },
+    "moire_v1_cover.mp4": {
+      "bytes": 5598675,
+      "sha256": "f74d672584d3d46398615a2e1a6c8e5379466bc15500ce91439118ddf0bb62d6"
+    },
+    "moire_v1_inner.mp4": {
+      "bytes": 14689421,
+      "sha256": "f996cb611fbcdb1e11cf691abf8155191d44743314f0bb8705e7e3cab395be7d"
+    },
+    "moire_v1_phone.jpg": {
+      "bytes": 159442,
+      "sha256": "00efa61856074e20c0177cde721c47c68d38518efd827a372bbf1f6e0f0028cb"
+    },
+    "moire_v1_phone.mp4": {
+      "bytes": 16177582,
+      "sha256": "48c45db731c3f36bfaf0fa174407bc526efb42829db88a1c7a7ec879562a8c30"
+    },
+    "moire_v1_thumb.jpg": {
+      "bytes": 248526,
+      "sha256": "631e0b13e08b1125a5fffe943b3652fd2cb3b00d1395b53d8b867a2d53e183db"
+    },
+    "morphogenesis_v1_continuous.mp4": {
+      "bytes": 4859628,
+      "sha256": "cd014978cdb561cc3bcdec5bcd124bb006561e2fea3a4cf1de15e99682c0542a"
+    },
+    "morphogenesis_v1_cover.mp4": {
+      "bytes": 598932,
+      "sha256": "dad646d0c86c86de931f2bf960ee7a143e0731d8bdda67c90182aa8516a00aef"
+    },
+    "morphogenesis_v1_inner.mp4": {
+      "bytes": 7786232,
+      "sha256": "69dd4081b5a3d00929f2b0fbd9cda52e0fa14bab159d0f7b79c944ff68b9505d"
+    },
+    "morphogenesis_v1_phone.jpg": {
+      "bytes": 90908,
+      "sha256": "da535b5f9fefbe8c1a623691ee28a2e10414efe20d00f8ae2484ea252051a0c1"
+    },
+    "morphogenesis_v1_thumb.jpg": {
+      "bytes": 110610,
+      "sha256": "abf334e9e6d62d3453d2d03b16d7c5ce99c933e9143621c0d292e2c1576e07d9"
+    },
+    "noel_v2_cover.mp4": {
+      "bytes": 6878178,
+      "sha256": "eda5f07ec462a6b80c5c23d97d0871f359f58cec06f19fa59ab876a3f64fea91"
+    },
+    "noel_v2_inner.mp4": {
+      "bytes": 20974845,
+      "sha256": "8267e2419b7ce5cae89ebb2b010fb2b750594162277f7f0821db3d0f2c34a134"
+    },
+    "noel_v2_phone.jpg": {
+      "bytes": 224637,
+      "sha256": "612c5c4637a6b6d80d102e68b01f529fcc290145e89f0d4bf24d02382c435207"
+    },
+    "noel_v2_phone.mp4": {
+      "bytes": 28568014,
+      "sha256": "f7be6e44ade5355391201e7af64a48552e49f975ad9450f8e2e45bee0d89a6e7"
+    },
+    "noel_v2_thumb.jpg": {
+      "bytes": 281063,
+      "sha256": "f81d74bce3d933700e93896ce0d0b08391812e36fa1a76c79cd0a31a1a8358f6"
+    },
+    "orbits_v5.jpg": {
+      "bytes": 75993,
+      "sha256": "9b8a6d1cb82d8492fefd4df5e844e6e2b042103235e1b9e71206365fedc44c7e"
+    },
+    "orbits_v5_cover.mp4": {
+      "bytes": 1629369,
+      "sha256": "851d98a16b80d41ffe3e50c6939c85cec8538396dd70cc730f89aa2e3a45b9d2"
+    },
+    "orbits_v5_inner.mp4": {
+      "bytes": 4516518,
+      "sha256": "844d34be29e816aba1345463a67e8f91bb9e05b3a2075280967bade6994fd10d"
+    },
+    "orbits_v5_phone.jpg": {
+      "bytes": 39707,
+      "sha256": "ef0d0f69171631fb1f6215eea97dc098a2af22c721e3a94e663ced06c214ac25"
+    },
+    "orbits_v5_phone.mp4": {
+      "bytes": 1844576,
+      "sha256": "64ab8cd270d30f8acd59b24de1bce6db5420ae25e5b8091c24b23c424b24c218"
+    },
+    "origami_3_continuous.mp4": {
+      "bytes": 6454928,
+      "sha256": "5b62d37f68fed7bcd1c68184bd5dd124a996d0275a3daddd7f8870c7e9a64c65"
+    },
+    "origami_3_cover.mp4": {
+      "bytes": 2117530,
+      "sha256": "14c4c53d4b2e0911449cdb948a34612939bc4700b87b28f80237cf4105202543"
+    },
+    "origami_3_inner.mp4": {
+      "bytes": 4773271,
+      "sha256": "e964f3220851f90c4e0b015b3e95da64839471525c64d2f3e86c28caeb1c3ef1"
+    },
+    "origami_3_phone.jpg": {
+      "bytes": 111592,
+      "sha256": "dfe998f93151a8fb00d6a43cd0837a7bf0e10fea892430fd89efc9707223988f"
+    },
+    "origami_3_thumb.jpg": {
+      "bytes": 122901,
+      "sha256": "a73b7fadb8d4936f9baf0de7392fdbb681050b5c1d712960bdab36f6208604ee"
+    },
+    "parade_v1_cover.mp4": {
+      "bytes": 5415578,
+      "sha256": "dbc95a0780e19d42de0349e2ae96b9dd52b283447e9e86edabb78b362045f474"
+    },
+    "parade_v1_inner.mp4": {
+      "bytes": 17811680,
+      "sha256": "65c4998f7ba6cd91f3a4e6b5ef72a0bdbde8f0b630c46a1e27b38f29d3676d61"
+    },
+    "parade_v1_phone.jpg": {
+      "bytes": 125963,
+      "sha256": "66c772f73d765d528b6e296736a15b07b6aa7205a9e2189e563a81a4244e34c2"
+    },
+    "parade_v1_phone.mp4": {
+      "bytes": 14206711,
+      "sha256": "bb5423f5bdfe00f5c94cc683f19faf4aa438c328aaa7cf25d0a2b8a643173627"
+    },
+    "parade_v1_thumb.jpg": {
+      "bytes": 177312,
+      "sha256": "307ec9d800d59f3d3e166b929050b3d0789ca7ebe1e8183d37b1a98019e51102"
+    },
+    "plume_blue_v2.jpg": {
+      "bytes": 103376,
+      "sha256": "d0e755d376b47e2cca5ed92b484921b1ded96c3d7cef4bda3987f0b7a1f864fc"
+    },
+    "plume_blue_v2_cover.mp4": {
+      "bytes": 1767970,
+      "sha256": "86f639e3bff45d5b8c8da89cdc22027b8b8b13ddd36367612bb287dfdb337276"
+    },
+    "plume_blue_v2_inner.mp4": {
+      "bytes": 7474554,
+      "sha256": "c8b8d145400d926e3f9e6b6344ccfef74094236b8d3034150af4224af24d7290"
+    },
+    "plume_blue_v2_phone.jpg": {
+      "bytes": 27269,
+      "sha256": "4903567f1891e8d0e2bfc1ba913e2a53482c664fd4d05a4ab64e8d3068340743"
+    },
+    "plume_blue_v2_phone.mp4": {
+      "bytes": 4142360,
+      "sha256": "e8d141285563820ceb4757d139af2bd90336365f8ba2b02bb9800ad5d5d99339"
+    },
+    "plume_red_v3.jpg": {
+      "bytes": 109857,
+      "sha256": "4d459421aa083cce3cfedc7a9099f416ea3d70b8c3b2c7fe2877b55bc9c1eadb"
+    },
+    "plume_red_v3_cover.mp4": {
+      "bytes": 1827899,
+      "sha256": "8fb50c5777653eb710c943fbc82920cd77d7deac385c7910a61183b6d9648c02"
+    },
+    "plume_red_v3_inner.mp4": {
+      "bytes": 7919552,
+      "sha256": "45470638941ec27dae0a350155e6410b2e0c1879d3c18946fd6cd6df87ae657f"
+    },
+    "plume_red_v3_phone.jpg": {
+      "bytes": 28945,
+      "sha256": "69742a1805fc7eab97e77533d498890fc3f675a59c0d4a4e7f7aa249ceed06f9"
+    },
+    "plume_red_v3_phone.mp4": {
+      "bytes": 4252424,
+      "sha256": "22a06bbdd5bd0507985a54030c4a3d4a6456d556c3860aac7507bb9d3bd37959"
+    },
+    "polar_v1_cover.mp4": {
+      "bytes": 13795649,
+      "sha256": "518e003f895510d1494a5f9a833a464613d665050ff2ea7f96978eb6cbd4c7c8"
+    },
+    "polar_v1_inner.mp4": {
+      "bytes": 21461749,
+      "sha256": "836d1461fe6763ff2617ece20d53f253c7c085a478e8adda99f5dc7f69939cbb"
+    },
+    "polar_v1_phone.jpg": {
+      "bytes": 190301,
+      "sha256": "58eae06a89e3e24f6920c41459f63c765fa3e5ce05b65faa53de2732bf01c57a"
+    },
+    "polar_v1_phone.mp4": {
+      "bytes": 32309879,
+      "sha256": "8de4f0e96d5f4927c73c766337ee5a8a99f17621f862d660eab85dd9a762b9ac"
+    },
+    "polar_v1_thumb.jpg": {
+      "bytes": 289523,
+      "sha256": "5eec3f5f32d7d7382d859ee118b8a17f66b320cea98b5be19d89c5d832e99954"
+    },
+    "quick13_alloy_3_p2_phone_preview.mp4": {
+      "bytes": 195740,
+      "sha256": "654527e1b8f48c2d963479bd90d2e0130e27d5bc4b19efc4d50c5bf371e03b5b"
+    },
+    "quick13_alloy_3_p2_preview.mp4": {
+      "bytes": 261104,
+      "sha256": "6fb1e4968183813a8b652f4a9b26b06b0e9393394bd06666ef2972204db48034"
+    },
+    "quick13_aurora_3_p2_phone_preview.mp4": {
+      "bytes": 241228,
+      "sha256": "c38d4acd5812d6d024a9a6dd6ea51d09bba8f7b9ce3ec4904e9d67e9d4978775"
+    },
+    "quick13_aurora_3_p2_preview.mp4": {
+      "bytes": 311283,
+      "sha256": "00dffabeb59675eb11f67852d620c42d110fb89b7d40fc150152c2c8db8e7a2d"
+    },
+    "quick13_blackhole_v9_phone_preview.mp4": {
+      "bytes": 60658,
+      "sha256": "398e20899227d2adaeceabfb7f8c6ae1b6b3dc99ae471b5299212a359e18c3d2"
+    },
+    "quick13_blackhole_v9_preview.mp4": {
+      "bytes": 74266,
+      "sha256": "86e0bc78ba94e09d08541de2f86da8be80d60fb64e8ec24274f6aa0b9bb9309a"
+    },
+    "quick13_calibre_v1_phone_preview.mp4": {
+      "bytes": 497913,
+      "sha256": "9549b238733e0a275bbafe2ec5300e8b1d823e1e3c406b2d526e321130c5fced"
+    },
+    "quick13_calibre_v2_preview.mp4": {
+      "bytes": 505052,
+      "sha256": "8a2f493ba1ec181267242712c83e64f2cd7c9b291dc54a13e8b957ef3366d2a9"
+    },
+    "quick13_cascade_v1_phone_preview.mp4": {
+      "bytes": 466224,
+      "sha256": "e00340edcc1f188f32a97ee9664c66164efd19bdac019e80096136d5e9b827f2"
+    },
+    "quick13_cascade_v1_preview.mp4": {
+      "bytes": 491193,
+      "sha256": "4a7fe558188b219e8e54f811b47c2064d85cf20c346ba0fa431fea4dcf141cd5"
+    },
+    "quick13_cymatics_v1_phone_preview.mp4": {
+      "bytes": 493135,
+      "sha256": "4107e36ad4c7de6297194025b49fc860916a40b5b609791d86b68a7277dd5e29"
+    },
+    "quick13_cymatics_v1_preview.mp4": {
+      "bytes": 498321,
+      "sha256": "396a2983ab7bb6092190a016ce1a666d93cb1b21d3d261fee19c8c79058c1db9"
+    },
+    "quick13_domino_v1_phone_preview.mp4": {
+      "bytes": 470515,
+      "sha256": "bef1464cef9d21d374927bf6f455aed88a30f3ef9ae10f2052315da5f60c690e"
+    },
+    "quick13_domino_v1_preview.mp4": {
+      "bytes": 496905,
+      "sha256": "0aff93556bd21bf3901978469d91c673872202ea53c0a578f8c326be05b19e89"
+    },
+    "quick13_earth_v1_phone_preview.mp4": {
+      "bytes": 347530,
+      "sha256": "3da1878d1f84acc6afc31611e141430701baae5db4551032ea5c4a93b7c70134"
+    },
+    "quick13_earth_v1_preview.mp4": {
+      "bytes": 413897,
+      "sha256": "3f293987e18b957f6a3710006a2d5fa4eb419ce688b9a5975c6f86f49094ae36"
+    },
+    "quick13_eclipse_v1_phone_preview.mp4": {
+      "bytes": 292385,
+      "sha256": "0bd0e615c9749a33a4ce3a6691de00d1e03bd678b0fac9d8771ae8f3249a94d5"
+    },
+    "quick13_eclipse_v1_preview.mp4": {
+      "bytes": 367273,
+      "sha256": "d23002cacc0db249d5c9e43afa91ab215b04010a9f559b00604fd53247072d05"
+    },
+    "quick13_express_v1_phone_preview.mp4": {
+      "bytes": 462578,
+      "sha256": "2e299433f2e7f390861d94aec6f8b296f127928487e0226425bb7789293d9443"
+    },
+    "quick13_express_v1_preview.mp4": {
+      "bytes": 482419,
+      "sha256": "7527a7bb3db35cdd9d4f637f7ca133b6d813fc156eab6b8e520af47d3ecfc85a"
+    },
+    "quick13_flower_bl3_phone_preview.mp4": {
+      "bytes": 341400,
+      "sha256": "a94d99d61a69fc62a474053925f56f1181552d5c280bf746338c64d73b46e0d9"
+    },
+    "quick13_flower_bl3_preview.mp4": {
+      "bytes": 352457,
+      "sha256": "6345f41923c976b9fd95f74bd321eedbcb9377ef74d1c8c3c22d4b561edb7ee7"
+    },
+    "quick13_hoarfrost_v2_phone_preview.mp4": {
+      "bytes": 465405,
+      "sha256": "d5b2623c14544c259383f973ec202323e152b1bdca9b5ba9570d5db0ade5071e"
+    },
+    "quick13_hoarfrost_v2_preview.mp4": {
+      "bytes": 468646,
+      "sha256": "a106cbafa815778c9e8b685e19371cef7ae5a2fea4f602af895ec066f81ce815"
+    },
+    "quick13_horizon_v2_phone_preview.mp4": {
+      "bytes": 375404,
+      "sha256": "71e71260de5b1801e7a6c3dee55257d6ca4e26bb366979701f8d9e13ac08f4ca"
+    },
+    "quick13_horizon_v2_preview.mp4": {
+      "bytes": 399536,
+      "sha256": "2d2f696f2404b4632ed4f4a5ed11f428ce51231e7c041c90b739bd513dec76be"
+    },
+    "quick13_infinity_v1_phone_preview.mp4": {
+      "bytes": 404656,
+      "sha256": "1450c96fd10ebf0a078c0487ed002a7d3d708361aae7b57a946495759676462a"
+    },
+    "quick13_infinity_v1_preview.mp4": {
+      "bytes": 376438,
+      "sha256": "22376ebaf70f2e3ed71200d7e51f70935cc090ea338d953b3d506d25a53ca539"
+    },
+    "quick13_jupiter_v1_phone_preview.mp4": {
+      "bytes": 356020,
+      "sha256": "4e882ea2a284c6aa31b02fd4da3d50c6ee05b0f27033380b3d27ae436e9dbb7d"
+    },
+    "quick13_jupiter_v1_preview.mp4": {
+      "bytes": 387717,
+      "sha256": "c9b98aafce08d225ab81594667f4f70c2a392b6a25294a1d1ce04115315ae063"
+    },
+    "quick13_kinetic_v1_phone_preview.mp4": {
+      "bytes": 491349,
+      "sha256": "b89d2063bae672f83e06effd053121da63476236b4f000fbe907b83c57c5bd78"
+    },
+    "quick13_kinetic_v1_preview.mp4": {
+      "bytes": 495033,
+      "sha256": "2ef1a6af946f5ab101cd75e2891921a11b91552c5c19d1d0f364201b6360598f"
+    },
+    "quick13_magnetism_v1_p2_phone_preview.mp4": {
+      "bytes": 307541,
+      "sha256": "c101d2055cea064fe02f6c2dabcdcac63df5b90becf9db7305cfc0f26d3b1a40"
+    },
+    "quick13_magnetism_v1_p2_preview.mp4": {
+      "bytes": 313803,
+      "sha256": "3536dc80e9609768cb16c0bba2ab98693d77ee68fae70ed5365e0251efc0b540"
+    },
+    "quick13_mercury_v2_phone_preview.mp4": {
+      "bytes": 105034,
+      "sha256": "8e0a9404cd4d88417adab8b134d1e7bc4d6543b2f35b822df7aa8b3760553323"
+    },
+    "quick13_mercury_v2_preview.mp4": {
+      "bytes": 103514,
+      "sha256": "85882dcd62789d4395a85cd5ed85371ecb73fe9b99f2a49f1419429a4a9004df"
+    },
+    "quick13_metal_v4_phone_preview.mp4": {
+      "bytes": 221586,
+      "sha256": "ebe5cc0f4212c3e8c6b658b453fc1a18a435c4ffe8a7f2c43967267611b73021"
+    },
+    "quick13_metal_v4_preview.mp4": {
+      "bytes": 291141,
+      "sha256": "0beb2f973a8ac5666c27b552e407b89f98992b137482c1d4c7b771e20d246904"
+    },
+    "quick13_moire_v1_phone_preview.mp4": {
+      "bytes": 470566,
+      "sha256": "4354cbead02a454283d6ebdcd4bfcf7892057ff740b1464fd7437a313bd9ed58"
+    },
+    "quick13_moire_v1_preview.mp4": {
+      "bytes": 481558,
+      "sha256": "731606eec495be5d6db52490b7f0ccc93f7dc659aa2bcc11158255850725d397"
+    },
+    "quick13_morphogenesis_v1_p2_phone_preview.mp4": {
+      "bytes": 331093,
+      "sha256": "21bdea2cd8c0bd59a80e8713e962459ccb92a146c6d7afb957327f956dbd50b1"
+    },
+    "quick13_morphogenesis_v1_p2_preview.mp4": {
+      "bytes": 328797,
+      "sha256": "75370e4d1ef890d30bd27214439b1467c06f8c03723f80b8e3f3244301708fc4"
+    },
+    "quick13_noel_v2_phone_preview.mp4": {
+      "bytes": 486077,
+      "sha256": "a2a414279c837f80354b5044c462a403a381bb2181e6b160f88a1509b670ba04"
+    },
+    "quick13_noel_v2_preview.mp4": {
+      "bytes": 473902,
+      "sha256": "af8bab2a08783259e1bbe98a04256dcb8eb49a144467d7b97afc9a3de942e32b"
+    },
+    "quick13_orbits_v5_phone_preview.mp4": {
+      "bytes": 143739,
+      "sha256": "c8bfad2e3df5c9d283133143c8f5c95224e711e0714005b3ea318b1317a0abfb"
+    },
+    "quick13_orbits_v5_preview.mp4": {
+      "bytes": 141567,
+      "sha256": "4a2cf09710c833021325dec1729cac826b4e87a92059f2e900fb8fd9aa777bf5"
+    },
+    "quick13_origami_3_p2_phone_preview.mp4": {
+      "bytes": 203129,
+      "sha256": "fc213c82b085d35883c842b5f33f012d90f76fc7cea548b89647ba3f1e251365"
+    },
+    "quick13_origami_3_p2_preview.mp4": {
+      "bytes": 240684,
+      "sha256": "6707a9955d5d3afe26d00c5fc0daaafcda4fa52b24a1b8aecd64a85e6c9b2db8"
+    },
+    "quick13_parade_v1_phone_preview.mp4": {
+      "bytes": 259293,
+      "sha256": "c8cca7046259f423e6723d03a49afcbb2c4723472c7f784e1b0eec07b311bcaf"
+    },
+    "quick13_parade_v1_preview.mp4": {
+      "bytes": 272599,
+      "sha256": "676a868113dce7306b64cf2b730bf519320cd79520340ade5a623ac5bc5d8032"
+    },
+    "quick13_plume_blue_v2_phone_preview.mp4": {
+      "bytes": 201447,
+      "sha256": "734cde8c476ddec95df04b05851ff354e8f559b4b5ff3abcb6186d8b0d694318"
+    },
+    "quick13_plume_blue_v2_preview.mp4": {
+      "bytes": 259888,
+      "sha256": "a81c00b15fc41dc24c8172aafff9829f76f81172be3941c1e8fa7be7393d58a7"
+    },
+    "quick13_plume_red_v3_phone_preview.mp4": {
+      "bytes": 215010,
+      "sha256": "9d67ae1a3055196b49a5b3c437a512418e5a2663f8c26660e0c6f4ca8010e058"
+    },
+    "quick13_plume_red_v3_preview.mp4": {
+      "bytes": 270649,
+      "sha256": "2e5cb51bb27d641547eb01c33ba61e9786ec759b67c37c1859b3341d9262ff1a"
+    },
+    "quick13_polar_v1_phone_preview.mp4": {
+      "bytes": 457833,
+      "sha256": "31780c9d4f39dbb7ba1c649fbf4d2c0d018b0c9a28d9e59cd9f5fd35efbe949f"
+    },
+    "quick13_polar_v1_preview.mp4": {
+      "bytes": 486896,
+      "sha256": "a0208947dd99a7b554b576d874314b0eed95766d8540ad722f1f5df329ba4506"
+    },
+    "quick13_resonance_1_p2_phone_preview.mp4": {
+      "bytes": 151699,
+      "sha256": "cb7e495a04780b25f58e6672ab9109517c17e2ce2023f55a5f64bba7579ca372"
+    },
+    "quick13_resonance_1_p2_preview.mp4": {
+      "bytes": 155186,
+      "sha256": "642242b1d86dd5dfad67fee50371841bd1bb4c80f2f46710e1139fa7e547acbb"
+    },
+    "quick13_resonance_waves_v1_p2_phone_preview.mp4": {
+      "bytes": 334852,
+      "sha256": "34e91eb71002f52dfb2a06ab9ef05e326a0b386b6eae2406a52370a31e4f30fe"
+    },
+    "quick13_resonance_waves_v1_p2_preview.mp4": {
+      "bytes": 310612,
+      "sha256": "58b3e15bc289fd1f3e00a27c6741810d6a43b1e60681a9ca43a34131ea4d6fd6"
+    },
+    "quick13_rift_v5_phone_preview.mp4": {
+      "bytes": 87164,
+      "sha256": "786ae3b51c4e8cbf7d8235a47bddd43254c0de5dac46f4616657d4a211d322c6"
+    },
+    "quick13_rift_v5_preview.mp4": {
+      "bytes": 63804,
+      "sha256": "8f00f049ea7c6490ab3362e445bb4059cb4da375242476777f0fef5bd0c4cf25"
+    },
+    "quick13_saturn_v2_phone_preview.mp4": {
+      "bytes": 171031,
+      "sha256": "38348285115d93fd037dcb93a780fd6834e34326a55521c4001ccd528e1a0d54"
+    },
+    "quick13_saturn_v2_preview.mp4": {
+      "bytes": 210278,
+      "sha256": "b52854fe911314aaf3d52249df9ca4eadefc80da39bf968f4080971b92ea8977"
+    },
+    "quick13_silk_v5_phone_preview.mp4": {
+      "bytes": 176379,
+      "sha256": "5826101f33e353684085f2a45e52930491089dbf07a52c91d7663ecc33c8940e"
+    },
+    "quick13_silk_v5_preview.mp4": {
+      "bytes": 147143,
+      "sha256": "a3349007519ba7967fc424a8822d5d352d19c77d98acaa64fa6744dd1b422ba1"
+    },
+    "quick13_smoke_v2_phone_preview.mp4": {
+      "bytes": 135353,
+      "sha256": "cae84881a428663888e5d789969f6e3576689507f07fe0611bfc4f7755d9e8c7"
+    },
+    "quick13_smoke_v2_preview.mp4": {
+      "bytes": 164143,
+      "sha256": "7b257662539e8f89e93c9e3b90e7a92a7fcb65fa1f09e61dda143c961a6b6d4b"
+    },
+    "quick13_snowdrift_v7_phone_preview.mp4": {
+      "bytes": 1753867,
+      "sha256": "11dd42df6b6755f247b9f5d80c1959495689c6cf8ce8d9a9ba6c2989bf3ca150"
+    },
+    "quick13_snowdrift_v7_preview.mp4": {
+      "bytes": 1774526,
+      "sha256": "6e04b7c4048de46062a4b6b5b112574444a4033a01a8838e96b9b5a55e797b94"
+    },
+    "quick13_spheres_v5_phone_preview.mp4": {
+      "bytes": 39779,
+      "sha256": "480b428e681e18244cd6bb4499bfff6c2cddf868de1b9e098c0831fdd9de5c05"
+    },
+    "quick13_spheres_v5_preview.mp4": {
+      "bytes": 44057,
+      "sha256": "cdd90616a8892555a330afb3eb7cde100772aa17d8acaa6f8c891813cc5c2b53"
+    },
+    "quick13_star_v1_phone_preview.mp4": {
+      "bytes": 494021,
+      "sha256": "39fc7929983409667547c4ba4f0b03df6ff6d759bc9de3d81eb04e5ee00b9d03"
+    },
+    "quick13_star_v1_preview.mp4": {
+      "bytes": 502393,
+      "sha256": "0591e76739fe7c5f01889d0371e4985c72898df70b527bab9803819aab590272"
+    },
+    "quick13_sunrise_nasa_phone_preview.mp4": {
+      "bytes": 22579,
+      "sha256": "397f20e5eb48ccd56cc202434b87f6fb29f605f35ed0847f33e6ec06be5dd10a"
+    },
+    "quick13_sunrise_nasa_preview.mp4": {
+      "bytes": 32198,
+      "sha256": "6a5f086de5bf7d3b66120abd846839f00081049a549a9ded8f8810af85c5c185"
+    },
+    "quick13_velvet_v1_phone_preview.mp4": {
+      "bytes": 341193,
+      "sha256": "671c6067c6d95d84e53710bc2dfd6be6989d21218e9550e5f1aaaa4084ad53cc"
+    },
+    "quick13_velvet_v1_preview.mp4": {
+      "bytes": 375098,
+      "sha256": "86f6300eaa568130104b971f1de119e15bfe9df7b4ee6d4997d5f33c9d99eded"
+    },
+    "quick13_wave_v5_phone_preview.mp4": {
+      "bytes": 162964,
+      "sha256": "c475ecd89999efc6c7ab2e2158809ee37ff923c7de705fce728665292b628890"
+    },
+    "quick13_wave_v5_preview.mp4": {
+      "bytes": 159121,
+      "sha256": "c6018fb4d6f37cfc6ae14cb7a842a0f96ca3b19b0d088d5a9deb7dd0ae5647bb"
+    },
+    "resonance_1_continuous.mp4": {
+      "bytes": 4452536,
+      "sha256": "9c18ebe320e9d08b1120d63a06e6ce56ae1a91c08608213895174feed2181b4f"
+    },
+    "resonance_1_cover.mp4": {
+      "bytes": 534812,
+      "sha256": "be36e80a8821dd8a30307df9bfe67d2b971be8d6ecfa8b556086382f5523edc6"
+    },
+    "resonance_1_inner.mp4": {
+      "bytes": 6611187,
+      "sha256": "895dc620f72ebeb0450ccab36013d89467ef13072a286417aadb885423b0fd55"
+    },
+    "resonance_1_phone.jpg": {
+      "bytes": 98754,
+      "sha256": "2cc43149427d8b3fe9cd06ea9608fa8031a8ad6b684bb7eb905a61c3c1194c0f"
+    },
+    "resonance_1_thumb.jpg": {
+      "bytes": 119755,
+      "sha256": "028ad1acf9ec3b9699d8d9e440dd6b36bee373a87341397fef79cd42e67445c9"
+    },
+    "resonance_v2_continuous.mp4": {
+      "bytes": 2606015,
+      "sha256": "5839d2920d86e3ca1b853ddcb88f9e0e82a04e9b82d8a4a0ff149eb3412783fd"
+    },
+    "resonance_v2_cover.mp4": {
+      "bytes": 534812,
+      "sha256": "be36e80a8821dd8a30307df9bfe67d2b971be8d6ecfa8b556086382f5523edc6"
+    },
+    "resonance_v2_fast_inner.mp4": {
+      "bytes": 2593130,
+      "sha256": "2abaa0932302f32d8e969225cffdfc0c6ef6b21dff510cc324d033c4ea9da1ae"
+    },
+    "resonance_v2_phone.jpg": {
+      "bytes": 65736,
+      "sha256": "83805ff034f615d77412077b1a003a1812938c12316a8c97c29a1fdaa40b06e6"
+    },
+    "resonance_v2_thumb.jpg": {
+      "bytes": 67890,
+      "sha256": "aaacacaa70cb207a9d84fffc10ea209ec6a2ee2de25d8447bb4baa8566994ec8"
+    },
+    "rift_v5.jpg": {
+      "bytes": 81472,
+      "sha256": "5e45e0653cafe61c827956d34d3241eeafb00d08c08e4aba1dcda5ea207268de"
+    },
+    "rift_v5_cover.mp4": {
+      "bytes": 2597706,
+      "sha256": "cbf4aa40e74e0ad93aa420a0568b192d63d01c4c20094ae067ee211405ea857c"
+    },
+    "rift_v5_inner.mp4": {
+      "bytes": 4856291,
+      "sha256": "ed28fc4a402cb2bb2f61f3b13cbdac94a2235e1f8eacd3d4e395b0fe8b3bee25"
+    },
+    "rift_v5_phone.jpg": {
+      "bytes": 57283,
+      "sha256": "6f62e033e8078192feca4f06490044a61e6b04123d00ff000a503d8423aff845"
+    },
+    "rift_v5_phone.mp4": {
+      "bytes": 2054470,
+      "sha256": "bdf04b9c8cd68cc525ea1cd47dc0ab5e16c5350ecb72092be818e234303e7d21"
+    },
+    "saturn_v2_cover.mp4": {
+      "bytes": 2618083,
+      "sha256": "1d46c182374de7f58c1200ff2c8b341859995e30eadb310bc21a6ad7867ba881"
+    },
+    "saturn_v2_inner.mp4": {
+      "bytes": 10015707,
+      "sha256": "3b39a00246fa53cc37db049d3dab5e7b149c9fd86a48c121280e80198f68e1de"
+    },
+    "saturn_v2_phone.jpg": {
+      "bytes": 94072,
+      "sha256": "1a587f47d035794a1a533df7c99c5bf344a3a32074d2096e9b27ae21e974e04e"
+    },
+    "saturn_v2_phone.mp4": {
+      "bytes": 6753656,
+      "sha256": "df80a615e3e711b37e112cb3f5e9341b09a04cc76b62bef91d07b0a36e928ab1"
+    },
+    "saturn_v2_thumb.jpg": {
+      "bytes": 113903,
+      "sha256": "ae0d2cef74ba2e35b35c0c59569bc2bb2781c99b8bb56dde6d4d3a1be5f5f432"
+    },
+    "silk_v5.jpg": {
+      "bytes": 69653,
+      "sha256": "0dd074839624bf5ba0b7dedc7075656b1a25ceaaddd1b73ed251ea12f1d2740e"
+    },
+    "silk_v5_cover.mp4": {
+      "bytes": 1218426,
+      "sha256": "af928f61f8e46f9a7d59e0d6dedad918e66fba7dd81b65cc5b65715be3c052a3"
+    },
+    "silk_v5_inner.mp4": {
+      "bytes": 4413262,
+      "sha256": "41f3755ec41dde808089e89d309aa54e6518c298c6ef23b1e657da201f03446a"
+    },
+    "silk_v5_phone.jpg": {
+      "bytes": 43450,
+      "sha256": "4124cd5d94e12839fa7da177e6cd84ab80597c71b48e3d272179300e018e5ac3"
+    },
+    "silk_v5_phone.mp4": {
+      "bytes": 2164549,
+      "sha256": "951d3c06057b5910070a944dd95e05358f8a176520b901f30d3b515f67d0d5c8"
+    },
+    "smoke_v2.jpg": {
+      "bytes": 71914,
+      "sha256": "eeea5ac7d144228b597eb7ca9b9784d3a942b107ec3fb31a267d65c4487aeaf0"
+    },
+    "smoke_v2_cover.mp4": {
+      "bytes": 1062213,
+      "sha256": "b93948b29575629de4f163740f59e5616e153d1aa20f555e820fa971311d91ac"
+    },
+    "smoke_v2_inner.mp4": {
+      "bytes": 5218459,
+      "sha256": "2c5625aa4843821421bf66f35f28df5494682f33fece713481cebc24c12d7665"
+    },
+    "smoke_v2_phone.jpg": {
+      "bytes": 29011,
+      "sha256": "3cbc272c56edc453b86a976bcc24703b609860801f1c62b3015ef8c069d3bb05"
+    },
+    "smoke_v2_phone.mp4": {
+      "bytes": 2898548,
+      "sha256": "4ef521d34f16b2576da16bcd60b23f656f0937ffbecba5e88e9a4b728101431d"
+    },
+    "snowdrift_v7_cover.mp4": {
+      "bytes": 5625244,
+      "sha256": "a3747ca99dc58e903756ccb538c1c5e7d79e76028102d41c78da2ef42eb99842"
+    },
+    "snowdrift_v7_inner.mp4": {
+      "bytes": 19749569,
+      "sha256": "a11ffc652a26deb9d14d905f8f92e81701feb40e301ad747f2354374270e5f1f"
+    },
+    "snowdrift_v7_phone.jpg": {
+      "bytes": 127770,
+      "sha256": "d5b8a167b28e0d938bf5b484b44dae45ecf65fafdd900a47421679c336732053"
+    },
+    "snowdrift_v7_phone.mp4": {
+      "bytes": 18248397,
+      "sha256": "deb80010f5e8f012502209c6953cea03d75edc7ea9f87616941dc4a8678bbb54"
+    },
+    "snowdrift_v7_thumb.jpg": {
+      "bytes": 168680,
+      "sha256": "e44b2535b60afd88170d1be055d5d60f87b414513e49588a3b05c7f1dea9cb1d"
+    },
+    "spheres_v5.jpg": {
+      "bytes": 36932,
+      "sha256": "7a41b10e4bc58fa37bacee7a7b31d6db094ba4e20f1d933a2ac044341baa7a57"
+    },
+    "spheres_v5_cover.mp4": {
+      "bytes": 819114,
+      "sha256": "ee05348721117bddb3e186137e37d9a029b1d77b62d7029d68c88140ef6bcfe6"
+    },
+    "spheres_v5_inner.mp4": {
+      "bytes": 2261472,
+      "sha256": "4dd79bc4ab97363a6e18a3818a97a6e40a8a4b76f5dcce108fe678d25b6e74d2"
+    },
+    "spheres_v5_phone.jpg": {
+      "bytes": 16359,
+      "sha256": "52f0f6d593fda050cb8455749b7c1b84ef2719991e128edacb14fd0b06ebe66c"
+    },
+    "spheres_v5_phone.mp4": {
+      "bytes": 502818,
+      "sha256": "6fdd87b0ada040f9e7cc7cbd04304ff608e20e94dafa2634c515ee547279a896"
+    },
+    "star_v1_cover.mp4": {
+      "bytes": 13922550,
+      "sha256": "9447bba8a28fe63d272c62979f8c5b68320f0df8ae42f5a0f8bff54d9a02f053"
+    },
+    "star_v1_inner.mp4": {
+      "bytes": 25045779,
+      "sha256": "b3c3d8d35106f086241252f690e19c137c9ca9bc0026b0fe34e911a990023c2b"
+    },
+    "star_v1_phone.jpg": {
+      "bytes": 149118,
+      "sha256": "34704d7c37edf7dc1db79567e51c1a38d072d0fe611c9c3920b9f350a623be59"
+    },
+    "star_v1_phone.mp4": {
+      "bytes": 35360152,
+      "sha256": "568b64db21fdce635096ca17374c52e31a5d30d0627eb15f3c8010a300ba0e5b"
+    },
+    "star_v1_thumb.jpg": {
+      "bytes": 265387,
+      "sha256": "551aab24ad8e7c7f797fad7324caed5276dc0583b3a47777f0083817c0144121"
+    },
+    "sunrise_nasa.jpg": {
+      "bytes": 40264,
+      "sha256": "6a30da410e1bb3f5a04d120013027c9b3959f95b1399d5cd1468b23d0fe6b71f"
+    },
+    "sunrise_nasa_cover.mp4": {
+      "bytes": 2513466,
+      "sha256": "a1d4b40158e41a0bb71f74f5ecac168e32f1dd7a4a6f694f833b76ee134a2e6b"
+    },
+    "sunrise_nasa_inner.mp4": {
+      "bytes": 4120079,
+      "sha256": "9bdc7c1571f5ae8728486192956f3e08ed25b9499bcb31ddb3f65d127a5a10e4"
+    },
+    "sunrise_nasa_phone.jpg": {
+      "bytes": 10897,
+      "sha256": "06e0c61642ec66f952a1756d18a881be93b47cb7256d49a6d7d0fa8e5fc7b1df"
+    },
+    "sunrise_nasa_phone.mp4": {
+      "bytes": 1339553,
+      "sha256": "b505bbd84b9ecbe81340164005687659225f6cca28d8fb883f7e1a17f2466afa"
+    },
+    "velvet_v1_cover.mp4": {
+      "bytes": 9514244,
+      "sha256": "cbcda263df7f814ffe5bd2e3811139bc997e97746fa006735df2169e16ef152d"
+    },
+    "velvet_v1_inner.mp4": {
+      "bytes": 15515317,
+      "sha256": "c32b251a4c154ea9ab0ef758094eafe7bc52269fcb602edb607acd2ac22478c0"
+    },
+    "velvet_v1_phone.jpg": {
+      "bytes": 151729,
+      "sha256": "8b1ea7b74ccb84aac20bf32d1cce5717b1af549f9e61e5585678c1ac66dfacb0"
+    },
+    "velvet_v1_phone.mp4": {
+      "bytes": 23214517,
+      "sha256": "a6027e47b502711afb931421c5156bea8d21d53e4f673b9d130fa266d6267745"
+    },
+    "velvet_v1_thumb.jpg": {
+      "bytes": 179976,
+      "sha256": "68bd197d695446755b1abdaa143b084ef3c01d40909dbf29e2c790a5a3802e88"
+    },
+    "wave_v5.jpg": {
+      "bytes": 156112,
+      "sha256": "a2c71d332dccbbe18592a351a7bd428bebcdeeb86c3571bad5e9051ab11ea136"
+    },
+    "wave_v5_cover.mp4": {
+      "bytes": 1187431,
+      "sha256": "7dda2009c12b3fe2fa0e40688b73d0477c9ec2de99a1c42be55cb8f03687ed73"
+    },
+    "wave_v5_inner.mp4": {
+      "bytes": 2723166,
+      "sha256": "fb97655f1f39512f4e941fb496f2564d1faf8cd169bf7c2b597ddf78244d93d1"
+    },
+    "wave_v5_phone.jpg": {
+      "bytes": 97183,
+      "sha256": "5547f10b4969f46cc61ce2dc3e09ee096df1248f49af47ea7481aa8faac9ac99"
+    },
+    "wave_v5_phone.mp4": {
+      "bytes": 2157666,
+      "sha256": "17b6789d8c508b3c8603abf8eade9e2a5be82125c8469e2bb457a319c9bf0596"
+    }
   }
- ]
 }
