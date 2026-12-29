@@ -1,5 +1,5 @@
 {
-  "version": 34,
+  "version": 35,
   "items": [
     {
       "id": "slice_v3",
@@ -57,44 +57,6 @@
       "cover_bytes": 3404114,
       "inner_bytes": 8953424,
       "phone_bytes": 8386063
-    },
-    {
-      "id": "distortion_v2",
-      "work": "distortion",
-      "name": "Искажение",
-      "name_en": "Distortion",
-      "thumb": "distortion_v2_thumb.jpg",
-      "phone_thumb": "distortion_v2_phone_thumb.jpg",
-      "cover": "distortion_v2_cover.mp4",
-      "inner": "distortion_v2_inner.mp4",
-      "phone": "distortion_v2_phone.mp4",
-      "preview": "quick13_distortion_v2_preview.mp4",
-      "phone_preview": "quick13_distortion_v2_phone_preview.mp4",
-      "cover_preview": "demo14_distortion_v2_cover.mp4",
-      "inner_preview": "demo14_distortion_v2_inner.mp4",
-      "revision": "distortion_v2",
-      "cover_bytes": 1700095,
-      "inner_bytes": 5332226,
-      "phone_bytes": 4476177
-    },
-    {
-      "id": "pressure_v1",
-      "work": "pressure",
-      "name": "Давление",
-      "name_en": "Pressure",
-      "thumb": "pressure_v1_thumb.jpg",
-      "phone_thumb": "pressure_v1_phone_thumb.jpg",
-      "cover": "pressure_v1_cover.mp4",
-      "inner": "pressure_v1_inner.mp4",
-      "phone": "pressure_v1_phone.mp4",
-      "preview": "quick13_pressure_v1_preview.mp4",
-      "phone_preview": "quick13_pressure_v1_phone_preview.mp4",
-      "cover_preview": "demo14_pressure_v1_cover.mp4",
-      "inner_preview": "demo14_pressure_v1_inner.mp4",
-      "revision": "pressure_v1",
-      "cover_bytes": 2310255,
-      "inner_bytes": 7488393,
-      "phone_bytes": 6363627
     },
     {
       "id": "canyon_v1",
@@ -1441,14 +1403,6 @@
       "bytes": 419322,
       "sha256": "749f1c15edc7f1c05e7b0950ea79879b6afb05534cc40b6bfa36bc58dd9f56b6"
     },
-    "demo14_distortion_v2_cover.mp4": {
-      "bytes": 101690,
-      "sha256": "b8a69830632a93848d75bd6d989d6f094e27c040925e3e54b5991a51c700b43e"
-    },
-    "demo14_distortion_v2_inner.mp4": {
-      "bytes": 283549,
-      "sha256": "aabc7997d8950f47f91ff4f27f7d0ab2b2006b9ef525c1ef94487cb49e74d30a"
-    },
     "demo14_domino_v1_cover.mp4": {
       "bytes": 233536,
       "sha256": "9fe4cadab6719fb38f4efacc7d48f5694272d7671ccd91507f1c7da5de201b3a"
@@ -1681,14 +1635,6 @@
       "bytes": 322371,
       "sha256": "3d54ac5867f70b16d6c472128c3eb786ab21cbe80d624c4ad3863a1bd2749cc1"
     },
-    "demo14_pressure_v1_cover.mp4": {
-      "bytes": 81055,
-      "sha256": "f9bf362d6cc753485866a8195d07b12dd82fe224aebe9468ad3d599ca5371f1c"
-    },
-    "demo14_pressure_v1_inner.mp4": {
-      "bytes": 291938,
-      "sha256": "10119225b9748ad7277c14f778f987b5587f68cd7a6fa4643d936aa776d9cd48"
-    },
     "demo14_refraction_v2_cover.mp4": {
       "bytes": 197154,
       "sha256": "a80b8976c72a8171df9a0fc79adc37c96a60109c7a12b04a09873d0993abf3d2"
@@ -1800,26 +1746,6 @@
     "demo14_wave_v5_inner.mp4": {
       "bytes": 276337,
       "sha256": "45a2624f25ede390ee9ecca3f54d3a2e6f2eab1972ae233a873b92ac5e6866ef"
-    },
-    "distortion_v2_cover.mp4": {
-      "bytes": 1700095,
-      "sha256": "4d5d586e7821f4a37d34458666a43574afa12c0b973719a90e035ba50b56d2a7"
-    },
-    "distortion_v2_inner.mp4": {
-      "bytes": 5332226,
-      "sha256": "7dbffb92fa5b6d5e09fc4f51be5e749119a211539fe2e0cf5124361ef40f3fa1"
-    },
-    "distortion_v2_phone.mp4": {
-      "bytes": 4476177,
-      "sha256": "05b1298dfdd24a3f39fe97e611403e29e390ce1330faec24e86b44f8d16aedac"
-    },
-    "distortion_v2_phone_thumb.jpg": {
-      "bytes": 80267,
-      "sha256": "01b9aab29e498016444a810d9134e390dfe171e57512f5b2a1219d285660dfd3"
-    },
-    "distortion_v2_thumb.jpg": {
-      "bytes": 102125,
-      "sha256": "ad83dd86f57cb9ad2de47f59abc134af0e54c829a56d96d02358adb684c51e14"
     },
     "domino_v1_cover.mp4": {
       "bytes": 6051843,
@@ -2401,26 +2327,6 @@
       "bytes": 289523,
       "sha256": "5eec3f5f32d7d7382d859ee118b8a17f66b320cea98b5be19d89c5d832e99954"
     },
-    "pressure_v1_cover.mp4": {
-      "bytes": 2310255,
-      "sha256": "a5be7e35979bfdd7526cebfdb98e1afbc75f2a886a53a8d9eefe5886fae24725"
-    },
-    "pressure_v1_inner.mp4": {
-      "bytes": 7488393,
-      "sha256": "50f1ed72791e42965bcdd40aa479f417768847e90631311ffd4585618c36db10"
-    },
-    "pressure_v1_phone.mp4": {
-      "bytes": 6363627,
-      "sha256": "9411be86816eac417ecb398cb830c9e758e4e97e1a7923b10453fbcfdbd66e6a"
-    },
-    "pressure_v1_phone_thumb.jpg": {
-      "bytes": 99410,
-      "sha256": "f4a77b710f1c9811bd02ad91efef9a85d3af7130a6d9e117a0ae52b6679c1933"
-    },
-    "pressure_v1_thumb.jpg": {
-      "bytes": 147411,
-      "sha256": "64092faddbcc5b7bebe76ec3e7b3f7bebe3d2a8d8eaec53b779f3e9cc5208cb6"
-    },
     "quick13_alloy_3_p2_phone_preview.mp4": {
       "bytes": 195740,
       "sha256": "654527e1b8f48c2d963479bd90d2e0130e27d5bc4b19efc4d50c5bf371e03b5b"
@@ -2508,14 +2414,6 @@
     "quick13_cymatics_v1_preview.mp4": {
       "bytes": 498321,
       "sha256": "396a2983ab7bb6092190a016ce1a666d93cb1b21d3d261fee19c8c79058c1db9"
-    },
-    "quick13_distortion_v2_phone_preview.mp4": {
-      "bytes": 261522,
-      "sha256": "b5404857505e07b796c39af3ce7cd5619acc540e0c65c19f4c66d7f95106b0c3"
-    },
-    "quick13_distortion_v2_preview.mp4": {
-      "bytes": 346527,
-      "sha256": "774190b76f730dcf4f5f600506f34e6b4acba880a9bf3eaa38b241b393795263"
     },
     "quick13_domino_v1_phone_preview.mp4": {
       "bytes": 470515,
@@ -2748,14 +2646,6 @@
     "quick13_polar_v1_preview.mp4": {
       "bytes": 486896,
       "sha256": "a0208947dd99a7b554b576d874314b0eed95766d8540ad722f1f5df329ba4506"
-    },
-    "quick13_pressure_v1_phone_preview.mp4": {
-      "bytes": 241233,
-      "sha256": "bbfcca6151d976ad4e3f7d74a6e0a79ca7d725a5689723a76cde0dfee66dc8c8"
-    },
-    "quick13_pressure_v1_preview.mp4": {
-      "bytes": 319198,
-      "sha256": "cf6c706e4e8db00f7283bc645ace896ed7e623754f87e49488dc16dab2958a9d"
     },
     "quick13_refraction_v2_phone_preview.mp4": {
       "bytes": 432894,
