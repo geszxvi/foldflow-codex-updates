@@ -1,24 +1,24 @@
 {
-  "version": 38,
+  "version": 39,
   "items": [
     {
-      "id": "slice_v5",
+      "id": "slice_v6",
       "work": "slice",
       "name": "Разрез",
       "name_en": "Slice",
-      "thumb": "slice_v5_thumb.jpg",
-      "phone_thumb": "slice_v5_phone_thumb.jpg",
-      "cover": "slice_v5_cover.mp4",
-      "inner": "slice_v5_inner.mp4",
-      "phone": "slice_v5_phone.mp4",
-      "preview": "quick13_slice_v5_preview.mp4",
-      "phone_preview": "quick13_slice_v5_phone_preview.mp4",
-      "cover_preview": "demo14_slice_v5_cover.mp4",
-      "inner_preview": "demo14_slice_v5_inner.mp4",
-      "revision": "slice_v5",
-      "cover_bytes": 9062225,
-      "inner_bytes": 20467633,
-      "phone_bytes": 30074046
+      "thumb": "slice_v6_thumb.jpg",
+      "phone_thumb": "slice_v6_phone_thumb.jpg",
+      "cover": "slice_v6_cover.mp4",
+      "inner": "slice_v6_inner.mp4",
+      "phone": "slice_v6_phone.mp4",
+      "preview": "quick13_slice_v6_preview.mp4",
+      "phone_preview": "quick13_slice_v6_phone_preview.mp4",
+      "cover_preview": "demo14_slice_v6_cover.mp4",
+      "inner_preview": "demo14_slice_v6_inner.mp4",
+      "revision": "slice_v6",
+      "cover_bytes": 7336048,
+      "inner_bytes": 18773793,
+      "phone_bytes": 21010077
     },
     {
       "id": "gravity_v2",
@@ -1093,7 +1093,7 @@
     }
   ],
   "schema": 2,
-  "media_commit": "65875882c929e105ea5eb6e00c01c951224d1808",
+  "media_commit": "74dd5b6faea1f2ce7a11ef9831b2b6b02c2e17b1",
   "files": {
     "alloy_3_continuous.mp4": {
       "bytes": 6200709,
@@ -1683,13 +1683,13 @@
       "bytes": 186689,
       "sha256": "6a5de53f3850efa0a04cc3a82447c2c8ebb36c596a4dc178242badd3f5fc0e16"
     },
-    "demo14_slice_v5_cover.mp4": {
-      "bytes": 192380,
-      "sha256": "f36a9027f91d57b11aeca5a490951551506716acc06e7d541e6f9ca2fdfc826b"
+    "demo14_slice_v6_cover.mp4": {
+      "bytes": 260058,
+      "sha256": "2ea2eda506edf684e9360bc19b573f989ae01761e6a272e41a26e35466a972d7"
     },
-    "demo14_slice_v5_inner.mp4": {
-      "bytes": 326989,
-      "sha256": "23eab0f5d6dce3eed02541da66cc7bde19275e43175285ec8b769825e7a9c795"
+    "demo14_slice_v6_inner.mp4": {
+      "bytes": 447423,
+      "sha256": "0280fd246b54102cd91c36cfc851f550221433dfc609a65e9d97ddd91fb15af4"
     },
     "demo14_smoke_v2_cover.mp4": {
       "bytes": 48831,
@@ -2695,13 +2695,13 @@
       "bytes": 147143,
       "sha256": "a3349007519ba7967fc424a8822d5d352d19c77d98acaa64fa6744dd1b422ba1"
     },
-    "quick13_slice_v5_phone_preview.mp4": {
-      "bytes": 495304,
-      "sha256": "190faab8d1a07a124c44dcc18c45ddb72673a9ff42d3c9852756ad637a305946"
+    "quick13_slice_v6_phone_preview.mp4": {
+      "bytes": 701244,
+      "sha256": "5a8241330ec3f54919eb25028205a049efd88b18265c3a8db5721a60ce0ab831"
     },
-    "quick13_slice_v5_preview.mp4": {
-      "bytes": 497225,
-      "sha256": "a66eca388f141eac12b708987044851b29ceb2a0bcf335592e295f970f60f78a"
+    "quick13_slice_v6_preview.mp4": {
+      "bytes": 701175,
+      "sha256": "c96b27c3078db92e1b6370e3caa4666d9a72b07424bc6379f968b88559184e5a"
     },
     "quick13_smoke_v2_phone_preview.mp4": {
       "bytes": 135353,
@@ -2879,25 +2879,25 @@
       "bytes": 2164549,
       "sha256": "951d3c06057b5910070a944dd95e05358f8a176520b901f30d3b515f67d0d5c8"
     },
-    "slice_v5_cover.mp4": {
-      "bytes": 9062225,
-      "sha256": "def26ffdaa3e844207e643a3858c2c55cad1a5d8fadb0f4f1bb3d70b2afd60b0"
+    "slice_v6_cover.mp4": {
+      "bytes": 7336048,
+      "sha256": "b32f3e6c0b28e6e9ff6695d81919e45caa03d32e92735cec149e29492aa04131"
     },
-    "slice_v5_inner.mp4": {
-      "bytes": 20467633,
-      "sha256": "297ac06fbc0cc0c784777d0f1d7571238c13dfd494af009c6fe064cf2ee87276"
+    "slice_v6_inner.mp4": {
+      "bytes": 18773793,
+      "sha256": "22982567d711cb595f370802596fc0ffd068fc15eb6743a8c4589b1e387be584"
     },
-    "slice_v5_phone.mp4": {
-      "bytes": 30074046,
-      "sha256": "bfc3f3756677ffaadf05d9cc46113a75613b2781373555ff4e53b5afac428f39"
+    "slice_v6_phone.mp4": {
+      "bytes": 21010077,
+      "sha256": "473cbe1ef8d580ae88dc3abfaa1280e9040df3bcfd9dae2ebdd9e33343f5fa3f"
     },
-    "slice_v5_phone_thumb.jpg": {
-      "bytes": 309294,
-      "sha256": "c3d4153600a7c3e8beba4cb948590299949a75de84a202dc960aeec2988634b5"
+    "slice_v6_phone_thumb.jpg": {
+      "bytes": 303895,
+      "sha256": "71e5da22730e67dcdb3b1b5c1578bd8ad97f417eaee88035ef2a776e5f8ee314"
     },
-    "slice_v5_thumb.jpg": {
-      "bytes": 350619,
-      "sha256": "633ed56467ec75564308c82833b83643f287cd38bd7a75171cec198962b3d1bc"
+    "slice_v6_thumb.jpg": {
+      "bytes": 345653,
+      "sha256": "873a1bcd2156f2f255e9596fb31572c2a8b63521537d65a6968fa899a911983c"
     },
     "smoke_v2.jpg": {
       "bytes": 71914,
