@@ -1,5 +1,5 @@
 {
-  "version": 36,
+  "version": 37,
   "items": [
     {
       "id": "slice_v4",
@@ -59,23 +59,23 @@
       "phone_bytes": 8386063
     },
     {
-      "id": "canyon_v1",
+      "id": "canyon_v2",
       "work": "canyon",
       "name": "Каньон",
       "name_en": "Canyon",
-      "thumb": "canyon_v1_thumb.jpg",
-      "phone_thumb": "canyon_v1_phone_thumb.jpg",
-      "cover": "canyon_v1_cover.mp4",
-      "inner": "canyon_v1_inner.mp4",
-      "phone": "canyon_v1_phone.mp4",
-      "preview": "quick13_canyon_v1_preview.mp4",
-      "phone_preview": "quick13_canyon_v1_phone_preview.mp4",
-      "cover_preview": "demo14_canyon_v1_cover.mp4",
-      "inner_preview": "demo14_canyon_v1_inner.mp4",
-      "revision": "canyon_v1",
-      "cover_bytes": 2301758,
-      "inner_bytes": 9765525,
-      "phone_bytes": 6728798
+      "thumb": "canyon_v2_thumb.jpg",
+      "phone_thumb": "canyon_v2_phone_thumb.jpg",
+      "cover": "canyon_v2_cover.mp4",
+      "inner": "canyon_v2_inner.mp4",
+      "phone": "canyon_v2_phone.mp4",
+      "preview": "quick13_canyon_v2_preview.mp4",
+      "phone_preview": "quick13_canyon_v2_phone_preview.mp4",
+      "cover_preview": "demo14_canyon_v2_cover.mp4",
+      "inner_preview": "demo14_canyon_v2_inner.mp4",
+      "revision": "canyon_v2",
+      "cover_bytes": 2726495,
+      "inner_bytes": 9310339,
+      "phone_bytes": 7015178
     },
     {
       "id": "glint_v3",
@@ -1093,7 +1093,7 @@
     }
   ],
   "schema": 2,
-  "media_commit": "4b2250a8c5450d3c74627959091ae2d9ea2e1362",
+  "media_commit": "38d8cfcd3d2202d9b6af539e9e8fa2869562d25d",
   "files": {
     "alloy_3_continuous.mp4": {
       "bytes": 6200709,
@@ -1255,25 +1255,25 @@
       "bytes": 11745943,
       "sha256": "a7232c45ef172175964b9e72da1d7c060bce57ef1e49138ab78006aff89a350c"
     },
-    "canyon_v1_cover.mp4": {
-      "bytes": 2301758,
-      "sha256": "a5e735f779d527b16e52f5e2bc5e6aa898a2417f5f1c69b6a46abecbb8766cd2"
+    "canyon_v2_cover.mp4": {
+      "bytes": 2726495,
+      "sha256": "3ac8cfd60b2481029df38d0a0974c80cb05c44ccb1c76f47c0196ba7bbdae39b"
     },
-    "canyon_v1_inner.mp4": {
-      "bytes": 9765525,
-      "sha256": "0ec192d7069dfe51ef71d6aec7cb5340c89e4f6c9a2c3982d1d48f5486989ef5"
+    "canyon_v2_inner.mp4": {
+      "bytes": 9310339,
+      "sha256": "480af7eb72eb65b7ba0e9a332297f4123e5f137ad9e2a6961ffa62efe5eb5ce8"
     },
-    "canyon_v1_phone.mp4": {
-      "bytes": 6728798,
-      "sha256": "20b1fae35d137bb2bbb91b55f4a33a82c60cfd6a4c5c6ef4fdd2ffd2ccc6a171"
+    "canyon_v2_phone.mp4": {
+      "bytes": 7015178,
+      "sha256": "e7288b9ec5720cada73c24519da5451935ad1f88847e325ddc49a637834815b7"
     },
-    "canyon_v1_phone_thumb.jpg": {
-      "bytes": 131772,
-      "sha256": "bf591cb26d2ed67f37855c4b7cdc770a7c1a946ffc8e29aa53f374d0acfc0c6d"
+    "canyon_v2_phone_thumb.jpg": {
+      "bytes": 130998,
+      "sha256": "76dec4804f43fee0aeb0187cc5f592589c8cfad0ff0b7844211a5bef20c2b58f"
     },
-    "canyon_v1_thumb.jpg": {
-      "bytes": 206293,
-      "sha256": "6a23715397fbad5acfcb0b70a77fc51e1110deddfab0459e3bfae9583fdc4336"
+    "canyon_v2_thumb.jpg": {
+      "bytes": 206970,
+      "sha256": "b5c42eb994565720ee913f13151191f8fd3cd657fd310d034760ddb5425da1cb"
     },
     "cascade_v1_cover.mp4": {
       "bytes": 7656778,
@@ -1379,13 +1379,13 @@
       "bytes": 202383,
       "sha256": "bd524a6429c0f90e12b01a3d26980fc5c59c17abd362d1ec7f426374a3f2bee3"
     },
-    "demo14_canyon_v1_cover.mp4": {
-      "bytes": 106553,
-      "sha256": "d28f8b08112b299ab6e90d137a572a931dde846a2922c72e97520fd96173769b"
+    "demo14_canyon_v2_cover.mp4": {
+      "bytes": 113889,
+      "sha256": "d2e38befba8ae214fd09fb086d9551cf2144ac14eb0ae7465056329fb8c38aec"
     },
-    "demo14_canyon_v1_inner.mp4": {
-      "bytes": 295452,
-      "sha256": "f0320f8ec175d8a326c4e8a66aa52d9466f4adc22ade38f95186d083a237f49f"
+    "demo14_canyon_v2_inner.mp4": {
+      "bytes": 292369,
+      "sha256": "88aa21437ee9ae9ce4025fe397322098acdcd9cdc3587f3e1d8bcb1d3d8a5887"
     },
     "demo14_cascade_v1_cover.mp4": {
       "bytes": 244725,
@@ -2391,13 +2391,13 @@
       "bytes": 505052,
       "sha256": "8a2f493ba1ec181267242712c83e64f2cd7c9b291dc54a13e8b957ef3366d2a9"
     },
-    "quick13_canyon_v1_phone_preview.mp4": {
-      "bytes": 267234,
-      "sha256": "cf3020e36eafcf96583eccaba929c59067a04c7c76acd78a204e5eab7737305f"
+    "quick13_canyon_v2_phone_preview.mp4": {
+      "bytes": 270935,
+      "sha256": "9359b854741a303c2d99842aacc5922cb4f6500ef73ebecb1d17e1b874f6e873"
     },
-    "quick13_canyon_v1_preview.mp4": {
-      "bytes": 392312,
-      "sha256": "89902cff070ae221ac0c9031d8a6dc954ed0bc4ffc2a802e08525815c4e29055"
+    "quick13_canyon_v2_preview.mp4": {
+      "bytes": 397942,
+      "sha256": "ae245d1fb7d9203c45517f02573a9cece3e252f8b039af91cc42957ccb8e74c0"
     },
     "quick13_cascade_v1_phone_preview.mp4": {
       "bytes": 466224,
