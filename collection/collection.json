@@ -1,6 +1,25 @@
 {
-  "version": 42,
+  "version": 43,
   "items": [
+    {
+      "id": "prism_loop_v1",
+      "work": "prism_loop",
+      "name": "Хрустальная петля",
+      "name_en": "Crystal Loop",
+      "thumb": "prism_loop_v1_thumb.jpg",
+      "phone_thumb": "prism_loop_v1_phone_thumb.jpg",
+      "inner": "prism_loop_v1_inner.mp4",
+      "cover": "prism_loop_v1_cover.mp4",
+      "phone": "prism_loop_v1_phone.mp4",
+      "preview": "quick13_prism_loop_v1_preview.mp4",
+      "phone_preview": "quick13_prism_loop_v1_phone_preview.mp4",
+      "cover_preview": "demo14_prism_loop_v1_cover.mp4",
+      "inner_preview": "demo14_prism_loop_v1_inner.mp4",
+      "revision": "prism_loop_v1",
+      "cover_bytes": 4244222,
+      "inner_bytes": 15207072,
+      "phone_bytes": 11769657
+    },
     {
       "id": "slice_v9",
       "work": "slice",
@@ -1093,7 +1112,7 @@
     }
   ],
   "schema": 2,
-  "media_commit": "4e12b8ac10aac2df277b086d179013488d116c98",
+  "media_commit": "ff3412c92f4247e65648fa505110db08601a5024",
   "files": {
     "alloy_3_continuous.mp4": {
       "bytes": 6200709,
@@ -3038,6 +3057,42 @@
     "wave_v5_phone.mp4": {
       "bytes": 2157666,
       "sha256": "17b6789d8c508b3c8603abf8eade9e2a5be82125c8469e2bb457a319c9bf0596"
+    },
+    "demo14_prism_loop_v1_cover.mp4": {
+      "bytes": 124193,
+      "sha256": "8365e13f561b1269b1b433a58f8845aa7684fb69730591c261fa3eacaabd4eb2"
+    },
+    "demo14_prism_loop_v1_inner.mp4": {
+      "bytes": 315795,
+      "sha256": "78cd5e6acb04c6899c0d0d838b24567b53328ab9da354914454ab97b747fb44a"
+    },
+    "prism_loop_v1_cover.mp4": {
+      "bytes": 4244222,
+      "sha256": "86a6f8917fca9c1fdd61043e4d414276692c69798b8334e353023708d7617465"
+    },
+    "prism_loop_v1_inner.mp4": {
+      "bytes": 15207072,
+      "sha256": "b4045618ce2d84192533750e8a7d73f19dcdc612e86eb4d8c8e72814beb15c25"
+    },
+    "prism_loop_v1_phone.mp4": {
+      "bytes": 11769657,
+      "sha256": "9a19937805bcf21f5658f9ed34ebe0ea8b7b5eb5603051b8494fbe6057c3816b"
+    },
+    "prism_loop_v1_phone_thumb.jpg": {
+      "bytes": 146077,
+      "sha256": "421fea617420b238b455bf7a222451585514991e5b61de047eff7c4b4b802778"
+    },
+    "prism_loop_v1_thumb.jpg": {
+      "bytes": 146499,
+      "sha256": "979872e09cd7dbe11c06132aebcf308e4af5a4a65bf2d9950626773ef9fba897"
+    },
+    "quick13_prism_loop_v1_phone_preview.mp4": {
+      "bytes": 273523,
+      "sha256": "a7ea54880804a483d5c3414174d5cb7d489fc13389b9c0edc9a9149a9d7d9d7b"
+    },
+    "quick13_prism_loop_v1_preview.mp4": {
+      "bytes": 397947,
+      "sha256": "ad0133ebf538476ee8d116e886e162c84515c29bde879ff1b79cebf09c8a65ae"
     }
   }
 }
